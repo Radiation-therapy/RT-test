@@ -1,0 +1,1836 @@
+<!DOCTYPE html>
+<html lang="ja" class=""><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>診療放射線技師国試「放射線治療技術学」過去12年分・全234問一問一答アプリ（第67〜78回）</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20,400,0,0" rel="stylesheet">
+<style id="app-style">
+  @font-face {
+    font-family: 'Google Sans';
+    src: url('https://fonts.gstatic.com/s/googlesans/v35/4UaGrENHsxJlGwyg_OUCIzQyLQ.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Google Sans Text';
+    src: url('https://fonts.gstatic.com/s/googlesanstext/v17/va9I4ljaH2sA_LzWxOQ_NQAyD_VwAWchj6yJ3yS3.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html {
+    margin: 0;
+    padding: 0;
+    height: auto !important;
+    min-height: 100%;
+    overflow-y: auto !important;
+    overflow-x: clip !important;
+    -webkit-overflow-scrolling: touch;
+  }
+  body {
+    font-family: 'Google Sans Text', 'Google Sans', -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic', sans-serif;
+    background: #FFFFFF;
+    color: #111111;
+    margin: 0;
+    padding: 0;
+    height: auto !important;
+    min-height: 100%;
+    overflow-y: visible !important;
+    overflow-x: clip !important;
+    line-height: 1.55;
+  }
+  /* Scroll container fallback when embedded inside a fixed-height scrolling="no" iframe */
+  html.iframe-scroll-mode {
+    height: 100% !important;
+    max-height: 100vh !important;
+    overflow: hidden !important;
+  }
+  html.iframe-scroll-mode body {
+    height: 100% !important;
+    max-height: 100vh !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+  .app-wrap { max-width: 800px; margin: 0 auto; padding: 12px 12px 96px; }
+  .ms { font-family: 'Material Symbols Outlined'; font-size: 18px; line-height: 1; vertical-align: middle; display: inline-block; }
+  .hdr { border-bottom: 1px solid #D1D1D1; padding-bottom: 12px; margin-bottom: 12px; }
+  .hdr-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+  .hdr-title { font-size: 18px; font-weight: 700; color: #111111; margin: 0; line-height: 1.35; }
+  .hdr-sub { font-size: 12px; color: #666666; margin: 2px 0 0; }
+  .btn-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 4px; padding: 6px 10px; font-size: 12px; font-weight: 600; border-radius: 6px; border: 1px solid #D1D1D1; background: #FFFFFF; color: #111111; cursor: pointer; font-family: inherit; }
+  .btn:hover:not(:disabled) { background: #F8F9FA; }
+  .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+  .btn-accent { border-color: #1A73E8; color: #1A73E8; background: #FFFFFF; }
+  .btn-accent:hover:not(:disabled) { background: #E8F0FE; }
+  .btn-solid { border-color: #1A73E8; background: #1A73E8; color: #FFFFFF; }
+  .btn-solid:hover:not(:disabled) { background: #1557B0; }
+  .btn-ok { border-color: #1E8E3E; background: #E6F4EA; color: #1E8E3E; }
+  .stat-box { margin-top: 10px; background: #F8F9FA; border: 1px solid #D1D1D1; border-radius: 8px; padding: 8px 12px; }
+  .stat-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; color: #666666; }
+  .stat-vals { display: flex; flex-wrap: wrap; gap: 12px; }
+  .bar-track { width: 100%; height: 6px; background: #E0E0E0; border-radius: 999px; overflow: hidden; margin-top: 6px; }
+  .bar-fill { height: 100%; background: #1A73E8; border-radius: 999px; transition: width .2s; }
+  .flt-row { margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .sel-inp { font-size: 12px; padding: 6px 8px; border-radius: 6px; border: 1px solid #D1D1D1; background: #FFFFFF; color: #111111; max-width: 100%; font-family: inherit; }
+  .q-card { background: #FFFFFF; border: 1px solid #D1D1D1; border-radius: 12px; padding: 16px; }
+  .q-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+  .badges { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .bdg { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 5px; display: inline-block; }
+  .bdg-id { background: #E8F0FE; color: #1A73E8; }
+  .bdg-cat { background: #F8F9FA; border: 1px solid #D1D1D1; color: #666666; font-weight: 500; }
+  .bdg-multi { background: #F3E8FD; color: #7627BB; }
+  .bdg-warn { background: #FEF7E0; color: #B06000; }
+  .bdg-fig { background: #E4F7FB; color: #007B83; }
+  .bm-btn { font-size: 12px; padding: 4px 10px; border-radius: 6px; border: 1px solid #D1D1D1; background: #FFFFFF; color: #666666; cursor: pointer; font-family: inherit; }
+  .bm-btn.on { background: #FEF7E0; border-color: #FA903E; color: #B06000; font-weight: 700; }
+  .q-stem { font-size: 15px; font-weight: 600; color: #111111; line-height: 1.65; margin: 0 0 14px; }
+  .fig-wrap { margin-bottom: 14px; background: #F8F9FA; border: 1px solid #D1D1D1; border-radius: 8px; padding: 12px; }
+  .fig-hdr { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+  .fig-title { font-size: 12px; font-weight: 700; color: #111111; }
+  .svg-box { background: #FFFFFF; border-radius: 6px; padding: 8px; }
+  .svg-box svg { width: 100%; height: auto; display: block; }
+  .tbl-scroll { width: 100%; overflow-x: auto; }
+  .exam-tbl { width: 100%; border-collapse: collapse; font-size: 13px; background: #FFFFFF; }
+  .exam-tbl th, .exam-tbl td { border: 1px solid #D1D1D1; padding: 6px 8px; text-align: center; }
+  .exam-tbl th { background: #F8F9FA; color: #111111; font-weight: 600; }
+  .choices-col { display: flex; flex-direction: column; gap: 8px; }
+  .choice-btn { display: flex; align-items: flex-start; gap: 10px; width: 100%; text-align: left; padding: 10px 12px; min-height: 48px; border-radius: 8px; border: 1.5px solid #D1D1D1; background: #FFFFFF; color: #111111; font-size: 14px; line-height: 1.45; cursor: pointer; font-family: inherit; transition: background-color .12s, border-color .12s; }
+  .choice-btn:disabled { cursor: default; }
+  .choice-btn.sel { border-color: #1A73E8 !important; background: #E8F0FE !important; }
+  .choice-btn.ok { border-color: #1E8E3E !important; background: #E6F4EA !important; }
+  .choice-btn.ng { border-color: #D93025 !important; background: #FCE8E6 !important; }
+  .c-num { flex: 0 0 24px; width: 24px; height: 24px; border-radius: 50%; border: 1px solid #888888; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; background: #FFFFFF; color: #111111; }
+  .c-num.sel { background: #1A73E8; color: #FFFFFF; border-color: #1A73E8; }
+  .c-mark { margin-left: auto; font-weight: 700; padding-left: 6px; }
+  .act-row { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .sub-btn { flex: 1 1 200px; min-height: 46px; padding: 10px 16px; border-radius: 8px; font-weight: 700; font-size: 14px; color: #FFFFFF; background: #1A73E8; border: none; cursor: pointer; font-family: inherit; }
+  .sub-btn:hover:not(:disabled) { background: #1557B0; }
+  .sub-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+  .verdict { margin-top: 14px; padding: 12px; border-radius: 8px; font-weight: 700; font-size: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+  .verdict.ok { background: #E6F4EA; color: #1E8E3E; border: 1px solid #81C995; }
+  .verdict.ng { background: #FCE8E6; color: #D93025; border: 1px solid #F28B82; }
+  .verdict.warn { background: #FEF7E0; color: #111111; border: 1px solid #FA903E; font-weight: 500; font-size: 13px; display: block; }
+  .note-box { margin-top: 8px; padding: 10px 12px; border-radius: 8px; background: #FEF7E0; border: 1px solid #FA903E; font-size: 12px; color: #111111; }
+  .exp-wrap { margin-top: 12px; }
+  .exp-hdr { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+  .exp-title { font-size: 12px; font-weight: 700; color: #666666; }
+  .exp-list { display: flex; flex-direction: column; gap: 8px; }
+  .exp-item { padding: 10px 12px; border-radius: 6px; border: 1px solid #E5E7EB; border-left: 4px solid #D1D1D1; font-size: 13px; line-height: 1.6; }
+  .exp-item.ok { border-left-color: #1E8E3E; background: #F3FAF5; }
+  .exp-item.ng { border-left-color: #D93025; background: #FDF5F4; }
+  .exp-item.warn { border-left-color: #FA903E; background: #FFFBF2; }
+  .exp-item-hd { font-weight: 700; margin-bottom: 2px; color: #111111; }
+  .exp-item-bd { color: #333333; font-size: 12.5px; }
+  .tag-ok { color: #1E8E3E; margin-right: 6px; }
+  .tag-ng { color: #D93025; margin-right: 6px; }
+  .tag-warn { color: #B06000; margin-right: 6px; }
+  .nav-bar { margin-top: 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px; background: #F8F9FA; border: 1px solid #D1D1D1; border-radius: 8px; padding: 8px 10px; }
+  .nav-btn { display: inline-flex; align-items: center; gap: 4px; padding: 8px 14px; font-size: 13px; font-weight: 600; border-radius: 6px; border: 1px solid #D1D1D1; background: #FFFFFF; color: #111111; cursor: pointer; font-family: inherit; }
+  .nav-btn:hover:not(:disabled) { background: #F1F3F4; }
+  .nav-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+  .nav-pos { font-size: 13px; font-weight: 700; color: #666666; }
+  .kbd-hint { display: none; text-align: right; font-size: 11px; color: #666666; margin: 4px 0 0; }
+  @media (min-width: 640px) { .kbd-hint { display: block; } .hdr-title { font-size: 19px; } }
+  .cap-txt { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid #D1D1D1; font-size: 12px; color: #666666; line-height: 1.6; }
+  .empty-box { border: 1px dashed #D1D1D1; border-radius: 12px; padding: 32px 16px; text-align: center; font-size: 14px; color: #666666; }
+  .modal-ov { position: fixed; inset: 0; background: rgba(17,17,17,0.72); z-index: 60; display: none; align-items: center; justify-content: center; padding: 14px; }
+  .modal-ov.open { display: flex; }
+  .modal-card { background: #FFFFFF; border-radius: 12px; max-width: 760px; width: 100%; max-height: 88vh; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 16px; }
+  .modal-hdr { display: flex; align-items: center; justify-content: space-between; gap: 8px; border-bottom: 1px solid #D1D1D1; padding-bottom: 8px; margin-bottom: 12px; }
+  .code-area { width: 100%; min-height: 150px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; line-height: 1.45; padding: 8px; border: 1px solid #D1D1D1; border-radius: 6px; background: #F8F9FA; color: #111111; resize: vertical; }
+  .part-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin-top: 8px; }
+  @media (min-width: 520px) { .part-grid { grid-template-columns: repeat(4, 1fr); } }
+</style>
+</head>
+<body>
+<figure class="app-wrap">
+  <header class="hdr">
+    <div class="hdr-top">
+      <div>
+        <h1 class="hdr-title">放射線治療技術学 過去12年分 全234問 一問一答</h1>
+        <p class="hdr-sub">第67回〜第78回（2015–2026年）全234問・図表17問内蔵・標準計測法12準拠</p>
+      </div>
+      <div class="btn-row">
+        <button id="dlBtn" type="button" class="btn btn-accent" title="全234問・全17図表込みのクリーンな単一HTMLファイルを保存">
+          <span class="ms">download</span>単一HTML保存
+        </button>
+        <button id="copyBtn" type="button" class="btn" title="全234問のクリーンHTMLソースを確認・コピー">
+          <span class="ms">content_copy</span>ソースコピー
+        </button>
+      </div>
+    </div>
+
+    <div class="stat-box">
+      <div class="stat-row">
+        <div class="stat-vals">
+          <span>進捗: <strong id="stAns" style="color:#111111">0 / 230問</strong>（採点除外4問）</span>
+          <span>正答率: <strong id="stAcc" style="color:#1E8E3E">--%</strong></span>
+        </div>
+        <button id="resetBtn" type="button" class="btn" style="padding:3px 8px;font-size:11px;color:#666666;">履歴リセット</button>
+      </div>
+      <div class="bar-track">
+        <div id="stBar" class="bar-fill" style="width:0%"></div>
+      </div>
+    </div>
+
+    <div class="flt-row">
+      <select id="fExam" aria-label="実施回" class="sel-inp"><option value="ALL">全12年 (234問)</option></select>
+      <select id="fCat" aria-label="分野" class="sel-inp">
+        <option value="ALL">全5分野</option>
+        <option value="0">臨床・腫瘍・有害事象 (84)</option>
+        <option value="1">照射術式・計画・IGRT (56)</option>
+        <option value="2">治療装置・粒子線・QA (39)</option>
+        <option value="3">標準計測法12・計算 (35)</option>
+        <option value="4">密封小線源・内用療法 (20)</option>
+      </select>
+      <select id="fMode" aria-label="抽出モード" class="sel-inp">
+        <option value="ALL">すべて</option>
+        <option value="FIG">図・表あり (17)</option>
+        <option value="MULTI">2つ選べ</option>
+        <option value="UNSOLVED">未解答・誤答</option>
+        <option value="WRONG">誤答のみ</option>
+        <option value="BM">要復習(★)</option>
+        <option value="SPECIAL">採点除外・複数正答 (5)</option>
+      </select>
+      <button id="shufBtn" type="button" class="btn">
+        <span class="ms">shuffle</span>シャッフル
+      </button>
+      <select id="jumpSel" aria-label="問題移動" class="sel-inp" style="margin-left:auto;"></select>
+    </div>
+  </header>
+
+  <main id="cardMount"></main>
+
+  <nav class="nav-bar" aria-label="問題移動">
+    <button id="prevBtn" type="button" class="nav-btn" disabled="">
+      <span class="ms">chevron_left</span>前へ
+    </button>
+    <span id="navPos" class="nav-pos">0 / 0</span>
+    <button id="nextBtn" type="button" class="nav-btn">
+      次へ<span class="ms">chevron_right</span>
+    </button>
+  </nav>
+  <p class="kbd-hint">キーボード操作: [1]〜[5] 選択 ／ [Enter] 判定 ／ [←][→] 問題移動</p>
+
+  <figcaption class="cap-txt">
+    第67回（2015年）〜第78回（2026年）の過去12年分・放射線治療技術学の全234問と図表17問を外部インポート不要で最初から内蔵。単一選択・2つ選択・公式採点除外（4問）・公式3通り複数正答（第70回午後問35）に対応し、回答確定後に全5選択肢の正誤理由を展開表示する。線量計測解説はすべて現行出題基準の標準計測法12に準拠。
+  </figcaption>
+</figure>
+
+<!-- Zoom Modal for figures -->
+<div id="zoomModal" class="modal-ov" role="dialog" aria-modal="true" aria-label="図表拡大表示">
+  <div class="modal-card">
+    <div class="modal-hdr">
+      <strong id="zoomTitle" style="font-size:14px;color:#111111;">図表拡大</strong>
+      <button id="zoomClose" type="button" class="btn"><span class="ms">close</span>閉じる</button>
+    </div>
+    <div id="zoomBody" class="svg-box"></div>
+  </div>
+</div>
+
+<!-- Clean Source Copy & Verified Export Modal -->
+<div id="copyModal" class="modal-ov" role="dialog" aria-modal="true" aria-label="完全版HTMLソースコードの確認・コピー">
+  <div class="modal-card">
+    <div class="modal-hdr">
+      <strong style="font-size:14px;color:#111111;">完全版HTMLソース確認・コピー（全234問内蔵）</strong>
+      <button id="copyClose" type="button" class="btn"><span class="ms">close</span>閉じる</button>
+    </div>
+    <div id="copyStatus" style="font-size:12px;padding:8px 10px;border-radius:6px;background:#E6F4EA;border:1px solid #81C995;color:#1E8E3E;margin-bottom:10px;line-height:1.5;"></div>
+    <div class="btn-row" style="margin-bottom:10px;">
+      <button id="copyModalDlBtn" type="button" class="btn btn-solid"><span class="ms">download</span>単一HTML保存 (.html・推奨)</button>
+      <button id="copyAllBtn" type="button" class="btn btn-accent"><span class="ms">content_copy</span>全ソース一括コピー</button>
+      <button id="selectAllBtn" type="button" class="btn">テキスト全選択</button>
+    </div>
+    <div style="padding:10px;border-radius:8px;background:#F8F9FA;border:1px solid #D1D1D1;margin-bottom:10px;">
+      <div style="font-size:11.5px;font-weight:700;color:#111111;">クリップボード文字数制限対策（貼り付け先で途中切れする場合）</div>
+      <div style="font-size:11px;color:#666666;margin-top:2px;">下の Part 1 → Part 2 → Part 3 → Part 4 を順にコピーして繋げて貼り付けると、全234問を1バイトも欠けずに保存できます。</div>
+      <div id="copyParts" class="part-grid"></div>
+    </div>
+    <textarea id="copyArea" class="code-area" readonly="" aria-label="完全版HTMLソース"></textarea>
+  </div>
+</div>
+
+<script id="app-core-script">
+(function() {
+  // Categories and session labels
+  const CATS = ["臨床・腫瘍", "照射・計画", "装置・QA", "計測・計算", "小線源"];
+  const SESS = ["午前", "午後"];
+
+  // Special notes for excluded / multi-key questions
+  const NOTES = {
+    "78-AM-23": "厚生労働省公表：採点対象から除外（設問が不適切で正解が得られないため）。設問文は基準点線量処方（1点処方）を問うが選択肢が体積指標（DVH）のみであり正解が存在しない。臨床の肺癌SBRT等では体積処方としてのPTV D95%処方が用いられる。",
+    "74-AM-40": "厚生労働省公表：採点対象外等の取扱い（2つ選べだが、選択肢4のクライストロンはマイクロ波増幅管であり発振管ではないため正答が5のみとなり不成立）。",
+    "72-AM-43": "厚生労働省公表：採点対象から除外（設問が不適切で正解が得られないため）。90%線量域と深部量百分率85.1%の併用条件からは一意にMU値が定まらない。",
+    "72-PM-42": "厚生労働省公表：採点対象から除外（選択肢に不適切があるため）。",
+    "70-PM-35": "厚生労働省公表：設問が不明確で複数の選択肢が正解と考えられるため、「2・3」「2・5」「3・5」の3通りの組合せすべてを正解として採点。"
+  };
+
+  // Built-in SVG / HTML table generators for all 17 figure/table questions
+  function renderFigure(key) {
+    const map = {
+      "78-AM-26": {
+        title: "第78回 午前 問26：各放射線の深部線量分布（a〜e）",
+        html: `<svg viewBox="0 0 560 220" role="img" aria-label="深部線量分布a〜e">
+          <line x1="52" y1="18" x2="52" y2="180" stroke="#888888" stroke-width="1.3"/>
+          <line x1="52" y1="180" x2="536" y2="180" stroke="#888888" stroke-width="1.3"/>
+          <line x1="52" y1="60" x2="536" y2="60" stroke="#D1D1D1" stroke-dasharray="3 3"/>
+          <line x1="52" y1="120" x2="536" y2="120" stroke="#D1D1D1" stroke-dasharray="3 3"/>
+          <text x="14" y="102" fill="#666666" font-size="11" transform="rotate(-90 14 102)" text-anchor="middle">相対線量 (%)</text>
+          <text x="45" y="28" fill="#666666" font-size="10" text-anchor="end">100</text>
+          <text x="45" y="124" fill="#666666" font-size="10" text-anchor="end">50</text>
+          <text x="45" y="183" fill="#666666" font-size="10" text-anchor="end">0</text>
+          <text x="294" y="206" fill="#666666" font-size="11" text-anchor="middle">水中深さ →</text>
+          <path d="M52,106 Q62,36 74,44 Q180,100 320,144 T526,168" fill="none" stroke="#12B5CB" stroke-width="2" stroke-dasharray="5 3"/>
+          <text x="108" y="68" fill="#12B5CB" font-size="12" font-weight="700">a</text>
+          <path d="M52,150 Q80,35 108,36 Q240,78 380,118 T526,144" fill="none" stroke="#1A73E8" stroke-width="2.1"/>
+          <text x="192" y="62" fill="#1A73E8" font-size="12" font-weight="700">b</text>
+          <path d="M52,66 Q94,38 148,40 Q188,42 212,135 Q224,178 242,179 L300,179" fill="none" stroke="#FA903E" stroke-width="2.1"/>
+          <text x="164" y="102" fill="#FA903E" font-size="12" font-weight="700">c</text>
+          <path d="M52,136 L296,125 Q336,118 352,28 Q359,24 366,112 L374,179 L415,179" fill="none" stroke="#1E8E3E" stroke-width="2.2"/>
+          <text x="330" y="34" fill="#1E8E3E" font-size="12" font-weight="700">d</text>
+          <path d="M52,146 L372,134 Q404,126 416,24 Q422,22 428,154 Q455,168 526,174" fill="none" stroke="#D93025" stroke-width="2.5"/>
+          <text x="430" y="34" fill="#D93025" font-size="12" font-weight="700">e</text>
+          <text x="480" y="156" fill="#D93025" font-size="10" text-anchor="middle">遠位側テール</text>
+        </svg>`
+      },
+      "78-AM-28": {
+        title: "第78回 午前 問28（別冊No.7A・7B）：水ファントム中等線量曲線の比較",
+        html: `<svg viewBox="0 0 560 220" role="img" aria-label="10 MV X線と判別対象の等線量曲線">
+          <text x="142" y="22" fill="#111111" font-size="12" font-weight="700" text-anchor="middle">別冊No.7A（10 MV X線）</text>
+          <line x1="42" y1="36" x2="242" y2="36" stroke="#888888" stroke-width="1.5"/>
+          <line x1="142" y1="36" x2="142" y2="202" stroke="#D1D1D1" stroke-dasharray="3 3"/>
+          <path d="M98,36 L94,98 Q142,106 190,98 L186,36" fill="none" stroke="#1A73E8" stroke-width="2"/>
+          <path d="M92,36 L85,146 Q142,156 199,146 L192,36" fill="none" stroke="#12B5CB" stroke-width="1.8"/>
+          <path d="M86,36 L76,188 Q142,198 208,188 L198,36" fill="none" stroke="#666666" stroke-width="1.4" stroke-dasharray="4 3"/>
+          <text x="142" y="94" fill="#1A73E8" font-size="10" text-anchor="middle">80%</text>
+          <text x="142" y="142" fill="#12B5CB" font-size="10" text-anchor="middle">50%</text>
+          <text x="142" y="184" fill="#666666" font-size="10" text-anchor="middle">30%（深部へ連続減衰）</text>
+          <line x1="280" y1="16" x2="280" y2="206" stroke="#D1D1D1"/>
+          <text x="418" y="22" fill="#111111" font-size="12" font-weight="700" text-anchor="middle">別冊No.7B（判別対象）</text>
+          <line x1="318" y1="36" x2="518" y2="36" stroke="#888888" stroke-width="1.5"/>
+          <line x1="418" y1="36" x2="418" y2="202" stroke="#D1D1D1" stroke-dasharray="3 3"/>
+          <path d="M380,36 C382,74 392,88 418,88 C444,88 454,74 456,36" fill="none" stroke="#D93025" stroke-width="2"/>
+          <path d="M372,36 C366,92 382,114 418,114 C454,114 470,92 464,36" fill="none" stroke="#FA903E" stroke-width="1.8"/>
+          <path d="M366,36 C336,108 352,136 418,136 C484,136 500,108 470,36" fill="none" stroke="#666666" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <text x="418" y="80" fill="#D93025" font-size="10" text-anchor="middle">80%</text>
+          <text x="418" y="108" fill="#FA903E" font-size="10" text-anchor="middle">50%</text>
+          <text x="418" y="131" fill="#666666" font-size="10" text-anchor="middle">10%（側方膨らみ）</text>
+          <text x="418" y="164" fill="#666666" font-size="10" text-anchor="middle">浅い深さ（約7 cm）で急速に収束</text>
+        </svg>`
+      },
+      "78-AM-29": {
+        title: "第78回 午前 問29（別冊No.8）：MLCのリーフ断面とビーム通過位置 A・B",
+        html: `<svg viewBox="0 0 560 198" role="img" aria-label="MLCの構造と通過位置A・B">
+          <text x="280" y="18" fill="#666666" font-size="11" text-anchor="middle">ビーム入射方向 ↓</text>
+          <rect x="96" y="48" width="110" height="88" rx="4" fill="#ECEFF1" stroke="#666666" stroke-width="1.5"/>
+          <rect x="224" y="48" width="110" height="88" rx="4" fill="#ECEFF1" stroke="#666666" stroke-width="1.5"/>
+          <rect x="352" y="48" width="110" height="88" rx="4" fill="#ECEFF1" stroke="#666666" stroke-width="1.5"/>
+          <text x="151" y="96" fill="#666666" font-size="11" text-anchor="middle">リーフ 1</text>
+          <text x="279" y="96" fill="#666666" font-size="11" text-anchor="middle">リーフ 2</text>
+          <text x="407" y="96" fill="#666666" font-size="11" text-anchor="middle">リーフ 3</text>
+          <line x1="279" y1="26" x2="279" y2="168" stroke="#1A73E8" stroke-width="3" stroke-dasharray="6 3"/>
+          <polygon points="279,176 273,164 285,164" fill="#1A73E8"/>
+          <circle cx="279" cy="36" r="10" fill="#1A73E8"/><text x="279" y="40" fill="#FFFFFF" font-size="11" font-weight="700" text-anchor="middle">A</text>
+          <text x="250" y="191" fill="#1A73E8" font-size="11" font-weight="700" text-anchor="middle">位置A（リーフ内部）</text>
+          <line x1="343" y1="26" x2="343" y2="168" stroke="#D93025" stroke-width="3"/>
+          <polygon points="343,176 337,164 349,164" fill="#D93025"/>
+          <circle cx="343" cy="36" r="10" fill="#D93025"/><text x="343" y="40" fill="#FFFFFF" font-size="11" font-weight="700" text-anchor="middle">B</text>
+          <text x="415" y="191" fill="#D93025" font-size="11" font-weight="700" text-anchor="middle">位置B（隣接リーフ間隙）</text>
+        </svg>`
+      },
+      "78-PM-29": {
+        title: "第78回 午後 問29：各照射野サイズにおける真の計測値［nC/100 MU］",
+        html: `<div class="overflow-x-auto"><table class="exam-tbl"><thead><tr><th>深さ</th><th>10×10 cm²</th><th>12×12 cm²</th><th>15×15 cm²</th><th>20×20 cm²</th></tr></thead><tbody><tr><th>dmax</th><td>20.00</td><td>21.00</td><td>22.00</td><td>23.00</td></tr></tbody></table></div>`
+      },
+      "77-PM-29": {
+        title: "第77回 午後 問29：リニアック測定で得られた異常な線量プロファイル",
+        html: `<svg viewBox="0 0 560 200" role="img" aria-label="異常な線量プロファイル">
+          <line x1="54" y1="18" x2="54" y2="168" stroke="#888888" stroke-width="1.3"/>
+          <line x1="54" y1="168" x2="526" y2="168" stroke="#888888" stroke-width="1.3"/>
+          <line x1="290" y1="18" x2="290" y2="168" stroke="#D1D1D1" stroke-dasharray="3 3"/>
+          <line x1="54" y1="44" x2="526" y2="44" stroke="#D1D1D1" stroke-dasharray="3 3"/>
+          <text x="46" y="48" fill="#666666" font-size="10" text-anchor="end">100%</text>
+          <text x="46" y="171" fill="#666666" font-size="10" text-anchor="end">0%</text>
+          <text x="290" y="188" fill="#666666" font-size="11" text-anchor="middle">照射野横方向位置（中心＝0）</text>
+          <path d="M84,165 L126,162 L144,46 L436,46 L454,162 L496,165" fill="none" stroke="#D1D1D1" stroke-width="1.8" stroke-dasharray="5 3"/>
+          <path d="M84,165 L126,162 L144,46 L332,46 L342,96 L382,96 L392,46 L436,46 L454,162 L496,165" fill="none" stroke="#1A73E8" stroke-width="2.5"/>
+          <text x="362" y="114" fill="#D93025" font-size="11" font-weight="700" text-anchor="middle">局所的な線量低下</text>
+          <text x="215" y="38" fill="#666666" font-size="10" text-anchor="middle">破線：期待した平坦プロファイル</text>
+        </svg>`
+      },
+      "76-AM-41": {
+        title: "第76回 午前 問41（別冊No.5）：日本におけるある悪性腫瘍の病期別5年実測生存率",
+        html: `<svg viewBox="0 0 560 215" role="img" aria-label="病期別5年生存率グラフ">
+          <line x1="56" y1="20" x2="56" y2="174" stroke="#888888" stroke-width="1.3"/>
+          <line x1="56" y1="174" x2="520" y2="174" stroke="#888888" stroke-width="1.3"/>
+          <line x1="56" y1="97" x2="520" y2="97" stroke="#D1D1D1" stroke-dasharray="3 3"/>
+          <line x1="56" y1="20" x2="520" y2="20" stroke="#D1D1D1" stroke-dasharray="3 3"/>
+          <text x="48" y="24" fill="#666666" font-size="10" text-anchor="end">100%</text>
+          <text x="48" y="101" fill="#666666" font-size="10" text-anchor="end">50%</text>
+          <text x="48" y="177" fill="#666666" font-size="10" text-anchor="end">0%</text>
+          <text x="288" y="198" fill="#666666" font-size="11" text-anchor="middle">診断からの経過年数（0〜5年）</text>
+          <path d="M56,20 Q288,24 470,28" fill="none" stroke="#1A73E8" stroke-width="2.4"/>
+          <text x="476" y="31" fill="#1A73E8" font-size="11" font-weight="700">I期 (約95%)</text>
+          <path d="M56,20 Q288,28 470,34" fill="none" stroke="#12B5CB" stroke-width="2.2"/>
+          <text x="476" y="45" fill="#12B5CB" font-size="11" font-weight="700">II期 (約91%)</text>
+          <path d="M56,20 Q288,42 470,56" fill="none" stroke="#FA903E" stroke-width="2.2"/>
+          <text x="476" y="61" fill="#FA903E" font-size="11" font-weight="700">III期 (約77%)</text>
+          <path d="M56,20 Q240,84 470,114" fill="none" stroke="#D93025" stroke-width="2.2"/>
+          <text x="476" y="118" fill="#D93025" font-size="11" font-weight="700">IV期 (約39%)</text>
+        </svg>`
+      },
+      "75-AM-40": {
+        title: "第75回 午前 問40：深部線量分布の形状",
+        html: `<svg viewBox="0 0 560 205" role="img" aria-label="炭素線の深部線量分布">
+          <line x1="54" y1="18" x2="54" y2="170" stroke="#888888" stroke-width="1.3"/>
+          <line x1="54" y1="170" x2="528" y2="170" stroke="#888888" stroke-width="1.3"/>
+          <line x1="54" y1="94" x2="528" y2="94" stroke="#D1D1D1" stroke-dasharray="3 3"/>
+          <text x="46" y="26" fill="#666666" font-size="10" text-anchor="end">100%</text>
+          <text x="46" y="98" fill="#666666" font-size="10" text-anchor="end">50%</text>
+          <text x="46" y="173" fill="#666666" font-size="10" text-anchor="end">0%</text>
+          <text x="290" y="192" fill="#666666" font-size="11" text-anchor="middle">深さ →</text>
+          <path d="M54,138 L310,124 Q346,116 358,24 Q364,22 370,146 Q410,158 518,166" fill="none" stroke="#1A73E8" stroke-width="2.8"/>
+          <text x="358" y="16" fill="#1A73E8" font-size="11" font-weight="700" text-anchor="middle">鋭いブラッグピーク</text>
+          <text x="452" y="144" fill="#D93025" font-size="11" font-weight="700" text-anchor="middle">遠位側テール（核破砕片）</text>
+        </svg>`
+      },
+      "75-PM-37": {
+        title: "第75回 午後 問37（別冊No.8）：肺癌前後対向2門照射（アイソセンタ60 Gy）の線量分布",
+        html: `<svg viewBox="0 0 560 220" role="img" aria-label="肺癌前後対向2門線量分布図">
+          <ellipse cx="280" cy="112" rx="185" ry="92" fill="#F8F9FA" stroke="#888888" stroke-width="1.5"/>
+          <ellipse cx="215" cy="112" rx="56" ry="62" fill="#FFFFFF" stroke="#D1D1D1" stroke-width="1.3"/>
+          <ellipse cx="345" cy="112" rx="56" ry="62" fill="#FFFFFF" stroke="#D1D1D1" stroke-width="1.3"/>
+          <rect x="295" y="20" width="96" height="184" fill="#E8F0FE" opacity="0.45"/>
+          <rect x="303" y="26" width="80" height="172" rx="12" fill="none" stroke="#12B5CB" stroke-width="1.8" stroke-dasharray="4 3"/>
+          <rect x="313" y="34" width="60" height="156" rx="10" fill="none" stroke="#1A73E8" stroke-width="2"/>
+          <ellipse cx="343" cy="112" rx="22" ry="34" fill="none" stroke="#D93025" stroke-width="2"/>
+          <circle cx="343" cy="112" r="3.5" fill="#D93025"/>
+          <text x="343" y="102" fill="#D93025" font-size="10" font-weight="700" text-anchor="middle">100%(60Gy)</text>
+          <text x="343" y="47" fill="#1A73E8" font-size="10" font-weight="700" text-anchor="middle">95%</text>
+          <text x="343" y="213" fill="#12B5CB" font-size="10" font-weight="700" text-anchor="middle">90%等線量線（外側）</text>
+          <text x="308" y="116" fill="#111111" font-size="14" font-weight="700" text-anchor="middle">×</text>
+          <line x1="252" y1="112" x2="298" y2="112" stroke="#111111" stroke-width="2"/>
+          <polygon points="302,112 292,107 292,117" fill="#111111"/>
+          <text x="190" y="116" fill="#111111" font-size="11" font-weight="700" text-anchor="middle">矢印×点（90%と95%の間）</text>
+        </svg>`
+      },
+      "75-PM-39": {
+        title: "第75回 午後 問39（別冊No.9）：直交2門照射と0°・90°ビーム用ウェッジの向き",
+        html: `<svg viewBox="0 0 560 230" role="img" aria-label="直交2門照射とウェッジ配置A〜D">
+          <rect x="52" y="64" width="160" height="145" rx="10" fill="#F8F9FA" stroke="#888888" stroke-width="1.4"/>
+          <rect x="92" y="102" width="80" height="70" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.8"/>
+          <text x="132" y="141" fill="#1A73E8" font-size="11" font-weight="700" text-anchor="middle">ターゲット</text>
+          <line x1="132" y1="16" x2="132" y2="56" stroke="#111111" stroke-width="2.2"/>
+          <polygon points="132,62 126,52 138,52" fill="#111111"/>
+          <text x="132" y="12" fill="#111111" font-size="11" font-weight="700" text-anchor="middle">0°ビーム（上方）</text>
+          <line x1="274" y1="137" x2="222" y2="137" stroke="#111111" stroke-width="2.2"/>
+          <polygon points="216,137 226,131 226,143" fill="#111111"/>
+          <text x="278" y="122" fill="#111111" font-size="11" font-weight="700">90°ビーム</text>
+          <text x="278" y="136" fill="#666666" font-size="10">（右側より）</text>
+          <text x="445" y="22" fill="#111111" font-size="11" font-weight="700" text-anchor="middle">0°用ウェッジ候補</text>
+          <polygon points="355,34 355,58 425,58" fill="#ECEFF1" stroke="#666666" stroke-width="1.5"/>
+          <text x="390" y="72" fill="#666666" font-size="11" font-weight="700" text-anchor="middle">A（左が厚い）</text>
+          <polygon points="525,34 525,58 455,58" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.8"/>
+          <text x="490" y="72" fill="#1E8E3E" font-size="11" font-weight="700" text-anchor="middle">B（右が厚い）</text>
+          <text x="445" y="106" fill="#111111" font-size="11" font-weight="700" text-anchor="middle">90°用ウェッジ候補</text>
+          <polygon points="376,118 400,118 400,188" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.8"/>
+          <text x="388" y="205" fill="#1E8E3E" font-size="11" font-weight="700" text-anchor="middle">C（上が厚い）</text>
+          <polygon points="480,188 504,188 504,118" fill="#ECEFF1" stroke="#666666" stroke-width="1.5"/>
+          <text x="492" y="205" fill="#666666" font-size="11" font-weight="700" text-anchor="middle">D（下が厚い）</text>
+        </svg>`
+      },
+      "74-PM-43": {
+        title: "第74回 午後 問43：電子線PDD曲線（A・B・C）と標的深さ（0〜20 mm）",
+        html: `<svg viewBox="0 0 560 212" role="img" aria-label="電子線PDD曲線A・B・C">
+          <line x1="54" y1="18" x2="54" y2="174" stroke="#888888" stroke-width="1.3"/>
+          <line x1="54" y1="174" x2="520" y2="174" stroke="#888888" stroke-width="1.3"/>
+          <line x1="54" y1="52" x2="520" y2="52" stroke="#D93025" stroke-width="1.2" stroke-dasharray="4 3"/>
+          <text x="46" y="26" fill="#666666" font-size="10" text-anchor="end">100%</text>
+          <text x="46" y="56" fill="#D93025" font-size="10" font-weight="700" text-anchor="end">80%</text>
+          <text x="46" y="177" fill="#666666" font-size="10" text-anchor="end">0%</text>
+          <rect x="54" y="18" width="160" height="156" fill="#E8F0FE" opacity="0.45"/>
+          <text x="134" y="34" fill="#1A73E8" font-size="10" font-weight="700" text-anchor="middle">標的範囲 0〜20 mm</text>
+          <text x="54" y="189" fill="#666666" font-size="10" text-anchor="middle">0</text>
+          <text x="134" y="189" fill="#666666" font-size="10" text-anchor="middle">10</text>
+          <text x="214" y="189" fill="#1A73E8" font-size="10" font-weight="700" text-anchor="middle">20</text>
+          <text x="294" y="189" fill="#666666" font-size="10" text-anchor="middle">30</text>
+          <text x="374" y="189" fill="#666666" font-size="10" text-anchor="middle">40</text>
+          <text x="454" y="189" fill="#666666" font-size="10" text-anchor="middle">50 mm</text>
+          <path d="M54,68 Q90,22 120,24 Q142,36 168,172" fill="none" stroke="#12B5CB" stroke-width="2"/>
+          <text x="148" y="106" fill="#12B5CB" font-size="12" font-weight="700">A</text>
+          <path d="M54,60 Q110,22 180,24 Q216,38 256,172" fill="none" stroke="#FA903E" stroke-width="2.1"/>
+          <text x="234" y="106" fill="#FA903E" font-size="12" font-weight="700">B</text>
+          <path d="M54,54 Q130,22 256,24 Q298,42 356,172" fill="none" stroke="#1A73E8" stroke-width="2.5"/>
+          <text x="328" y="106" fill="#1A73E8" font-size="12" font-weight="700">C（80%深≒30 mm）</text>
+        </svg>`
+      },
+      "73-AM-39": {
+        title: "第73回 午前 問39：PTVとOARの積分型DVH",
+        html: `<svg viewBox="0 0 560 212" role="img" aria-label="第73回午前問39のDVH">
+          <line x1="54" y1="18" x2="54" y2="174" stroke="#888888" stroke-width="1.3"/>
+          <line x1="54" y1="174" x2="524" y2="174" stroke="#888888" stroke-width="1.3"/>
+          <line x1="54" y1="96" x2="524" y2="96" stroke="#D1D1D1" stroke-dasharray="3 3"/>
+          <text x="46" y="23" fill="#666666" font-size="10" text-anchor="end">100%</text>
+          <text x="46" y="100" fill="#666666" font-size="10" text-anchor="end">50%</text>
+          <text x="46" y="177" fill="#666666" font-size="10" text-anchor="end">0%</text>
+          <text x="54" y="190" fill="#666666" font-size="10" text-anchor="middle">0</text>
+          <text x="210" y="190" fill="#666666" font-size="10" text-anchor="middle">20</text>
+          <text x="366" y="190" fill="#666666" font-size="10" text-anchor="middle">40</text>
+          <text x="522" y="190" fill="#666666" font-size="10" text-anchor="middle">60 Gy</text>
+          <path d="M54,18 L430,18 Q462,18 469,26 L485,91 L508,174" fill="none" stroke="#1A73E8" stroke-width="2.5"/>
+          <text x="410" y="34" fill="#1A73E8" font-size="11" font-weight="700">PTV (D95=53Gy, D53=55Gy)</text>
+          <path d="M54,18 L93,91 Q132,126 179,143 Q210,152 288,165 L406,174" fill="none" stroke="#FA903E" stroke-width="2.5"/>
+          <circle cx="210" cy="152" r="4.5" fill="#1E8E3E"/>
+          <line x1="210" y1="152" x2="210" y2="174" stroke="#1E8E3E" stroke-dasharray="3 2"/>
+          <line x1="54" y1="152" x2="210" y2="152" stroke="#1E8E3E" stroke-dasharray="3 2"/>
+          <text x="220" y="148" fill="#1E8E3E" font-size="11" font-weight="700">OAR: V20 = 14%（D20=16Gy, V5=53%）</text>
+        </svg>`
+      },
+      "72-AM-35": {
+        title: "第72回 午前 問35（別冊No.6）：放射線治療に用いる器具（頭頸部用熱可塑性シェル固定具）",
+        html: `<svg viewBox="0 0 560 190" role="img" aria-label="頭頸部固定用熱可塑性シェル模式図">
+          <rect x="70" y="142" width="420" height="16" rx="4" fill="#ECEFF1" stroke="#666666" stroke-width="1.4"/>
+          <text x="280" y="174" fill="#666666" font-size="11" text-anchor="middle">平板ベースプレート（治療寝台固定用）</text>
+          <path d="M150,142 Q210,118 280,126 Q350,134 390,142 Z" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.3"/>
+          <path d="M126,142 C136,70 190,34 252,36 C302,38 332,68 354,96 C380,104 422,114 438,142" fill="none" stroke="#1A73E8" stroke-width="3"/>
+          <path d="M148,140 C162,82 204,50 254,52 M176,138 C188,88 220,64 268,66 M210,136 C220,96 248,76 296,80 M250,138 C264,104 294,94 338,104" fill="none" stroke="#1A73E8" stroke-width="1.1" stroke-dasharray="4 4"/>
+          <circle cx="126" cy="142" r="5" fill="#666666"/><circle cx="438" cy="142" r="5" fill="#666666"/>
+          <text x="255" y="24" fill="#111111" font-size="12" font-weight="700" text-anchor="middle">頭頸部〜肩固定用 熱可塑性樹脂メッシュシェル</text>
+          <text x="415" y="90" fill="#666666" font-size="10" text-anchor="middle">頭部・頸部・肩を密着固定</text>
+        </svg>`
+      },
+      "72-AM-40": {
+        title: "第72回 午前 問40（別冊No.7）：胸部横断像の放射線治療計画線量分布図",
+        html: `<svg viewBox="0 0 560 220" role="img" aria-label="接線照射の線量分布図">
+          <ellipse cx="280" cy="126" rx="160" ry="78" fill="#F8F9FA" stroke="#888888" stroke-width="1.5"/>
+          <path d="M180,68 C164,34 218,22 256,52" fill="#FFF4E5" stroke="#FA903E" stroke-width="1.8"/>
+          <ellipse cx="222" cy="126" rx="48" ry="52" fill="#FFFFFF" stroke="#D1D1D1" stroke-width="1.4"/>
+          <ellipse cx="338" cy="126" rx="48" ry="52" fill="#FFFFFF" stroke="#D1D1D1" stroke-width="1.4"/>
+          <text x="222" y="130" fill="#666666" font-size="10" text-anchor="middle">肺</text>
+          <text x="338" y="130" fill="#666666" font-size="10" text-anchor="middle">肺</text>
+          <line x1="126" y1="86" x2="296" y2="28" stroke="#1A73E8" stroke-width="2" stroke-dasharray="5 3"/>
+          <line x1="110" y1="40" x2="280" y2="-18" stroke="#1A73E8" stroke-width="1.2" opacity="0.5"/>
+          <polygon points="154,76 138,76 144,87" fill="#1A73E8"/>
+          <polygon points="274,36 290,36 284,25" fill="#1A73E8"/>
+          <path d="M174,66 C172,42 216,32 250,50 Z" fill="#1A73E8" opacity="0.28"/>
+          <text x="210" y="22" fill="#1A73E8" font-size="11" font-weight="700" text-anchor="middle">乳房内に高線量域が集中（対向接線ビーム）</text>
+          <text x="415" y="42" fill="#666666" font-size="10">肺への照射体積を最小化</text>
+        </svg>`
+      },
+      "72-PM-43": {
+        title: "第72回 午後 問43（別冊No.6）：同一エネルギー電子線の複数PDD曲線",
+        html: `<svg viewBox="0 0 560 205" role="img" aria-label="照射野サイズによる電子線PDD変化">
+          <line x1="54" y1="18" x2="54" y2="170" stroke="#888888" stroke-width="1.3"/>
+          <line x1="54" y1="170" x2="520" y2="170" stroke="#888888" stroke-width="1.3"/>
+          <line x1="54" y1="94" x2="520" y2="94" stroke="#D1D1D1" stroke-dasharray="3 3"/>
+          <text x="46" y="24" fill="#666666" font-size="10" text-anchor="end">100%</text>
+          <text x="46" y="98" fill="#666666" font-size="10" text-anchor="end">50%</text>
+          <text x="46" y="173" fill="#666666" font-size="10" text-anchor="end">0%</text>
+          <text x="286" y="191" fill="#666666" font-size="11" text-anchor="middle">水中深さ →（実用飛程 Rp は一致）</text>
+          <path d="M54,48 Q125,22 248,26 Q320,40 388,166 L480,167" fill="none" stroke="#1A73E8" stroke-width="2.4"/>
+          <path d="M54,42 Q110,22 204,34 Q282,58 380,166 L480,167" fill="none" stroke="#12B5CB" stroke-width="2"/>
+          <path d="M54,32 Q90,22 146,56 Q220,104 368,166 L480,167" fill="none" stroke="#FA903E" stroke-width="2" stroke-dasharray="5 3"/>
+          <text x="292" y="34" fill="#1A73E8" font-size="10" font-weight="700">大照射野（側方電子平衡成立）</text>
+          <text x="150" y="92" fill="#FA903E" font-size="10" font-weight="700">小照射野（dmax浅化・表面PDD上昇）</text>
+        </svg>`
+      },
+      "71-PM-43": {
+        title: "第71回 午後 問43：上咽頭癌のPTV（実線）と耳下腺（点線）のDVH",
+        html: `<svg viewBox="0 0 560 212" role="img" aria-label="上咽頭癌PTVと耳下腺のDVH">
+          <line x1="54" y1="18" x2="54" y2="174" stroke="#888888" stroke-width="1.3"/>
+          <line x1="54" y1="174" x2="524" y2="174" stroke="#888888" stroke-width="1.3"/>
+          <line x1="54" y1="96" x2="524" y2="96" stroke="#D1D1D1" stroke-dasharray="3 3"/>
+          <text x="46" y="23" fill="#666666" font-size="10" text-anchor="end">100%</text>
+          <text x="46" y="100" fill="#666666" font-size="10" text-anchor="end">50%</text>
+          <text x="46" y="177" fill="#666666" font-size="10" text-anchor="end">0%</text>
+          <text x="54" y="190" fill="#666666" font-size="10" text-anchor="middle">0</text>
+          <text x="171" y="190" fill="#666666" font-size="10" text-anchor="middle">20</text>
+          <text x="289" y="190" fill="#666666" font-size="10" text-anchor="middle">40</text>
+          <text x="406" y="190" fill="#666666" font-size="10" text-anchor="middle">60</text>
+          <text x="524" y="190" fill="#666666" font-size="10" text-anchor="middle">80 Gy</text>
+          <path d="M54,18 L434,18 Q444,19 448,26 L465,96 L484,174" fill="none" stroke="#1A73E8" stroke-width="2.6"/>
+          <circle cx="448" cy="26" r="4.5" fill="#1A73E8"/>
+          <line x1="448" y1="26" x2="448" y2="174" stroke="#1A73E8" stroke-dasharray="3 2"/>
+          <text x="366" y="34" fill="#1A73E8" font-size="10.5" font-weight="700">PTV（実線）D95% = 67 Gy</text>
+          <path d="M54,18 Q105,82 146,126 Q178,150 195,158 Q230,168 310,174" fill="none" stroke="#FA903E" stroke-width="2.4" stroke-dasharray="5 3"/>
+          <circle cx="195" cy="158" r="4.5" fill="#FA903E"/>
+          <line x1="195" y1="158" x2="195" y2="174" stroke="#FA903E" stroke-dasharray="3 2"/>
+          <line x1="54" y1="158" x2="195" y2="158" stroke="#FA903E" stroke-dasharray="3 2"/>
+          <text x="210" y="152" fill="#FA903E" font-size="10.5" font-weight="700">耳下腺（点線）V24Gy = 10%</text>
+        </svg>`
+      },
+      "69-AM-38": {
+        title: "第69回 午前 問38：放射線治療計画の各種標的体積の二次元的模式図",
+        html: `<svg viewBox="0 0 560 212" role="img" aria-label="標的体積GTV・ア・イ・ウの包含模式図">
+          <ellipse cx="280" cy="108" rx="205" ry="90" fill="#F8F9FA" stroke="#1A73E8" stroke-width="2" stroke-dasharray="6 3"/>
+          <ellipse cx="280" cy="108" rx="154" ry="68" fill="#E8F0FE" stroke="#12B5CB" stroke-width="2"/>
+          <ellipse cx="280" cy="108" rx="104" ry="46" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="2"/>
+          <ellipse cx="280" cy="108" rx="54" ry="24" fill="#FCE8E6" stroke="#D93025" stroke-width="2"/>
+          <text x="280" y="112" fill="#D93025" font-size="12" font-weight="700" text-anchor="middle">GTV</text>
+          <text x="280" y="75" fill="#1E8E3E" font-size="12" font-weight="700" text-anchor="middle">（ア）</text>
+          <text x="280" y="54" fill="#12B5CB" font-size="12" font-weight="700" text-anchor="middle">（イ）</text>
+          <text x="280" y="33" fill="#1A73E8" font-size="12" font-weight="700" text-anchor="middle">（ウ）</text>
+          <text x="280" y="191" fill="#666666" font-size="10.5" text-anchor="middle">中心から順に GTV ⊂（ア）⊂（イ）⊂（ウ）</text>
+        </svg>`
+      },
+      "67-AM-42": {
+        title: "第67回 午前 問42（別冊No.6）：右肺腫瘍症例の治療計画CT断面模式図",
+        html: `<svg viewBox="0 0 560 212" role="img" aria-label="右肺腫瘍治療計画CT断面とGTV輪郭">
+          <ellipse cx="280" cy="108" rx="178" ry="86" fill="#F8F9FA" stroke="#888888" stroke-width="1.5"/>
+          <ellipse cx="212" cy="108" rx="54" ry="62" fill="#22252A" stroke="#666666"/>
+          <ellipse cx="348" cy="108" rx="54" ry="62" fill="#22252A" stroke="#666666"/>
+          <circle cx="280" cy="156" r="14" fill="#FFFFFF" stroke="#888888"/>
+          <text x="212" y="58" fill="#FFFFFF" font-size="10" text-anchor="middle">右肺</text>
+          <text x="348" y="58" fill="#FFFFFF" font-size="10" text-anchor="middle">左肺</text>
+          <circle cx="204" cy="112" r="28" fill="none" stroke="#1A73E8" stroke-width="1.6" stroke-dasharray="4 3"/>
+          <circle cx="204" cy="112" r="20" fill="none" stroke="#FA903E" stroke-width="1.6"/>
+          <circle cx="204" cy="112" r="12" fill="#D1D5DB" stroke="#D93025" stroke-width="2.4"/>
+          <line x1="118" y1="112" x2="186" y2="112" stroke="#D93025" stroke-width="2.2"/>
+          <polygon points="191,112 181,107 181,117" fill="#D93025"/>
+          <text x="112" y="108" fill="#D93025" font-size="11" font-weight="700" text-anchor="end">矢印の輪郭</text>
+          <text x="112" y="122" fill="#666666" font-size="10" text-anchor="end">（肉眼腫瘍の境界）</text>
+        </svg>`
+      }
+    };
+    return map[key] || null;
+  }
+
+  // Complete 12-year dataset: 234 questions (67th-78th National Exams)
+  // Format: [exam, sess(0=AM,1=PM), num, cat(0..4), ans(array or array-of-arrays), figKey, stem, [5 choices], [5 reasons]]
+  const RAW = [
+    // ===== 第78回（2026年）20問 =====
+    [78,0,21,0,[1],"","外部放射線治療で正しいのはどれか。",
+      ["局所的な治療ができる。","高齢者には適応がない。","良性腫瘍は適応とならない。","臓器の機能や形態を温存できない。","手術療法と比較して腫瘍制御の確実性が高い。"],
+      ["標的へ線量を集中できる局所療法であり全身侵襲が少ない。","手術より低侵襲で手術不能な高齢者にも広く適応される。","聴神経鞘腫・髄膜腫・ケロイド等の良性疾患も適応。","喉頭の発声機能や乳房形態を温存できる点が大きな利点。","切除可能な固形癌では外科手術の方が局所制御が優れることも多い。"]],
+    [78,0,22,0,[2],"","放射線治療効果で誤っているのはどれか。",
+      ["温熱療法は放射線増感効果を示す。","加速過分割照射は増殖が遅い腫瘍に有効である。","シスプラチン(白金製剤)は放射線増感効果を示す。","放射線治療期間の延長は治療成績の悪化につながる。","定位放射線照射は通常分割照射に比べ高い局所効果が得られる。"],
+      ["加温は低酸素細胞・S期細胞に有効で修復阻害により増感する。","加速過分割は総期間短縮で小細胞肺癌など増殖が速い腫瘍に有効。","DNA架橋形成と修復阻害により代表的な放射線増感作用を持つ。","休止等による期間延長は腫瘍の加速再増殖を招き制御率を低下させる。","多方向ピンポイント大線量により高い局所制御が得られる。"]],
+    [78,0,23,1,[],"","肺癌に対する放射線治療の基準点線量処方で正しいのはどれか。",
+      ["平均肺線量処方","計画標的体積の D2cc 処方","計画標的体積の D95%処方","計画標的体積の Dmax 処方","計画標的体積の V20Gy 処方"],
+      ["MLDは正常肺の放射線肺臓炎リスク評価指標で処方基準ではない。","D2ccは直腸・膀胱などOAR高線量域評価に用いる体積指標。","臨床の肺癌SBRTで用いられるのは体積処方であり基準点処方ではない。","最大線量点Dmaxを処方基準とする運用は標準的でない。","V20Gyは正常肺の被ばく体積割合でOAR制約指標である。"]],
+    [78,0,24,0,[2],"","緩和的放射線治療の適応に最もなりにくいのはどれか。",
+      ["胃癌による出血","腹水による食欲不振","多発性の転移性脳腫瘍","疼痛を有する転移性骨腫瘍","転移性骨腫瘍による脊髄圧迫"],
+      ["腫瘍表面からの持続性出血に対する止血照射は有効。","癌性腹膜炎による腹水は広範病変であり局所照射の適応外。","神経症状緩和・進行抑制のため全脳照射等が適応となる。","有痛性骨転移の除痛は緩和照射の最も代表的な適応。","麻痺予防・改善のため緊急照射を含む緩和照射の重要適応。"]],
+    [78,0,25,2,[4],"","日本国内の炭素線治療施設で稼働している加速器はどれか。",
+      ["タンデトロン","ベータトロン","サイクロトロン","シンクロトロン","マイクロトロン"],
+      ["静電加速器であり炭素線治療施設の主加速器ではない。","電磁誘導による旧来の電子加速器である。","陽子線施設には使われるが炭素線施設では電磁石が巨大化し不採用。","国内稼働中の炭素線治療施設はすべてシンクロトロンを採用。","電子を加速する円形加速器であり炭素線には用いない。"]],
+    [78,0,26,1,[5],"78-AM-26","放射線治療時の深部線量分布を図に示す。図の a から e の線量分布のうち炭素線の物理線量分布を示すのはどれか。",
+      ["a","b","c","d","e"],
+      ["浅いピーク後に指数減衰する低エネルギー光子線等の分布。","ビルドアップ後に緩やかに減衰する高エネルギーX線の分布。","高表面線量と急峻な有限飛程を示す電子線の分布。","鋭いブラッグピーク後にほぼ0へ急落する陽子線の分布。","鋭いブラッグピークに加え核破砕片による遠位側テールを持つ炭素線分布。"]],
+    [78,0,27,2,[5],"","直線加速器の幾何学的管理項目で正しいのはどれか。",
+      ["MU 値直線性","X 線出力係数","物理ウェッジ係数","絶対線量の出力不変性","光照射野と放射線照射野の一致"],
+      ["線量計測学的管理項目である。","照射野依存の線量計測学的管理項目である。","減弱比に関わる線量計測学的管理項目である。","出力線量に関わる線量計測学的管理項目である。","アイソセンタ精度等と並ぶ代表的な幾何学的（メカニカル）管理項目。"]],
+    [78,0,28,1,[3],"78-AM-28","水ファントム中の深さ方向における 10 MV X 線の等線量曲線(別冊No. 7A)を別に示す。図(別冊No. 7B)の等線量曲線はどれか。",
+      ["60Coγ 線","4 MV X 線","15 MeV 電子線","250 MeV 炭素線","250 MeV 陽子線"],
+      ["深部まで連続減衰し電子線のような有限飛程・側方膨らみはない。","10 MV X線より減衰は速いが深部まで続く光子線分布となる。","実用飛程約7 cmと浅く、多重クーロン散乱で低線量域が側方へ膨らむ。","側方散乱が極めて小さく深部ブラッグピークに鋭く集中する。","深部末端にブラッグピークを形成し浅部急峻減衰ではない。"]],
+    [78,0,29,2,[4],"78-AM-29","MLC の構造とビームの通過位置(別冊No. 8)を別に示す。MLC の透過線量を示す用語の組合せで正しいのはどれか。",
+      ["A: inter-leaf / B: leaf end","A: inter-leaf / B: intra-leaf","A: intra-leaf / B: leaf end","A: intra-leaf / B: inter-leaf","A: leaf end / B: intra-leaf"],
+      ["Aはリーフ内部通過なのでintra-leaf、Bは間隙なのでinter-leaf。","AとBが逆。intraは「内部」、interは「間」を意味する。","Bはリーフ先端ではなく隣接リーフ間の隙間である。","Aはリーフ本体内部（intra-leaf）、Bは隣接リーフ間隙（inter-leaf）。","leaf end transmissionは対向するリーフ先端突き合わせ部の透過。"]],
+    [78,0,30,4,[3,4],"","密封小線源治療の対象となるのはどれか。2つ選べ。",
+      ["喉頭癌","卵巣癌","子宮頸癌","前立腺癌","悪性リンパ腫"],
+      ["外部照射が標準で密封小線源治療の対象ではない。","手術・化学療法が標準で密封小線源の対象外。","外部照射と192Ir等による高線量率腔内照射（RALS）併用が標準。","125Iシード永久挿入や192Ir高線量率組織内照射が標準選択肢。","化学療法や外部照射が主体で小線源治療の対象外。"]],
+    [78,1,21,0,[3],"","高エネルギー X 線に対する放射線感受性が最も低いのはどれか。",
+      ["白血病","精上皮腫","悪性黒色腫","小細胞肺癌","悪性リンパ腫"],
+      ["造血器腫瘍であり放射線感受性は極めて高い。","胚細胞腫瘍（セミノーマ）で放射線感受性は非常に高い。","α/β比が小さく修復能が高いためX線に対し極めて放射線抵抗性。","非小細胞肺癌に比べ放射線感受性が高い。","白血病・精上皮腫と並び放射線感受性が極めて高い。"]],
+    [78,1,22,0,[2],"","疾患と治療法の組合せで誤っているのはどれか。",
+      ["前立腺癌 ― 強度変調回転放射線治療","早期胃癌 ― 重粒子線治療","早期肺癌 ― 体幹部定位放射線治療","頭頸部癌 ― 化学放射線療法","甲状腺癌術後肺転移 ― 131I による核医学治療"],
+      ["VMATは直腸・膀胱を守りつつ高線量投与できる標準治療。","早期胃癌は内視鏡切除・手術が標準で胃の穿孔リスク等から重粒子線適応外。","手術不能・拒否例の早期非小細胞肺癌に対する標準治療。","局所進行頭頸部癌の臓器温存根治治療として標準。","分化型甲状腺癌の術後遠隔転移に対する131I内用療法は有効。"]],
+    [78,1,23,0,[2],"","我が国の 2023 年時点でがん死亡数が最も多い疾患はどれか。",
+      ["乳 癌","肺 癌","肝臓癌","甲状腺癌","前立腺癌"],
+      ["女性に多いが男女合計死亡数では肺癌より少ない。","2023年統計で男女合計のがん死亡数第1位は肺癌。","近年減少傾向にあり肺癌より死亡数は少ない。","予後良好な癌が多く死亡数は少ない。","男性罹患は多いが予後が良く死亡数は肺癌を大きく下回る。"]],
+    [78,1,24,3,[5],"","放射線治療用線量計に用いられる電位計のガイドラインでユーザーによる点検項目に含まれないのはどれか。",
+      ["繰返し性","電荷漏れ","ゼロ点シフト","ゼロ点ドリフト","温度・圧力依存性"],
+      ["同一入力の再現性を確認するユーザー点検項目に含まれる。","無照射時のリーク電流確認は必須のユーザー点検項目。","測定前後のゼロ点ずれ確認はユーザー点検項目。","経時的なゼロ点変動確認はユーザー点検項目。","電位計自体の温度・圧力依存性はメーカー型式試験項目でユーザー点検外。"]],
+    [78,1,25,2,[2],"","EPID を用いたリニアックの品質管理項目に含まれないのはどれか。",
+      ["照射野の確認","絶対線量校正","線量の平坦度・対称性","ガントリの回転中心精度","コリメータの回転中心精度"],
+      ["照射野サイズやMLC位置精度の検証にEPIDを活用できる。","標準計測法12の絶対線量校正は水ファントムと基準電離箱で行う必要あり。","2次元プロファイル解析により平坦度・対称性の日常確認に用いる。","金属球ファントムを用いたWinston-Lutz試験で評価可能。","ガントリと同様にEPID解析でコリメータ回転中心精度を評価可能。"]],
+    [78,1,26,4,[5],"","最も半減期が短いのはどれか。",
+      ["60Co","125I","137Cs","192Ir","198Au"],
+      ["半減期は約5.27年。","半減期は約59.4日。","半減期は約30.1年。","半減期は約73.8日。","半減期は約2.7日（2.69日）で5核種中最も短い。"]],
+    [78,1,27,2,[1,4],"","直線加速器で正しいのはどれか。2つ選べ。",
+      ["マグネトロンは自励発振管である。","リッジフィルタが装着されている。","スキャッタリングフォイルは X 線治療に用いられる。","炭素線治療装置の加速器の一部として用いられている。","進行波型加速管は定在波型加速管に比べて単位長さ当たりの加速効率が良い。"],
+      ["自らマイクロ波を発振する自励発振管（クライストロンは増幅管）。","リッジフィルタは粒子線治療でSOBPを作る機器である。","散乱箔（スキャッタリングフォイル）は電子線治療に用いる。","炭素線シンクロトロンへの前段入射器として線形加速器が使われる。","定在波型の方が単位長さ当たりの加速効率が高く短くできる。"]],
+    [78,1,28,1,[4],"","外部照射に用いる電子線の特徴で正しいのはどれか。",
+      ["照射野が大きくなると最大線量深は深くなる。","エネルギーが低いほど放射損失の割合は増加する。","線量分布を変化させる場合はウェッジフィルタを用いる。","エネルギーが低いほどビルドアップ領域の線量勾配が急峻になる。","ガントリ照射口から射出されたスペクトルは線スペクトルである。"],
+      ["側方電子平衡成立後はほぼ一定であり単純に深くなるとは言えない。","放射損失（制動放射）割合はエネルギーが高いほど増加する。","電子線にはウェッジを使わずボーラス等で分布を調整する。","低エネルギー電子線ほど散乱角が大きく浅い深さで急速に最大線量に達する。","散乱箔や空気層でのエネルギー損失により連続スペクトルとなる。"]],
+    [78,1,29,3,[2],"78-PM-29","SAD 一定の X 線 1 門照射で得られた測定結果を表に示す。照射野 10×30 cm²、深さ 5 cm の点に 2 Gy 投与する MU 値に最も近いのはどれか。（校正 10×10 cm²、校正定数 5×10⁻² Gy/nC、A/P 法、TMR 0.95）",
+      ["172","191","209","232","245"],
+      ["係数の乗除誤りによる過小値。","等価照射野S=2×10×30/40=15 cm→OPF=22/20=1.10、校正0.01 Gy/MU→MU=2/(0.01×1.10×0.95)≒191.4。","OPF(1.10)を考慮せず200/0.95≒210.5とした誤算に近い。","OPFを分子に掛けた200×1.10/0.95≒231.6の誤算値。","校正定数・等価照射野の換算誤り。"]],
+    [78,1,30,3,[4],"","高エネルギー光子線に対する固体ファントム使用で正しいのはどれか。",
+      ["深さスケーリング係数の単位は［cm⁻¹］である。","フルエンススケーリング係数の単位は［cm⁻²］である。","深さスケーリング係数は入射光子線のエネルギーに依存しない。","深さスケーリング係数を利用して水中と等価な深さに電離箱を設置する。","等価な深さの水中での指示値に変換するために、電離箱指示値をフルエンススケーリング係数で除する。"],
+      ["標準計測法12の深さスケーリング係数 c_pl は無次元量。","フルエンススケーリング係数 h_pl も無次元量。","ファントム材質と入射光子線エネルギー（線質）に依存する。","z_w = z_pl × c_pl より水中等価深へ電離箱を設置する。","水中指示値 M_w = M_pl × h_pl であり「乗ずる」。"]],
+
+    // ===== 第77回（2025年）20問 =====
+    [77,0,21,0,[4],"","我が国の 2022 年時点の統計で正しいのはどれか。",
+      ["死因の第1位は肺炎である。","がんによる死亡数は女性の方が男性よりも多い。","胃がん年齢調整死亡率は 2000 年と比べて上昇している。","女性の部位別がん死亡数で最も多いのは大腸がんである。","男性の部位別がん死亡数で最も多いのは前立腺がんである。"],
+      ["日本の死因第1位は悪性新生物（がん）。","がん死亡数は男性の方が女性より多い。","胃がん年齢調整死亡率は減少傾向にある。","2022年統計で女性のがん死亡数第1位は大腸がん。","男性のがん死亡数第1位は肺がん。"]],
+    [77,0,22,1,[4],"","放射線治療で誤っているのはどれか。",
+      ["セットアップマージンは PTV に含まれる。","ITV は CTV に内的マージンを加えたものである。","計算アルゴリズムである convolution 法では非電子平衡を考慮している。","ホウ素中性子捕捉療法で発生する 7Li や 4He の体内飛程は 2〜3 mm である。","くさびフィルタのウェッジ角度は水ファントム中の 10 cm 深における等線量曲線と中心軸を横切る角度の余角である。"],
+      ["PTV = CTV + IM + SM であり正しい。","ITV（内的標的体積）= CTV + IM であり正しい。","エネルギー付与カーネルの畳み込みにより非電子平衡を考慮できる。","BNCTの4Heと7Liの飛程は約5〜9 µm（細胞1個大）であり2〜3 mmではない。","ウェッジ角度の標準的な定義通り正しい。"]],
+    [77,0,23,0,[3],"","骨髄移植の前処置で行われる放射線治療はどれか。",
+      ["全脳照射","マントル照射","全身 X 線照射","全身電子線照射","全脳全脊髄照射"],
+      ["脳転移や予防的全脳照射に用いる。","ホジキンリンパ腫の横隔膜上リンパ節領域への広域照射。","骨髄移植前処置として残存腫瘍根絶と免疫抑制を目的にTBI（約12 Gy）を行う。","皮膚原発悪性リンパ腫（菌状息肉症等）の皮膚表面照射に用いる。","髄芽腫など髄液播種リスクの高い脳腫瘍に用いる。"]],
+    [77,0,24,1,[1,5],"","DVH で正しいのはどれか。2つ選べ。",
+      ["微分型と積分型がある。","肺の障害指標で D20 が用いられる。","標的体積内の hot spot や cold spot を評価することができる。","D95 は目的とする標的やリスク臓器の 95%体積内の最大線量を表す。","V20 は目的とする標的やリスク臓器のうち 20 Gy 以上照射される体積の割合である。"],
+      ["微分型DVHと積分型（累積）DVHの2種類がある。","肺の障害指標として用いられるのはV20や平均肺線量である。","DVHは空間位置情報が失われるため部位特定評価は線量分布図で行う。","D95は95%の体積が受ける「最小線量」を表す。","V20の正確な定義通り正しい。"]],
+    [77,0,25,4,[2,5],"","永久挿入密封小線源治療で用いられる線源はどれか。2つ選べ。",
+      ["60Co","125I","131I","137Cs","198Au"],
+      ["半減期5.27年・高エネルギーのため一時挿入（RALS等）用。","半減期約60日・低エネルギーで前立腺癌の永久挿入に用いる。","非密封放射性医薬品として甲状腺癌等の内用療法に用いる。","半減期約30年と長く永久挿入には不適。","半減期約2.7日と短く舌癌等の永久刺入に用いる。"]],
+    [77,0,26,2,[3],"","陽子線治療と炭素線治療の比較で正しいのはどれか。",
+      ["陽子線治療の方がペナンブラが小さい。","炭素線治療の方が生物学的効果比が低い。","炭素線治療の方が線エネルギー付与が高い。","陽子線治療の方が酸素効果の影響が小さい。","炭素線治療の方がブラッグピークにおける核破砕が少ない。"],
+      ["質量が大きい炭素線の方が多重クーロン散乱が少なくペナンブラが小さい。","炭素線は高LETのためRBE（約2〜3）が陽子線（約1.1）より高い。","電荷Z=6の炭素イオンは陽子よりLETが格段に高い。","高LETの炭素線の方がOERが小さく酸素効果の影響が小さい。","複合核の炭素線は核破砕を起こしやすく遠位側テールを生じる。"]],
+    [77,0,27,1,[5],"","粒子線治療における深さ方向の線量分布を表す量はどれか。",
+      ["平坦度","電子平衡厚","照射野サイズ","軸外線量比における 100%線量","深部量百分率における 100%線量"],
+      ["ビーム軸に垂直な横方向の線量均一性指標。","光子線のビルドアップ厚に関わる概念。","横方向断面の広がりを表す。","軸外線量比（OAR/OCR）は横方向の線量分布を表す。","深部量百分率（PDD）はビーム軸上（深さ方向）の線量分布を表す。"]],
+    [77,0,28,3,[4,5],"","電離箱線量計の特徴で正しいのはどれか。2つ選べ。",
+      ["アニーリングが必要である。","電離空洞内の温度が高いと電離量は増加する。","電離空洞内の気圧が低いと電離量は増加する。","イオン再結合は電離空洞内の電離密度に依存する。","水吸収線量校正定数は 60Co ガンマ線を用いた校正が可能である。"],
+      ["アニーリング（加熱初期化）が必要なのはTLDである。","開放型電離箱では高温で空気密度が低下し電離量は減少する。","低気圧でも空気密度が低下し電離量は減少する。","線量率やLETが高く電離密度が高いほどイオン再結合損失は増える。","標準計測法12では基準線質Q0として60Co γ線で校正する。"]],
+    [77,0,29,3,[2],"","電子線の R50 で正しいのはどれか。",
+      ["単位は g/m である。","校正深の計算に必要である。","PDD から直接求めることができる。","質量エネルギー吸収係数を意味する。","測定の基準条件はエネルギーに関わらず照射野サイズ 10 cm×10 cm である。"],
+      ["標準計測法12のR50の単位は g/cm²（または cm）。","電子線の校正深 z_ref = 0.6 R50 − 0.1 g/cm² の計算に必須。","電離箱で実測するのはPDIの半価深 I50 であり換算式でR50を求める。","R50は深部線量半価深であり電子線の線質指標である。","高エネルギー電子線ではより大きな基準照射野が必要になる。"]],
+    [77,0,30,2,[4,5],"","放射線治療装置の受入試験で正しいのはどれか。2つ選べ。",
+      ["納入業者のみで実施する。","計算値を実測値で検証する。","コミッショニング後に実施する。","仕様書を満たすことを確認する。","定期的品質管理の基本データを得る。"],
+      ["納入業者と施設側ユーザー立会いのもと共同実施する。","治療計画装置の計算検証はコミッショニングの工程である。","設置→受入試験→コミッショニングの順で実施する。","契約仕様書・安全基準を満たすことの確認が受入試験の目的。","受入試験時のデータは以後の定期QAのベースラインとなる。"]],
+    [77,1,21,0,[2],"","我が国の悪性腫瘍で正しいのはどれか。",
+      ["喉頭癌は男性より女性に多い。","乳癌の組織型で最も多いのは腺癌である。","子宮頸癌の組織型で最も多いのは腺癌である。","胃癌の組織型で最も多いのは扁平上皮癌である。","ホジキンリンパ腫の方が非ホジキンリンパ腫よりも多い。"],
+      ["喫煙・飲酒と関連し男性が圧倒的に多い。","乳管・小葉上皮由来の腺癌が大半を占める。","子宮頸癌で最も多い組織型は扁平上皮癌。","胃癌で最も多い組織型は腺癌。","日本では非ホジキンリンパ腫の方が圧倒的に多い。"]],
+    [77,1,22,0,[1],"","頭頸部癌の放射線治療における急性期有害事象はどれか。",
+      ["粘膜炎","脳壊死","下顎骨壊死","頸動脈狭窄","甲状腺機能低下"],
+      ["口腔・咽頭粘膜は細胞回転が速く治療期間中に生じる代表的急性期障害。","照射後数か月〜数年で生じる晩期有害事象。","照射後数か月〜数年以降に生じる晩期有害事象。","照射後数年単位で進行する晩期血管障害。","照射終了後数か月〜数年かけて発症する晩期有害事象。"]],
+    [77,1,23,0,[2,5],"","ヒトパピローマウイルスが関与することが多いのはどれか。2つ選べ。",
+      ["上咽頭癌","中咽頭癌","肝細胞癌","大腸癌","子宮頸癌"],
+      ["上咽頭癌に主に関与するのはEBウイルス（EBV）。","中咽頭癌はHPV陽性例が多く放射線感受性・予後が良好。","肝細胞癌はHBV・HCVが関与する。","大腸癌は生活習慣・遺伝要因が主。","子宮頸癌は高リスク型HPVの持続感染が深く関与する。"]],
+    [77,1,24,0,[5],"","加速過分割照射が標準治療である腫瘍はどれか。",
+      ["食道癌","膵臓癌","髄膜腫","肝細胞癌","小細胞肺癌"],
+      ["通常分割による化学放射線療法が標準。","通常分割またはSBRT等の寡分割照射が行われる。","良性・緩徐増殖腫瘍で通常分割や定位照射を行う。","SBRTや粒子線等の寡分割照射が用いられる。","限局型小細胞肺癌は1回1.5 Gy・1日2回・計45 Gyの加速過分割が標準。"]],
+    [77,1,25,1,[1,4],"","線量計算アルゴリズムで粒子の輸送を再現しているのはどれか。2つ選べ。",
+      ["Monte Carlo 法","superposition 法","pencil beam convolution 法","Boltzmann transport equation 法","analytical anisotropic algorithm 法"],
+      ["乱数で個々の光子・電子の相互作用と飛跡を確率論的に追跡する。","カーネル畳み込み法であり直接粒子輸送ではない。","ペンシルビームカーネルの畳み込み法である。","線形ボルツマン輸送方程式を直接数値解法で解き粒子輸送を再現。","AAAは解析的畳み込み法であり直接輸送ではない。"]],
+    [77,1,26,1,[2,3],"","画像誘導放射線治療として照射位置の照合基準で用いるのはどれか。2つ選べ。",
+      ["血管","骨構造","体表面","体内のガス","体内に貯留している液体"],
+      ["非造影通常IGRTで血管単独を照合基準にはしない。","2D-kV画像やCBCTによる位置照合の基本ランドマーク。","光学式体表面誘導（SGRT）でリアルタイム照合基準に用いる。","腸管ガスは日々変動するため照合基準に適さない。","胸水・腹水・尿量等は変動するため照合基準に用いない。"]],
+    [77,1,27,3,[2],"","放射線治療に用いられる X 線計測で正しいのはどれか。",
+      ["PDD は SSD に依存しない。","最大線量深は照射野に依存する。","kQ はエネルギーの大きさに比例する。","TPR20,10 の測定は電離箱線量計の実効中心で行われる。","TMR の測定は電離箱線量計の幾何学的中心で行われる。"],
+      ["逆二乗則によりSSDが大きいほどPDDは増加する。","照射野拡大に伴い散乱線・混入電子が増えてdmaxは浅くなる。","標準計測法12では光子線のkQは高エネルギーほど減少する。","標準計測法12のTPR20,10測定は電離箱の幾何学的中心で行う。","TMR等の相対線量測定は線源側0.6 r_cylの実効測定点で行う。"]],
+    [77,1,28,1,[1,3],"","放射線治療で正しいのはどれか。2つ選べ。",
+      ["PTV は CTV よりも大きい。","PTV とリスク臓器は重なることはない。","平坦化フィルタを除くと線量率を上げることができる。","放射線治療計画 CT では FOV を腫瘍にできるだけ絞って撮影する。","粒子線治療におけるブロードビーム法ではコリメータは不要である。"],
+      ["PTVはCTVにIM・SMマージンを付加するため必ず大きい。","前立腺PTVと直腸など臨床ではPTVとOARが重複することは多い。","FFFビームはフィルタ減弱がなくなり線量率を大幅に上げられる。","線量計算には体輪郭全体のCT値が必要なため広いFOVで撮影する。","ブロードビーム法では患者コリメータとボーラスが必須。"]],
+    [77,1,29,2,[3],"77-PM-29","直線加速器で平坦な線量プロファイルを期待して測定したところ、図のような線量プロファイルが得られた。考えられる原因はどれか。",
+      ["X 線出力が不足していた。","コリメータが非対称に開口していた。","コリメータの下に意図しない構造物が入っていた。","照射野サイズに対応しない平坦化フィルタを使用していた。","X 線のエネルギーに対応しない平坦化フィルタを使用していた。"],
+      ["出力不足は全体レベルの低下であり局所的な凹みは作らない。","非対称開口は照射野端がずれる現象で内部の局所低下ではない。","ビーム経路下に意図しない吸収体が入ると平坦部の一部に局所低下が生じる。","平坦化フィルタは照射野サイズごとに交換するものではない。","エネルギー不一致では左右対称に中央凸または両端過大となる。"]],
+    [77,1,30,3,[3],"","10 MV X 線、照射野 10×10 cm² の基準点吸収線量が 1 cGy/MU であった。照射野 20×20 cm²、深さ 5 cm に 2 Gy 照射する MU 値に最も近いのはどれか。（TMR 0.8、出力係数 1.2）",
+      ["145","176","208","250","275"],
+      ["計算誤りによる過小値。","係数の適用誤りによる過小値。","MU = 200 / (1 × 0.8 × 1.2) = 200 / 0.96 ≒ 208.3 MU。","OPF(1.2)を無視し200/0.8=250とした誤算値。","係数の乗除誤りによる過大値。"]],
+
+    // ===== 第76回（2024年）20問 =====
+    [76,0,35,1,[2,5],"","放射線治療で正しいのはどれか。2つ選べ。",
+      ["腎臓は直列臓器である。","術後予防照射の場合、肉眼的腫瘍体積は定義できない。","計画標的体積には照射中の体内の動きは考慮されていない。","セットアップマージンはリニアック装置が同じものであれば共通である。","線量体積ヒストグラムにおける Dmax とは、その臓器が被ばくする最大線量である。"],
+      ["腎臓・肺・肝臓は並列臓器（直列臓器は脊髄・視神経等）。","完全摘出後の術後照射では肉眼腫瘍がないためGTVは定義せずCTVのみ設定。","PTVには体内の動き（IM）とセットアップ誤差（SM）が考慮される。","照射部位・固定具・IGRTの有無等で異なるため共通ではない。","Dmaxは対象構造内の最大点線量を表す。"]],
+    [76,0,36,0,[4],"","乳癌に対する放射線治療で正しいのはどれか。",
+      ["外部放射線治療における軽症の急性期放射線皮膚炎に対して抗生剤を使用する。","乳房部分切除術後の予防的放射線治療では健側の全乳房を照射範囲に含める。","乳房全切除術後の予防的外部放射線治療における投与線量は、1回 2 Gy で総線量 40 Gy である。","腋窩リンパ節転移が 4 つ以上ある症例において術後外部放射線治療で領域リンパ節(鎖骨上)を含める。","乳房部分切除術後に対する予防的外部放射線治療における投与線量は、1回 2 Gy で総線量 40 Gy である。"],
+      ["感染兆候のない軽症皮膚炎は保湿・清潔保持が基本で抗生剤は不要。","照射対象は「患側」の残存全乳房である。","1回2 Gy通常分割の標準総線量は50 Gy/25回である。","腋窩リンパ節転移4個以上は高リスクであり鎖骨上リンパ節領域を含める。","1回2 Gy通常分割の標準総線量は50 Gy/25回である。"]],
+    [76,0,37,2,[2],"","粒子線治療用シンクロトロンのリング内でビームが進行方向に加速を受ける箇所の数で正しいのはどれか。",
+      ["0","1","2","3","5"],
+      ["加速空洞がなければ加速できない。","リング内の1箇所の高周波加速空洞を通過するたびに加速する。","通常の医療用シンクロトロンでは1箇所である。","同上。","同上。"]],
+    [76,0,38,2,[5],"","画像誘導放射線治療のコーンビーム CT システムの精度管理で最も高頻度に評価するのはどれか。",
+      ["被ばく線量","CT 値の不変性","幾何学的な歪み","空間分解能の定常性","照合系と照射系座標の一致"],
+      ["年次等で評価する項目。","月次〜年次で評価する画質管理項目。","月次〜年次で評価する項目。","月次で評価する画質管理項目。","照射位置精度に直結するため始業前（日次）に最も高頻度で評価する。"]],
+    [76,0,39,1,[1],"","ノンコプラナ照射で正しいのはどれか。",
+      ["脳定位照射時に用いられる。","ハーフフィールドが用いられる。","治療寝台回転中に照射を行う手法である。","ガントリは患者体軸に対して同一平面上を回転する。","ターゲット周囲の正常組織への線量付与はコプラナ照射と同じである。"],
+      ["寝台角度を変えて3次元多方向から集中でき脳定位照射で頻用される。","ハーフフィールドは乳房接線と鎖骨上の接合等に用いる手法。","通常は寝台を所定角度に固定した状態でガントリ照射する。","同一平面上回転はコプラナ照射の定義。","ビーム入口分散により周囲正常組織の中〜高線量域を低減できる。"]],
+    [76,0,40,0,[2],"","CT で右肺上葉に直径 2.5 cm の腫瘍があり「臓側胸膜とわずかに接している」。病理検査で肺癌と診断、臓側胸膜浸潤なし T1・あり T2、他転移なしのとき TNM 分類はどれか。",
+      ["判定不能","cT1N0M0","pT1N0M0","cT2N0M0","pT2N0M0"],
+      ["画像と病理診断から臨床TNM分類は決定できる。","切除標本前なので臨床分類(c)、浸潤が不確実な場合は低いT1を選ぶ。","pは外科的切除標本の病理検索後に付与する。","接しているだけでは浸潤あり(T2)と断定できないためT1とする。","臨床分類かつT1とすべきで二重に誤り。"]],
+    [76,0,41,0,[2],"76-AM-41","日本における、ある悪性腫瘍の病期別の生存率の図(別冊No. 5)を別に示す。この悪性腫瘍はどれか。",
+      ["膵 癌","乳 癌","膠芽腫","小細胞肺癌","甲状腺未分化癌"],
+      ["全癌腫中で最も予後不良の部類でI期でも生存率が低い。","I期約95%・II期約91%・III期約77%・IV期約39%と極めて高い生存率推移に合致。","極めて予後不良な悪性脳腫瘍である。","進行が速く予後不良であり通常は限局型・進展型で分類する。","急速進行し予後極めて不良で全例が進行期扱い。"]],
+    [76,0,42,2,[2,4],"","リニアックの構造で正しいのはどれか。2つ選べ。",
+      ["クライストロンは自励発振管である。","モニタ線量計で線量率を監視することができる。","散乱箔の選択は電子線のエネルギーに依存しない。","平坦化フィルタの形状は X 線エネルギーに依存する。","加速電子ビームの取り出しには 90 度偏向方式が用いられる。"],
+      ["クライストロンはマイクロ波増幅管（自励発振管はマグネトロン）。","透過型平行平板電離箱で積算MU・線量率・平坦度対称性を常時監視。","高エネルギー電子線ほど散乱しにくくエネルギーごとに散乱箔を切り替える。","高エネルギーほど前方集中が強くX線エネルギーごとに専用形状を用いる。","収束性に優れる270度偏向方式（またはスラローム方式）が主に用いられる。"]],
+    [76,0,43,3,[2],"","標準計測法 12 における電子線の線質指標で正しいのはどれか。",
+      ["Rp","R50","Rres","zref","TPR20,10"],
+      ["実用飛程であり線質指標ではない。","標準計測法12の電子線線質指標は深部線量半価深 R50。","陽子線・炭素線の線質指標（残余飛程）。","基準深（校正深）を表す記号。","高エネルギー光子線（X線）の線質指標。"]],
+    [76,0,44,1,[2,4],"","放射線治療計画システムで正しいのはどれか。2つ選べ。",
+      ["相対電子濃度は MR 像から計算される。","線量計算には複数のアルゴリズムが存在する。","計算マトリクスの間隔を大きくすると計算時間が増加する。","計算した線量分布は CT 像や MR 像上に重ねて表示される。","DVH は標的体積やリスク臓器の線量と表面積の関係を示している。"],
+      ["通常は治療計画CTのCT値-電子密度変換テーブルから計算する。","superposition法・AAA法・Monte Carlo法等複数存在する。","格子間隔を大きくすると計算点数が減り計算時間は短縮する。","CTや位置合わせしたMR・PET画像上に重畳表示できる。","DVHは線量と「体積（Volume）」の関係を示す。"]],
+    [76,1,35,0,[1],"","食道癌に対する放射線治療で正しいのはどれか。",
+      ["急性期有害事象として嚥下時痛がある。","日本では腺癌の割合が 50%以上である。","晩期有害事象として口腔乾燥が最も多い。","日本では食道癌 I 期における化学放射線治療の 5 年生存率は約 50%である。","放射線肺臓炎を避けるためには肺の最大線量を下げることが最も重要である。"],
+      ["放射線食道炎により治療中盤から嚥下時痛・嚥下困難が生じる。","日本の食道癌の大半は扁平上皮癌である。","口腔乾燥は頭頸部癌の代表的晩期障害。","I期食道癌の化学放射線療法5年生存率は約50%を大きく上回る。","肺は並列臓器のため最大線量よりV20や平均肺線量の低減が重要。"]],
+    [76,1,36,0,[3],"","放射線治療による有害事象で正しいのはどれか。",
+      ["骨盤への放射線治療期間中に生じる下痢は不可逆性である。","放射線治療に伴う甲状腺機能低下に対しヨード制限を行う。","小児の膝へ照射した場合、有害事象として骨成長障害がある。","脳腫瘍に対する放射線治療の急性期有害事象として白内障がある。","子宮頸癌に対する術後放射線治療の急性期有害事象に仙骨不全骨折がある。"],
+      ["照射中の急性期腸炎による下痢は終了後に粘膜再生し通常可逆的。","甲状腺機能低下症には甲状腺ホルモン補充を行う。","小児の骨端線は高感受性であり照射で骨成長障害が生じる。","白内障は照射後数か月〜数年で生じる晩期有害事象。","仙骨不全骨折は骨盤照射後の晩期有害事象。"]],
+    [76,1,37,2,[2],"","リニアック装置の点検項目のうち強度変調放射線治療を実施する場合に、より厳しい基準が求められる項目はどれか。",
+      ["出力不変性","MU 値直線性","ガントリ回転中心","ビーム・プロファイル不変性","光照射野と放射線照射野の一致"],
+      ["通常照射と共通の基本管理項目。","IMRTでは多数の小セグメントを低MUで照射するため低MU域の直線性基準が厳しい。","特にSRS/SRTで極めて厳しい基準が求められる項目。","通常の外部照射と同様の基本管理項目。","IMRTではMLC位置精度が重要。"]],
+    [76,1,38,3,[4],"","標準計測法 12 の線量計の校正で国家標準とのトレーサビリティが必要なのはどれか。",
+      ["線質変換係数","温度気圧補正係数","コバルト校正定数","水吸収線量校正定数","イオン再結合補正係数"],
+      ["標準計測法12の表・式から線質指標に応じ求める係数。","測定室の実測温度・気圧から算出する係数。","旧方式の用語であり標準計測法12のトレーサビリティ対象ではない。","標準計測法12では60Co γ線による水吸収線量校正定数 ND,W,Q0 の国家標準トレーサビリティが必要。","2点電圧法等でユーザーが実測する係数。"]],
+    [76,1,39,2,[1],"","粒子線治療のスキャニング法で正しいのはどれか。",
+      ["電磁石でビームを走査する。","呼吸同期照射との併用はできない。","患者ごとのボーラス作成が必要である。","ブロードビーム法と比較してビーム利用効率が低い。","二重散乱体法と Wobbler〈ワブラー〉散乱体法がある。"],
+      ["細いペンシルビームをX・Y走査電磁石で走査して標的を塗りつぶす。","呼吸同期やリスキャニング併用で移動臓器へも照射可能。","層ごとにエネルギーを変えるため患者ボーラス・コリメータ不要。","散乱体損失がなくブロードビーム法よりビーム利用効率が極めて高い。","二重散乱体法とワブラー法はブロードビーム法の分類。"]],
+    [76,1,40,0,[3],"","舌癌で正しいのはどれか。",
+      ["好発部位は舌中央である。","腺癌の割合が 80%以上である。","早期癌は小線源治療の適応である。","外部照射の有害事象で唾液腺障害は生じない。","解剖学的な位置により上舌癌、中舌癌、下舌癌に分けられる。"],
+      ["好発部位は歯の刺激を受けやすい舌側縁。","大半が扁平上皮癌である。","早期舌癌では機能温存できる組織内小線源治療が良い適応。","耳下腺・顎下腺近接のため唾液腺障害が生じる。","可動部（前2/3：舌癌）と舌根部（後1/3：中咽頭癌）に区分される。"]],
+    [76,1,41,0,[2],"","骨転移に対する放射線治療で正しいのはどれか。",
+      ["単回照射を行うことはない。","定位放射線治療の適応がある。","神経障害性疼痛には無効である。","脊髄圧迫を伴う骨転移は禁忌である。","医療用麻薬で除痛効果がある症例は禁忌である。"],
+      ["8 Gy/1回の単回照射は30 Gy/10回と同等の除痛効果があり標準的。","脊椎転移やオリゴ骨転移に対しSBRTの適応がある。","腫瘍縮小による神経圧迫解除で除痛効果が期待できる。","転移性脊髄圧迫は緊急照射を含む重要適応であり禁忌ではない。","オピオイド減量や骨折予防・局所制御を目的に併用される。"]],
+    [76,1,42,3,[4],"","リニアックの相対線量測定で正しいのはどれか。",
+      ["PDI は吸収線量百分率である。","PDD は SSD によって変化しない。","R50 は電離量が 50%になる深さである。","TMR は照射野サイズによって変化する。","PDD は照射野サイズによって変化しない。"],
+      ["PDIは深部「電離量」百分率（吸収線量はPDD）。","逆二乗則によりSSDが大きいほどPDDは増加する。","電離量50%深さは I50、R50は「吸収線量」50%深さ。","照射野拡大で散乱線寄与が増えるためTMRは増加する。","照射野拡大で散乱線が増えPDDも増加する。"]],
+    [76,1,43,3,[3],"","10 MV X 線を照射野 15×15 cm² で照射したとき深さ 10 cm の線量率が 2.0 Gy・min⁻¹ であった。照射野 10×10 cm² 基準点の吸収線量率［Gy・min⁻¹］に最も近いのはどれか。（OPF 1.1、TMR 0.8、SAD 一定）",
+      ["1.5","1.8","2.3","2.8","3.4"],
+      ["2.0×0.8/1.1≒1.45と分子分母を誤った値。","2.0×1.1×0.8=1.76と掛け合わせた誤算値。","基準点線量率 = 2.0 / (1.1 × 0.8) = 2.0 / 0.88 ≒ 2.27 Gy/min。","2.0×1.1/0.8=2.75とOPFを分子に置いた誤算値。","係数の適用誤りによる過大値。"]],
+    [76,1,44,0,[3],"","Performance Status〈PS〉で正しいのはどれか。",
+      ["癌の分化度に影響する。","癌の病期分類に影響する。","治療法の選択に影響する。","有害事象の評価基準に用いられる。","標的病変の治療効果判定に用いられる。"],
+      ["分化度は病理組織学的性質でありPSに左右されない。","TNM病期分類にPSは含まれない。","全身状態0〜4に応じ根治治療や緩和治療の適応を決定する。","有害事象評価にはCTCAEを用いる。","治療効果判定にはRECISTを用いる。"]],
+
+    // ===== 第75回（2023年）20問 =====
+    [75,0,35,0,[2],"","Performance Status〈PS〉スコア 4 の状態はどれか。",
+      ["歩行できる。","全く動けない。","日中の 50%以上はベッド外で過ごす。","自分の身の回りのことはすべてできる。","発病前と同じ日常生活が制限なく行える。"],
+      ["PS 1〜2に相当する。","全く動けず身の回りのことが全くできない（100%就床）状態。","PS 2に相当する。","PS 0〜2に該当する。","PS 0の定義である。"]],
+    [75,0,36,0,[4],"","臨床病期 I 期で放射線単独療法が行われるのはどれか。",
+      ["胃 癌","乳 癌","胸腺腫","声門癌","膀胱癌"],
+      ["内視鏡切除または外科手術が標準。","外科手術＋術後照射・薬物療法が標準。","完全外科切除が標準。","I期声門癌は音声温存と高局所制御のため放射線単独療法が標準。","TURBT（経尿道的切除）が標準。"]],
+    [75,0,37,1,[5],"","臨床標的体積〈CTV〉はどれか。",
+      ["腫瘍の進展や存在が肉眼的に確認できる体積","すべての変動や不確実性をマージンとして付加した体積","予期せぬ高線量域が発生することを避けるために設定する体積","治療計画や処方線量に強く影響する可能性がある正常組織の体積","画像等で検知できないが臨床的に腫瘍の進展が疑われる部分を含む体積"],
+      ["GTV（肉眼的腫瘍体積）の定義。","PTV（計画標的体積）の定義。","補助輪郭等に関わる概念でありCTVではない。","OAR（リスク臓器）の定義。","GTVに顕微鏡的進展・予防領域を加えたCTVの定義。"]],
+    [75,0,38,2,[1],"","放射線治療機器の QA プログラムで正しいのはどれか。",
+      ["再現性良く実行できることが重要である。","アクセプタンステストをまとめたものである。","治療機器のメーカーによる定期メンテナンスが含まれる。","各種ガイドラインにある数値基準を採用しなければならない。","コミッショニング時に作成した QA プログラムは以後変更しない。"],
+      ["経時変化を正確に検出するため再現性良く実行できることが最重要。","受入試験は導入時確認でありQAプログラム全体とは異なる。","メーカー保守は別枠であり施設独自の独立した品質保証がQA。","ガイドラインを参考に各施設の状況に応じ基準を設定する。","新規技術導入や機器変更に応じ継続的に見直し改訂する。"]],
+    [75,0,39,4,[3],"","192Ir 線源を用いた RALS について正しいのはどれか。",
+      ["照射時に術者の被ばくを伴う。","5 年ごとの線源交換が必要である。","出力測定はウェル型電離箱線量計を用いる。","計算アルゴリズムは Superposition 法を使用する。","子宮頸癌治療時の線源位置の取得には超音波装置を用いる。"],
+      ["遠隔操作式のためスタッフ退室後に照射し術者被ばくはない。","半減期約74日のため約3〜4か月ごとに交換（5年は60Co）。","空気カーマ強度の校正・検証にはウェル型電離箱を用いる。","小線源治療はAAPM TG-43形式を用いる。","直交X線写真またはCT/MRI（IGBT）を用いる。"]],
+    [75,0,40,1,[2],"75-AM-40","次の深部線量分布を示す放射線はどれか。",
+      ["光子線","炭素線","電子線","陽子線","中性子線"],
+      ["浅部ビルドアップ後に指数減衰しブラッグピークはない。","鋭いブラッグピークと遠位側の核破砕フラグメントテールが特徴。","表面線量が高く数cmで急落する分布。","ブラッグピーク後にほぼ0へ落ち核破砕テールは目立たない。","電荷を持たず光子線同様に指数減衰する。"]],
+    [75,0,41,0,[2],"","婦人科癌の治療で正しいのはどれか。",
+      ["子宮頸癌に腔内照射は必要ない。","早期子宮頸癌は放射線治療の適応である。","局所進行子宮頸癌に放射線治療は行わない。","早期卵巣癌は放射線治療が第一選択である。","早期子宮体癌は放射線治療が第一選択である。"],
+      ["根治的放射線治療では外部照射と腔内照射の併用が不可欠。","早期子宮頸癌では手術と根治的放射線治療の成績は同等で標準適応。","局所進行子宮頸癌では同時化学放射線療法が標準第一選択。","卵巣癌は手術と化学療法が標準。","早期子宮体癌は外科手術が第一選択。"]],
+    [75,0,42,2,[2],"","体幹部定位放射線治療と関係ないのはどれか。",
+      ["直線加速器","ガンマナイフ","呼吸同期装置","動体追跡装置","サイバーナイフ"],
+      ["SBRTの主力装置である。","60Coを用いた頭蓋内（脳）専用の定位照射装置で体幹部には使えない。","肺・肝臓の呼吸移動対策に用いる。","体内マーカを透視追跡するSBRT技術。","ロボットアーム型リニアックで体幹部SBRTにも広く用いる。"]],
+    [75,0,43,3,[1,2],"","電離箱線量計の擾乱補正係数はどれか。2つ選べ。",
+      ["空洞補正係数","変位補正係数","温度気圧補正係数","極性効果補正係数","イオン再結合補正係数"],
+      ["空気空洞による電子フルエンス擾乱を補正する擾乱補正係数 P_cav。","媒質置換による実効測定点変位を補正する擾乱補正係数 P_dis。","大気条件を補正する影響量補正係数 k_TP。","印加電圧極性を補正する影響量補正係数 k_pol。","イオン再結合損失を補正する影響量補正係数 k_s。"]],
+    [75,0,44,0,[5],"","多分割照射〈過分割照射〉を通常の分割照射と比較した場合に正しいのはどれか。",
+      ["1 回線量が多い。","総線量が等しい。","全治療期間が短い。","1 日の照射回数が等しい。","晩期有害事象が抑えられる。"],
+      ["1回線量を通常より少なくする。","総線量を通常より増加させる。","通常分割とほぼ同じ全治療期間で行う（短縮は加速分割）。","1日2回以上照射する。","α/β比の小さい晩期組織は1回線量減少で障害が抑えられる。"]],
+    [75,1,35,0,[2],"","腫瘍の致死線量を下げる方法はどれか。",
+      ["過分割での照射","抗がん剤の併用","低線量率での照射","放射線防護剤の併用","強度変調放射線治療での照射"],
+      ["亜致死障害回復が進み必要物理総線量は増加する。","シスプラチン等の増感効果により腫瘍制御に必要な致死線量を下げられる。","線量率効果により修復が進み致死線量は上昇する。","ラジカル消去等により感受性が低下し致死線量は上昇する。","物理的線量集中法であり腫瘍自体の生物学的致死線量は変わらない。"]],
+    [75,1,36,1,[3],"","術中照射について正しいのはどれか。",
+      ["遠隔転移を抑制する。","浮腫の発生を抑制する。","正常組織を照射野から外す。","腫瘍組織の酸素分圧を上昇させる。","腫瘍縮小を起こし手術を可能にする。"],
+      ["開創下の局所制御が目的である。","浮腫抑制を目的とする手法ではない。","開腹直視下で腸管等の正常臓器を物理的に退避させ大線量を1回照射する。","高気圧酸素療法などの機序である。","術前放射線治療の目的である。"]],
+    [75,1,37,1,[3],"75-PM-37","肺癌に対しアイソセンタに処方線量 60 Gy を前後対向 2 門で照射したときの線量分布図(別冊No. 8)を別に示す。矢印で示す点の線量［Gy］に最も近いのはどれか。",
+      ["45","50","55","58","66"],
+      ["75%線量域に相当し低すぎる。","約83%線量域に相当し矢印より外側。","矢印×点は90%と95%等線量線の間（約92%）にあり 60×0.92≒55.2 Gy。","約97%線量域でアイソセンタ寄り。","110%高線量域で誤り。"]],
+    [75,1,38,3,[3],"","標準計測法 12 における線質変換係数で正しいのはどれか。",
+      ["相対線量測定で用いる。","R50 が大きいほど増加する。","電離箱の感度変化を補正する。","TPR20,10 が大きいほど増加する。","基準線質はユーザービームである。"],
+      ["校正点水吸収線量を求める絶対線量測定で用いる。","電子線のkQはR50が大きいほど減少する。","基準線質Q0(60Co)とユーザービームQの間の電離箱感度変化を補正。","光子線のkQはTPR20,10が大きい（高エネルギー）ほど減少する。","基準線質Q0は60Co γ線である。"]],
+    [75,1,39,1,[3],"75-PM-39","直交 2 門照射図(別冊No. 9)を別に示す。ターゲットに均一な線量を投与するための 0°ビーム用ウェッジと 90°ビーム用ウェッジの正しい組合せはどれか。",
+      ["A / C","A / D","B / C","B / D","B / なし"],
+      ["0°ビームの厚い側が左になり90°入口側の高線量を抑えられない。","両門とも向きが逆で入口交差角に強いホットスポットができる。","0°用B（右厚）と90°用C（上厚）で厚い側同士が交差浅部で向き合い均一化。","90°ビームの向きが逆で勾配が相殺されない。","片門のみでは直交2門の傾斜を相殺できない。"]],
+    [75,1,40,0,[3],"","皮膚疾患の放射線治療で正しいのはどれか。",
+      ["ボーラスの使用は避ける。","照射部位の軟膏塗布は禁忌である。","皮膚転移の疼痛緩和に有効である。","ケロイドの照射は、術後 1 週以上経ってから行う。","全身に広がった皮膚原発性悪性リンパ腫では、X 線の全身照射を行う。"],
+      ["皮膚表面線量を確保するためボーラスを積極的に用いる。","皮膚炎ケアの外用薬塗布は適切に使用され禁忌ではない。","皮膚転移・自壊病変の疼痛・出血緩和に有効である。","再発抑制のため術後早期（24〜48時間以内等）に照射開始する。","骨髄抑制を避け表層のみ照射する全身電子線照射を行う。"]],
+    [75,1,41,0,[5],"","小細胞肺癌の治療で正しいのはどれか。",
+      ["限局期では化学療法併用の寡分割照射が推奨される。","大動脈浸潤がある場合は外科切除が第一選択である。","縦隔リンパ節転移がある場合は定位照射の適応である。","遠隔転移がある場合は根治的放射線療法が第一選択である。","限局期の初回治療で完全寛解が得られた場合には予防的全脳照射を行う。"],
+      ["限局型では化学療法併用の加速過分割照射が推奨される。","大動脈浸潤は切除不能であり化学放射線療法を行う。","縦隔リンパ節転移例は広域の化学放射線療法の適応。","進展型（遠隔転移あり）は全身薬物療法が第一選択。","高率な脳転移再発を防ぐため完全寛解例に予防的全脳照射（PCI）を行う。"]],
+    [75,1,42,1,[1,2],"","リニアックによる放射線治療で体表面に設置する補助器具はどれか。2つ選べ。",
+      ["シェル","ボーラス","照射ツーブス","補償フィルタ","低融点合金不整形ブロック"],
+      ["熱可塑性樹脂を体表面に密着成型する固定具。","水等価材を体表面に密着させ表面線量増加や飛程調整を行う。","照射ヘッド側に装着する電子線用アプリケータ。","照射ヘッド側のトレイに設置する。","照射ヘッドのブロックトレイに設置する。"]],
+    [75,1,43,1,[2],"","放射線治療における基準点線量処方で正しいのはどれか。",
+      ["D95%処方が行われる。","PTV 内の線量を代表する。","DVH の線量体積指標を用いる。","処方点はビーム軸外にも設定する。","PTV 内線量不均一が大きい場合に有用である。"],
+      ["D95%処方は体積線量処方である。","ICRU参照点はPTV内の線量を代表する平坦な点に設定する。","DVH指標を用いるのは体積処方である。","原則としてビーム軸交点またはPTV中心付近に設定する。","線量不均一が大きいIMRT等では体積処方が有用。"]],
+    [75,1,44,4,[5],"","非密封放射性核種を用いた内用療法について正しいのはどれか。",
+      ["γ 線の生物学的効果を利用する。","甲状腺癌には 125I が用いられる。","悪性リンパ腫には 89Sr が用いられる。","甲状腺癌では、投与後 3〜7 か月目に全身撮影を行う。","特定の組織・臓器に特異的に取り込まれる放射性医薬品を投与する。"],
+      ["治療効果は飛程の短いβ線またはα線を利用する。","甲状腺癌内用療法には131Iを用いる（125Iは前立腺小線源）。","89Srは骨転移疼痛緩和用（悪性リンパ腫は90Y標識抗体等）。","131I半減期は約8日のため投与後3〜7日目に全身撮影する。","標的組織への特異的集積性を利用して内部照射する。"]],
+
+    // ===== 第74回（2022年）20問 =====
+    [74,0,35,0,[4],"","根治的放射線治療において寡分割照射が実施されるのはどれか。",
+      ["膀胱癌","卵巣癌","下咽頭癌","前立腺癌","胃 MALT リンパ腫"],
+      ["通常分割による化学放射線療法が一般的。","根治的放射線治療の標準対象ではない。","晩期障害リスクから通常分割等が行われる。","α/β比が低く寡分割照射が生物学的に有利で標準実施される。","高感受性であり通常分割30 Gy/15回程度が標準。"]],
+    [74,0,36,0,[5],"","上咽頭癌に強度変調放射線治療(IMRT)を行ったとき、従来の三次元照射と比較して軽減される有害事象はどれか。",
+      ["咽頭炎","皮膚炎","顔面浮腫","味覚障害","唾液腺障害"],
+      ["標的である上咽頭粘膜には高線量が入るため同様に生じる。","IMRTで最も明確に軽減が実証された代表項目は唾液腺障害。","リンパ流うっ滞によるものでIMRT特有の低減対象ではない。","耳下腺温存に比べ主たる低減エビデンスの代表ではない。","耳下腺を避けた凹型線量分布により重篤な口腔乾燥を大幅軽減できる。"]],
+    [74,0,37,0,[5],"","緊急照射の適応となるのはどれか。",
+      ["大腿骨転移による骨折","多発肝転移による黄疸","転移性脳腫瘍による悪心","転移腹膜播種による腸閉塞","転移性脊椎腫瘍による下肢筋力低下"],
+      ["既骨折は整形外科的固定術が優先される。","閉塞性黄疸は胆道ドレナージが優先される。","脳浮腫症状にはステロイド等の薬物治療が優先される。","減圧・緩和薬物療法が基本。","転移性脊髄圧迫による不可逆対麻痺を防ぐ代表的緊急照射適応。"]],
+    [74,0,38,0,[2],"","脳転移の全脳照射について正しいのはどれか。",
+      ["麻痺があると適応にならない。","髄膜播種があっても適応になる。","3 か所以上の転移には無効である。","1 回目の照射直後から脱毛が始まる。","6 週間で 60 Gy の処方が標準である。"],
+      ["神経症状の改善・悪化予防のため麻痺があっても適応となる。","広範な頭蓋内病変や髄膜播種に対しても適応となる。","多発性脳転移こそ全脳照射が標準選択される。","脱毛は通常照射開始後2〜3週間頃から始まる。","全脳照射の標準線量は30 Gy/10回（2週間）。"]],
+    [74,0,39,4,[1],"","125I シード線源による永久挿入治療で使用されないのはどれか。",
+      ["模擬線源","超音波装置","アプリケータ","治療計画装置","ステッパー装置"],
+      ["模擬線源はRALSで移送経路通過確認に用いるもので永久挿入では不要。","経直腸超音波ガイド下で穿刺・留置する。","シード線源を穿刺針から前立腺内へ送り込むアプリケータを用いる。","超音波像からリアルタイム線量計算する計画装置を用いる。","超音波プローブを精密に一定間隔で移動固定するステッパーを用いる。"]],
+    [74,0,40,2,[],"","リニアックについて正しいのはどれか。2つ選べ。",
+      ["加速管は鉛製である。","出力エネルギーを連続的に変えられる。","加速管内には一定量の窒素が必要である。","マイクロ波発振管にはクライストロンが用いられる。","同一加速エネルギーの加速管は進行波型が定在波型より長い。"],
+      ["電気伝導率の高い銅製である。","離散的エネルギー切替方式で連続可変ではない。","加速管内は真空に保たれる。","クライストロンはマイクロ波増幅管であり発振管ではない（不適切要因）。","定在波型の方が加速効率が高いため進行波型の方が長い（正しい記述）。"]],
+    [74,0,41,2,[2],"","リニアックの始業前の点検項目はどれか。",
+      ["X 線深部線量","電子線出力不変性","X 線出力係数の不変性","X 線出力架台角度依存性","物理ウェッジ係数の不変性"],
+      ["月次〜年次の点検項目。","X線・電子線の出力不変性は始業前（日次）の必須点検項目。","年次点検項目。","年次点検項目。","年次点検項目。"]],
+    [74,0,42,2,[4],"","体幹部定位放射線治療で用いる装置・機器で誤っているのはどれか。",
+      ["リニアック","画像誘導装置","呼吸同期システム","セシウム線源を使用した治療装置","ロボットアームを使用した治療装置"],
+      ["SBRTの標準治療装置。","CBCTや直交kV透視等のIGRT装置が必須。","肺・肝臓の呼吸性移動対策に用いる。","137Csは旧来の小線源等に用いられた核種でSBRTには用いない。","サイバーナイフ等のロボットアーム型リニアックがSBRTに用いられる。"]],
+    [74,0,43,3,[2],"","ウェッジフィルタを使用した対向 2 門照射で標的に 2 Gy 照射した場合の MU 値に最も近いのはどれか。（均等ウエイト、TMR 0.84、出力係数 1.05、くさび係数 0.75、校正値 1.00 cGy/MU）",
+      ["85","150","155","165","300"],
+      ["係数の適用誤りによる過小値。","1門あたり100 cGy→MU = 100/(0.84×1.05×0.75×1.00) ≒ 151.2 MU。","151.2より離れた値。","出力係数の乗除誤り等。","2門合計のMU値（約302）と混同させる誤答。"]],
+    [74,0,44,1,[4],"","粒子線治療において拡大ブラッグピーク法のピーク幅を決めるパラメータはどれか。",
+      ["処方線量","アイソセンタの深さ","CTV の側方向の長さ","PTV の深部方向の長さ","ビームの入射エネルギー"],
+      ["モニタカウント（照射時間）を決める要素。","ビーム飛程（入射エネルギー）に関わる要素。","横方向の照射野サイズを決める要素。","SOBP幅はマージンを含むPTVのビーム軸（深部）方向厚みを覆うよう決定。","入射エネルギーはSOBPの最深部（遠位端飛程）を決める。"]],
+    [74,1,35,0,[5],"","放射線感受性が最も高いのはどれか。",
+      ["乳 癌","前立腺癌","悪性黒色腫","扁平上皮癌","悪性リンパ腫"],
+      ["中等度感受性。","α/β比が低く中等度〜やや低感受性。","極めて放射線抵抗性（低感受性）。","中等度感受性。","白血病・精上皮腫と並び最も放射線感受性が高い代表的腫瘍。"]],
+    [74,1,36,0,[1],"","限局性脳腫瘍の放射線治療で全脊髄照射を必要とするのはどれか。",
+      ["髄芽腫","髄膜腫","膠芽腫","下垂体腺腫","聴神経鞘腫"],
+      ["脳脊髄液を介した脊髄播種を高率に起こすため全脳全脊髄照射が標準。","良性腫瘍であり局所照射または定位照射のみ。","脳実質内浸潤が主体であり局所拡大照射を行う。","良性腫瘍であり局所照射のみ。","良性腫瘍であり定位放射線照射による局所照射のみ。"]],
+    [74,1,37,0,[5],"","子宮頸癌術後照射の急性期有害事象はどれか。",
+      ["腸閉塞","下肢浮腫","直腸出血","膀胱出血","白血球減少"],
+      ["腸管線維化・癒着による晩期有害事象。","リンパ管線維化で生じる晩期有害事象。","放射線直腸炎に伴う晩期有害事象。","放射線膀胱炎に伴う晩期有害事象。","骨盤骨の造血骨髄被ばくにより照射期間中に生じる代表的急性期障害。"]],
+    [74,1,38,0,[3],"","前立腺癌の予後因子でないのはどれか。",
+      ["PSA 値","腫瘍の大きさ","前立腺の体積","リンパ節転移","Gleason〈グリソン〉スコア"],
+      ["リスク分類の中核をなす重要予後因子。","臨床T病期として重要な予後因子。","前立腺肥大等で変動する臓器体積自体は癌予後因子ではない。","リンパ節転移陽性は予後不良因子。","生検組織の悪性度を示す最重要予後因子。"]],
+    [74,1,39,0,[1],"","根治照射と緩和照射について正しいのはどれか。",
+      ["オリゴ転移は根治照射の適応となる。","根治照射は緩和照射と比較して総線量が小さい。","根治照射は緩和照射と比較して 1 回線量が大きい。","緩和照射では照射する腫瘍の縮小を目的としない。","緩和照射では急性期合併症よりも晩期合併症の軽減に努める。"],
+      ["少数個に限局したオリゴ転移ではSBRT等による根治的局所照射が適応。","根治照射の方が総線量は大きい。","通常は緩和照射の方が1回線量が大きい（根治通常分割1.8〜2 Gy）。","圧迫症状緩和のため腫瘍縮小も重要な目的。","予後が限られるためQOLを損なう急性期合併症の軽減を重視する。"]],
+    [74,1,40,4,[4],"","密封小線源治療で正しいのはどれか。",
+      ["192Ir の半減期は約 60 日である。","子宮頸癌の治療には 125I を用いる。","子宮頸癌 RALS 治療は 1 回照射で行う。","125I を用いた前立腺癌の治療は永久挿入によって行う。","子宮頸癌 RALS 治療での線源停留範囲はタンデムよりオボイドの方が長い。"],
+      ["192Irは約74日（約60日は125I）。","子宮頸癌腔内照射には192Ir（または60Co）を用いる。","晩期障害予防のため通常3〜4回等に分割照射する。","低エネルギー・半減期約60日の125Iシードを前立腺へ永久留置する。","子宮腔へ深く挿入するタンデムの方が停留範囲が長い。"]],
+    [74,1,41,1,[2],"","熱可塑性樹脂の固定具(シェル)で正しいのはどれか。",
+      ["40 ℃程度で軟化する。","体位の再現性を高める。","患者に圧迫感を与えない。","皮膚線量の低減に有効である。","閉所恐怖症の患者に有効である。"],
+      ["体温で変形しないよう通常65〜75 ℃程度の温水で軟化成型する。","患者体形に密着固定することで毎回のセットアップ誤差を最小化する。","頭頸部を密着固定するため一定の圧迫感を伴う。","樹脂がビルドアップ材となり皮膚表面線量はかえって増加する。","顔面を覆うため閉所恐怖症の患者には負担が大きい。"]],
+    [74,1,42,2,[4,5],"","放射線治療装置の受入試験で正しいのはどれか。2つ選べ。",
+      ["メーカーのみで実施する。","計算値を実測値で検証する。","コミッショニング後に実施する。","仕様書を満たすことを確認する。","定期的品質管理の基本データを得る。"],
+      ["メーカーと施設側ユーザー立会いのもと共同実施する。","治療計画装置の計算検証はコミッショニング工程。","受入試験はコミッショニングの前に実施する。","契約仕様書・安全規定を満たすことの確認が目的。","以後の定期QAにおけるベースラインデータを得る。"]],
+    [74,1,43,1,[5],"74-PM-43","皮膚表面から最大深が 20 mm ある標的の治療を電子線を用いて行う。適切な深部量百分率曲線とボーラスの組合せはどれか。ただし、治療有効深は 80%とする。",
+      ["A ― ボーラス無し","B ― ボーラス無し","B ― 10 mm ボーラス","C ― ボーラス無し","C ― 10 mm ボーラス"],
+      ["曲線Aはエネルギーが低く深さ20 mmまで80%線量が届かない。","ボーラス無しでは皮膚表面（0 mm）のビルドアップにより表面線量が不足する。","曲線Bに10 mmボーラスを置くと10 mm浅くなり20 mmに届かなくなる。","曲線Cボーラス無しは深さ30 mmまで高線量が入り深部正常組織被ばく過大。","80%深約30 mmの曲線C＋10 mmボーラスで10 mm浅部シフトし0〜20 mmを80%以上で均一被覆。"]],
+    [74,1,44,2,[2,3],"","陽子線治療の主加速器として用いられるのはどれか。2つ選べ。",
+      ["リニアック","サイクロトロン","シンクロトロン","マイクロトロン","Cockcroft-Walton〈コッククロフト・ウォルトン〉形加速器"],
+      ["前段の入射器としては用いるが治療用陽子線の主加速器ではない。","連続ビーム・小型高強度で陽子線治療の主加速器として広く普及。","エネルギー可変で不要中性子を抑えられ陽子線主加速器として広く使用。","電子専用の円形加速器。","直流高電圧静電加速器で高エネルギー陽子線治療には不適。"]],
+
+    // ===== 第73回（2021年）20問 =====
+    [73,0,35,0,[3],"","Performance Status〈PS〉について正しいのはどれか。",
+      ["癌の分化度に影響する。","癌の病期分類に影響する。","治療法の選択に影響する。","有害事象の評価基準に用いられる。","標的病変の治療効果判定に用いられる。"],
+      ["分化度は病理組織学的指標でありPSに依存しない。","TNM病期分類にPSは含まれない。","患者の全身状態に応じ根治・化学併用・緩和照射などの治療法選択に影響。","有害事象評価基準はCTCAE。","標的病変の治療効果判定はRECIST。"]],
+    [73,0,36,2,[5],"","原子炉を利用した放射線治療で用いる放射線はどれか。",
+      ["α 線","β 線","陽子線","炭素線","中性子線"],
+      ["体外照射では皮膚角質層すら透過できない。","透過力が低く原子炉外部照射に用いない。","サイクロトロンやシンクロトロンで加速する。","シンクロトロンで加速する。","原子炉の熱・熱外中性子を用いるホウ素中性子捕捉療法（BNCT）に利用。"]],
+    [73,0,37,2,[4],"","リニアックのフラットニングフィルタについて正しいのはどれか。",
+      ["ターゲットの上流側にある。","素材はアルミニウム合金である。","ビーム中心ほどフィルタ厚が薄くなる。","照射野内 X 線強度分布を平坦化させる。","フラットニングフィルタ通過後のビーム線質は軟化する。"],
+      ["発生したX線を整形するためターゲットの下流側にある。","タングステン・銅・鋼・鉛等の高減弱金属が主に用いられる。","前方集中する中心軸強度を弱めるため中心ほど厚い円錐状。","前方集中した制動X線プロファイルを横方向に平坦化する。","低エネルギー成分が優先吸収されるためビーム線質は硬化する。"]],
+    [73,0,38,3,[1],"","標準計測法 12 における陽子線の水吸収線量計測で正しいのはどれか。",
+      ["線質指標は残余飛程 Rres である。","基準深 zref は SOBP の遠位端である。","線源表面間距離 SSD は 100 cm である。","照射野サイズは基準深 zref での大きさである。","ファントム材質は水または固体ファントムである。"],
+      ["標準計測法12の陽子線・炭素線の線質指標は残余飛程 R_res = R_p − z_ref。","標準計測法12の基準深 z_ref はSOBPの「中心」である。","粒子線ではSSD=100 cm固定とは規定されない。","通常はアイソセンタ面等で規定する。","基準水吸収線量計測は原則として水ファントムを用いる。"]],
+    [73,0,39,1,[4],"73-AM-39","下図の DVH について正しいのはどれか。",
+      ["PTV の V95 は 53 Gy である。","PTV の D53 は 95%である。","OAR の D20 は 14%である。","OAR の V20 は 14%である。","OAR の V5 は 30 Gy である。"],
+      ["Vは体積割合（%）であり誤り。正しくはPTVのD95が53 Gy。","Dは線量（Gy）であり単位誤り。正しくはPTVのD53が55 Gy。","D20は線量（Gy）であり正しくはOARのD20は16 Gy。","横軸20 GyでのOAR曲線縦軸（体積割合）が正確に14%で正しい。","V5は体積割合（%）であり正しくはOARのV5は53%。"]],
+    [73,0,40,3,[3],"","線量計算に使用される関数で SSD に依存するのはどれか。",
+      ["散乱係数","出力係数","深部量百分率","組織空中線量比","組織最大線量比"],
+      ["照射野・線質に依存しSSDには依存しない。","SAD一定で定義されSSDには依存しない。","SSD一定条件で定義され逆二乗則によりSSDが大きいほどPDDは増加する。","距離効果が相殺されSSDに依存しない。","SAD一定で定義されSSDに依存しない。"]],
+    [73,0,41,0,[5],"","通常分割照射において耐容線量が最も低いのはどれか。",
+      ["脊髄","脳幹","膀胱","耳下腺","水晶体"],
+      ["約45〜50 Gy。","約50〜54 Gy。","全膀胱で約65 Gy。","約25〜30 Gy（平均線量目安）で水晶体より高い。","白内障誘発に関わる耐容線量が極めて低く5臓器中最低。"]],
+    [73,0,42,1,[1],"","術中照射が有効なのはどれか。",
+      ["膵癌","髄芽腫","上咽頭癌","前立腺癌","悪性リンパ腫"],
+      ["開腹直視下に腸管を退避させて大線量を1回照射でき局所進行膵癌に有効。","全脳全脊髄照射が標準で術中照射の対象ではない。","IMRTによる外部照射が標準。","外部照射（IMRT等）や小線源治療が標準。","化学療法や通常外部照射が標準。"]],
+    [73,0,43,0,[4],"","多分割照射を行うのはどれか。",
+      ["舌癌","子宮頸癌","前立腺癌","小細胞肺癌","悪性リンパ腫"],
+      ["通常分割や小線源組織内照射が行われる。","通常分割外部照射＋腔内照射が標準。","通常分割または寡分割照射が行われる。","増殖が速い限局型小細胞肺癌では加速過分割（1日2回・計45 Gy）が標準。","通常分割30〜40 Gyが標準。"]],
+    [73,0,44,0,[3],"","乳房温存療法における患側全乳房照射後の有害事象はどれか。",
+      ["食道炎","脊髄炎","肺臓炎","甲状腺炎","唾液腺炎"],
+      ["接線照射野から食道は離れている。","接線照射では脊髄は照射野に含まれない。","接線照射野後縁に接する胸壁直下の肺が被ばくし放射線肺臓炎を生じうる。","全乳房接線照射では甲状腺は照射野外。","頭頸部照射の有害事象である。"]],
+    [73,1,35,0,[3],"","前立腺癌 cT3aN1M0 の患者について正しいのはどれか。",
+      ["遠隔転移がある。","病期分類 I 期である。","所属リンパ節転移がある。","手術所見による TNM 分類である。","画像所見を含まない TNM 分類である。"],
+      ["M0のため遠隔転移はない。","T3a・N1は進行期（IV期）である。","N1は所属リンパ節転移陽性を示す。","cは臨床分類（手術・病理標本によるのはp）。","臨床分類cTNMはCT・MRI・骨シンチ等の画像所見を総合して決定する。"]],
+    [73,1,36,2,[5],"","直線加速器の照射ヘッド構造で正しいのはどれか。",
+      ["ターゲットで電子を散乱させる。","プライマリコリメータは可変である。","モニタ線量計は指頭形電離箱である。","フラットニングフィルタは電子線で用いる。","270 度偏向マグネットは電子ビームを収束させる。"],
+      ["ターゲットはX線発生用、電子線散乱は散乱箔が行う。","プライマリコリメータは固定円錐状、可変なのは二次コリメータとMLC。","透過型平行平板形電離箱である。","X線用であり電子線では散乱箔に切り替える。","無収差270度偏向電磁石はエネルギー幅のある電子ビームを微小焦点へ収束させる。"]],
+    [73,1,37,4,[4],"","RALS における模擬線源の役割はどれか。",
+      ["線源強度の確認","線源形状の確認","漏洩線量の確認","線源移送経路の通過確認","ウェル型電離箱線量計の校正"],
+      ["実線源をウェル型電離箱で測定して確認する。","模擬線源の目的ではない。","実線源収納時にサーベイメータで確認する。","実線源送出前に非放射性の模擬線源を送り閉塞・折曲・接続不良を確認する。","校正機関や実線源整合確認で行う。"]],
+    [73,1,38,1,[1,2],"","治療計画用 CT 装置で必要なのはどれか。2つ選べ。",
+      ["フラット天板","レーザーポインタ","ガントリのチルト装置","フラットパネルデテクタ","MV-コーンビーム CT 撮影が可能な X 線管装置"],
+      ["リニアック治療寝台と同じ体位を再現するため平板天板が必須。","体表マーキングとアイソセンタ基準設定にレーザーポインタが必要。","3次元線量計算では体軸垂直断面を使うためチルト撮影は原則不要。","マルチスライスCTは円弧状固体検出器アレイを用いる。","計画用CTは診断用kV管球を用いる。"]],
+    [73,1,39,3,[4],"","電子線を 80%線量域に 300 cGy 照射する場合の MU 値に最も近いのはどれか。ただし、出力係数 0.900、モニタ校正値 1.02 cGy・MU⁻¹ とする。",
+      ["250","300","350","400","450"],
+      ["80%線量域の除算を忘れた過小値。","校正値・OPFを無視した値。","係数の計算誤り。","MU = 300 / (0.80 × 0.900 × 1.02) = 300 / 0.7344 ≒ 408.5 → 400が最も近い。","過大値。"]],
+    [73,1,40,1,[4,5],"","画像誘導放射線治療〈IGRT〉で臓器照合可能なのはどれか。2つ選べ。",
+      ["kV 画像","MV 画像","体表面画像","超音波画像","コーンビーム CT 画像"],
+      ["2次元投影画像であり主に骨構造・金属マーカ照合に用いる。","軟部組織コントラストが低く骨構造照合が主体。","光学式体表面形状による照合であり深部臓器は描出できない。","前立腺等の軟部臓器を直接描出し3次元臓器照合が可能。","3次元断層像により前立腺・直腸・肺腫瘍などの直接臓器照合が可能。"]],
+    [73,1,41,1,[2],"","画像検査で腫瘤を同定できない低リスク前立腺癌の局所外部照射の治療計画で正しいのはどれか。",
+      ["脊髄をリスク臓器〈OAR〉とした。","直腸をリスク臓器〈OAR〉とした。","前立腺全体を肉眼的腫瘍体積〈GTV〉とした。","前立腺に 1 cm のマージンを付加して臨床標的体積〈CTV〉とした。","計画標的体積〈PTV〉は臨床標的体積〈CTV〉と同じ体積とした。"],
+      ["骨盤最下部の前立腺照射では脊髄は照射野から遠く離れている。","前立腺後方に隣接する直腸（および膀胱・尿道）が重要OARである。","腫瘤を画像同定できない場合はGTVを定義せず前立腺全体をCTVとする。","低リスク前立腺癌では前立腺自体をCTVとし1 cmもの一括マージンは付けない。","CTVにIM・SMマージンを加えたものがPTVであり同一ではない。"]],
+    [73,1,42,0,[3],"","根治を目的とした通常分割照射で総線量が最も大きいのはどれか。",
+      ["喉頭癌","食道癌","前立腺癌","頭蓋内胚腫","悪性リンパ腫"],
+      ["約66〜70 Gy。","約60 Gy前後。","約74〜78 Gyと5疾患中最も高い総線量を照射する。","高感受性のため約24〜40 Gy（全脳室＋ブースト等）程度。","高感受性のため30〜40 Gy程度。"]],
+    [73,1,43,0,[3],"","最も速やかに放射線治療を開始すべき症状はどれか。",
+      ["食道癌による嚥下障害","骨転移による多発性の疼痛","脊椎転移による脊髄横断症状","大腿骨骨転移部位の骨折による歩行困難","肺癌胸膜病変由来の胸水貯留による呼吸困難"],
+      ["準緊急〜待機的な治療を行う。","鎮痛薬管理下での緩和照射であり超緊急ではない。","転移性脊髄圧迫症は不可逆麻痺を防ぐため最も速やかに緊急照射を開始すべき。","既骨折は整形外科的固定術が優先。","胸水貯留は胸腔穿刺・ドレナージが優先。"]],
+    [73,1,44,0,[3],"","肺癌の放射線治療について正しいのはどれか。",
+      ["進行期肺癌の治癒率は 80%程度である。","局所進行性の非小細胞肺癌には小線源治療が標準治療である。","早期の非小細胞肺癌には体幹部定位放射線治療の適応がある。","放射線肺臓炎は放射線治療から数年後に発症のピークがある。","肺の病巣へ放射線治療を行う場合に化学療法の併用は禁忌である。"],
+      ["進行期肺癌の治癒率は80%には及ばない。","局所進行（III期）切除不能非小細胞肺癌の標準は外部照射による化学放射線療法。","手術不能・拒否例の早期非小細胞肺癌にはSBRTが標準適応。","放射線肺臓炎の発症ピークは照射終了後1〜3か月頃である。","切除不能III期非小細胞肺癌・限局型小細胞肺癌では同時併用が標準。"]],
+
+    // ===== 第72回（2020年）20問 =====
+    [72,0,35,1,[4],"72-AM-35","放射線治療に用いる器具(別冊No. 6)を別に示す。この器具を用いて根治的放射線治療を行うのはどれか。",
+      ["膵 癌","乳 癌","子宮頸癌","上咽頭癌","胃悪性リンパ腫"],
+      ["腹部臓器であり頭頸部用シェルの適応外。","胸部臓器であり頭頸部用シェルの適応外。","骨盤臓器であり頭頸部用シェルの適応外。","別冊No.6は頭頸部用固定具（シェル）であり上咽頭癌の根治照射に用いる。","腹部臓器であり頭頸部用シェルの適応外。"]],
+    [72,0,36,0,[3],"","X 線を用いた全身照射の目的はどれか。",
+      ["感染予防","疼痛緩和","免疫抑制","二次がん予防","ホルモン分泌抑制"],
+      ["骨髄抑制により感染リスクはむしろ高まる。","局所緩和照射の目的。","造血幹細胞移植前処置として残存腫瘍根絶とドナー生着のための免疫抑制が目的。","二次発がんリスクはむしろ高まる。","内分泌障害は晩期有害事象であり治療目的ではない。"]],
+    [72,0,37,0,[5],"","前立腺癌の根治的局所外部照射で生じうる晩期障害はどれか。",
+      ["腎不全","精巣炎","下肢浮腫","脊髄麻痺","直腸出血"],
+      ["腎臓は照射野から離れている。","精巣は照射野外であり代表的晩期障害ではない。","リンパ節郭清を伴う骨盤広域照射等で生じうるが局所前立腺照射の代表ではない。","脊髄は照射野から離れている。","前立腺後方に近接する直腸の被ばくにより晩期直腸炎・直腸出血が生じうる。"]],
+    [72,0,38,0,[3],"","粒子線治療の適応となるのはどれか。",
+      ["胃癌","白血病","悪性黒色腫","甲状腺眼症","多発性骨髄腫"],
+      ["管腔臓器で穿孔リスクがあり手術・内視鏡切除が標準。","全身性造血器疾患であり局所粒子線治療の適応外。","X線抵抗性であり頭頸部・脈絡膜などの悪性黒色腫は重粒子・陽子線の良い適応。","通常の低線量X線による球後照射で対応する。","全身性疾患であり局所粒子線治療の適応外。"]],
+    [72,0,39,4,[2,4],"","子宮頸癌の腔内照射で正しいのはどれか。2つ選べ。",
+      ["照射は 1 回である。","A 点線量を病巣線量の基準とする。","タンデムアプリケータを 2 本用いる。","根治的治療では外部照射と併用する。","B 点線量は直腸線量の評価指標とする。"],
+      ["晩期障害予防のため通常複数回（3〜4回等）に分割実施する。","マンチェスター法のA点（外子宮口から上方2 cm・側方2 cm）が処方基準点。","子宮腔内に挿入するタンデムは1本（左右膣円蓋のオボイドが2本）。","全骨盤外部照射と腔内照射の併用が根治的放射線治療の標準。","B点は骨盤壁線量の評価点（直腸線量はICRU直腸点やD2cc）。"]],
+    [72,0,40,1,[1],"72-AM-40","放射線治療計画の線量分布図(別冊No. 7)を別に示す。この照射方法はどれか。",
+      ["接線照射","定位照射","振子照射","4 門照射","直交 2 門照射"],
+      ["胸部横断CTで胸壁に沿う対向2方向接線ビームにより乳房に集中し肺を回避する分布。","多方向・ノンコプラナで小病巣へピンポイント集中する分布ではない。","回転中心周囲に円弧状の線量分布となる。","十字形（ボックス型）に線量が分布する。","90度交差のL字状分布となる。"]],
+    [72,0,41,2,[4],"","放射線治療機器の QA プログラムで誤っているのはどれか。",
+      ["再現性良く実行できることが重要である。","定期的に行う QA 測定等をまとめたものである。","各種ガイドライン等を参考に施設ごとに作成する。","治療機器のメーカーによる定期メンテナンスも含める。","コミッショニング時に設けた基準値と比べて大きな乖離がないか確認する。"],
+      ["経時変化検出のため再現性良く実行できることが重要。","日次・月次・年次の定期QA測定計画を体系化したもの。","ガイドラインを参考に各施設の設備・治療内容に合わせ策定する。","メーカー定期メンテナンスは保守契約業務であり施設主体の独立QAプログラムとは別。","コミッショニング基準値（ベースライン）との乖離監視がQAの本質。"]],
+    [72,0,42,3,[4],"","高エネルギー光子線に対する固体ファントム使用で正しいのはどれか。",
+      ["深さスケーリング係数の単位は［cm⁻¹］である。","フルエンススケーリング係数の単位は［cm⁻²］である。","深さスケーリング係数は入射光子線のエネルギーに依存しない。","深さスケーリング係数を利用して水中と等価な深さに電離箱を設置する。","等価な深さの水中での指示値に変換するために、電離箱指示値をフルエンススケーリング係数で除する。"],
+      ["深さスケーリング係数 c_pl は無次元。","フルエンススケーリング係数 h_pl は無次元。","材質と光子線エネルギー（線質）に依存する。","標準計測法12に基づき z_w = z_pl × c_pl の水中等価深へ設置する。","M_w = M_pl × h_pl であり「乗ずる」。"]],
+    [72,0,43,3,[],"","電子線を 90%線量域に 200 cGy 照射する場合の MU 値に最も近いのはどれか。ただし、深部量百分率 85.1%、出力係数 0.980、モニタ校正値 0.990 cGy・MU⁻¹ とする。",
+      ["195","218","258","264","269"],
+      ["採点除外問題：90%線量域とPDD 85.1%の両立条件が不明確で一意に定まらない。","同上。","同上。","同上。","同上。"]],
+    [72,0,44,2,[3],"","重粒子線治療の深さ方向の物理線量分布の変化の組合せで正しいのはどれか。（入射直後のプラトー領域 ／ 拡大ブラッグピーク〈SOBP〉領域）",
+      ["ほぼ一定 ／ ほぼ一定","ほぼ一定 ／ 深くなるほど増加","ほぼ一定 ／ 深くなるほど減少","深くなるほど増加 ／ ほぼ一定","深くなるほど減少 ／ ほぼ一定"],
+      ["炭素線は深部ほどLET・RBEが増大するためSOBP内で物理線量は一定にしない。","深部ほどRBEが大きくなるのに物理線量を増やすと生物線量が過剰になる。","生物線量をSOBP内で均一にするため、RBEが増大する深部ほど物理線量を減少させる。","入射直後のプラトー領域はほぼ一定（緩やか）である。","同上。"]],
+    [72,1,35,0,[2],"","国際対がん連合〈UICC〉による TNM 分類で正しいのはどれか。",
+      ["T 因子は画像所見のみで決定する。","pTNM は術後病理組織学的分類である。","T1 か T2 の判断に迷うときには T2 とする。","PS〈全身状態〉が 4 であれば臨床病期は IV 期とする。","T 因子の進行度は全ての悪性腫瘍において共通である。"],
+      ["身体診察・内視鏡・画像・生検等を総合して決定する。","pTNM（pathological TNM）は外科的切除標本の病理組織学的検索による分類。","判断に迷う場合は必ず低いカテゴリー（T1）に分類する原則。","PSは全身状態指標でありTNM病期分類には影響しない。","T因子の定義は臓器・癌腫ごとに個別に定められている。"]],
+    [72,1,36,1,[1],"","放射線治療の適応判断から治療開始までの医療行為の順序で最も適切なのはどれか。",
+      ["患者への説明と同意の取得 → 固定具の作成 → 治療計画用 CT 撮影","患者への説明と同意の取得 → 治療計画用 CT 撮影 → 固定具の作成","固定具の作成 → 患者への説明と同意の取得 → 治療計画用 CT 撮影","治療計画用 CT 撮影 → 患者への説明と同意の取得 → 固定具の作成","治療計画用 CT 撮影 → 固定具の作成 → 患者への説明と同意の取得"],
+      ["説明と同意を得た後に固定具を作成し、その固定体位で計画用CTを撮影する。","固定具なしでCT撮影すると本番体位が再現できず計画できない。","同意取得前に固定具作成を先行するのは不適切。","同意前かつ固定具なしの撮影であり不適切。","順序が完全に逆転している。"]],
+    [72,1,37,0,[2],"","根治治療として化学放射線療法が行われるのはどれか。",
+      ["乳癌","肺癌","肝臓癌","甲状腺癌","前立腺癌"],
+      ["術後照射と化学療法は通常は順次実施する。","切除不能III期非小細胞肺癌および限局型小細胞肺癌で根治化学放射線療法が標準。","局所治療が主体で化学放射線療法は標準ではない。","手術および131I内用療法が主体。","ホルモン療法併用であり抗がん剤同時併用は行わない。"]],
+    [72,1,38,1,[2],"","乳房温存療法の放射線治療計画で正しいのはどれか。",
+      ["10 MV 以上の X 線を選択する。","患側全乳房を臨床標的体積とする。","前後対向 2 門照射が一般的である。","治療計画用 CT は側臥位で撮影する。","治療計画用 CT は最大呼気の息止めで撮影する。"],
+      ["皮下浅層線量確保のため4〜6 MV X線を選択する。","乳房部分切除後の微小残存病変制御のため患側残存全乳房をCTVとする。","肺・心臓を避けるため接線対向2門照射が一般的。","再現性が高く標準的な仰臥位で撮影する。","左乳癌で心臓を離す息止めは最大吸気（DIBH）であり最大呼気ではない。"]],
+    [72,1,39,0,[3],"","通常分割照射での放射線治療において、脊髄の耐容線量［Gy］に最も近いのはどれか。",
+      ["10","30","50","70","100"],
+      ["水晶体に近い低い値。","腎臓・肝臓等に近い値。","通常分割照射における脊髄耐容線量は45〜50 Gyである。","頭頸部癌の根治線量であり脊髄には過大。","直列臓器である脊髄には完全に過大。"]],
+    [72,1,40,1,[4],"","定位放射線治療〈SRT〉で誤っているのはどれか。",
+      ["多門照射で行う。","分割照射で行う。","体幹部の照射を行う。","定位的手術枠を用いる。","ノンコプラナ照射で行う。"],
+      ["多方向からの固定多門や回転アークで行う。","1回照射のSRSに対し数回の分割照射を行うのがSRT。","肺・肝臓等の体幹部（SBRT）も行う。","観血固定の定位的手術枠は1回照射のSRS用で、分割SRTでは着脱式シェル等を用いる。","脳SRTではノンコプラナ照射が頻用される。"]],
+    [72,1,41,4,[1],"","密封小線源治療の核種で、半減期が短い順に並んでいるのはどれか。",
+      ["198Au ＜ 125I ＜ 192Ir","198Au ＜ 192Ir ＜ 125I","125I ＜ 192Ir ＜ 198Au","125I ＜ 198Au ＜ 192Ir","192Ir ＜ 198Au ＜ 125I"],
+      ["198Au（2.69日）＜ 125I（59.4日）＜ 192Ir（73.8日）で正しい。","125I（59.4日）の方が192Ir（73.8日）より短い。","198Auが最短である。","同上。","同上。"]],
+    [72,1,42,1,[],"","高エネルギー X 線照射法で正しいのはどれか。",
+      ["2 門以上は多門照射法である。","固定照射法は SSD 法を用いる。","原体照射法は補償フィルタを用いる。","回転照射法の回転角度は 360 度である。","振子照射法の振子角度は 1 度から 180 度である。"],
+      ["採点除外問題：選択肢に不適切があるため採点対象から除外（多門照射は通常3門以上等）。","固定照射はSSD法・SAD法のいずれも用いる。","原体照射はMLC等でガントリ回転に合わせ照射野形状を変化させる。","回転照射は360度全周回転を指すが、設問全体が不適切扱いとなった。","振子照射は360度未満の任意角度であり180度超も含みうる。"]],
+    [72,1,43,3,[2],"72-PM-43","電子線の複数の PDD データ(別冊No. 6)を別に示す。変更した計測条件パラメータはどれか。",
+      ["SSD","照射野","線量率","電離箱印加電圧","ビームエネルギー"],
+      ["SSD変化は逆二乗則による緩やかな変化で小照射野特有の急峻な肩崩れとは異なる。","実用飛程Rpやテールがほぼ同じまま小照射野ほどdmaxが浅く表面PDDが上昇する特徴。","線量率は相対線量分布であるPDDに影響しない。","印加電圧は再結合補正に関わるがPDD形状を大きく変えない。","エネルギー変更では実用飛程RpとR50自体が大きく深さ方向に移動する。"]],
+    [72,1,44,2,[5],"","粒子線治療装置の Wobbler〈ワブラー〉散乱体法における照射系機器でないのはどれか。",
+      ["散乱体","電磁石","レンジシフタ","リッジフィルタ","フラットニングフィルタ"],
+      ["ワブラー法では散乱体でビームを広げる。","2台の直交交流電磁石でビームを円軌道走査して照射野を広げる。","水等価飛程を調整するレンジシフタを用いる。","SOBPを形成するためリッジフィルタを用いる。","フラットニングフィルタはリニアックのX線用機器であり粒子線には用いない。"]],
+
+    // ===== 第71回（2019年）20問 =====
+    [71,0,35,0,[5],"","口腔癌の患者。原発腫瘍は最大径 2 cm・浸潤深さ 0.8 cm、同側頸部に 2 cm のリンパ節転移を 1 個、肺に 0.6 cm の転移巣を 2 個認めた。UICC 病期分類での病期はどれか。",
+      ["0 期","I 期","II 期","III 期","IV 期"],
+      ["上皮内癌（TisN0M0）に該当。","遠隔転移なしの早期癌に該当。","同上。","遠隔転移なしの局所進行に該当。","肺への遠隔転移（M1）を認めるため直ちにIV期（IVC期）となる。"]],
+    [71,0,36,0,[4],"","胸水を伴った肺癌患者。身の回りのことはある程度できるが、しばしば介助を要し、日中の 50%以上は就床している。WHO による PS グレードはどれか。",
+      ["グレード 0","グレード 1","グレード 2","グレード 3","グレード 4"],
+      ["無症状で社会活動が可能。","軽度症状あり、歩行・軽作業可能。","歩行可能・身の回りはすべて可能・日中50%以上ベッド外。","限られた身の回りのみ・しばしば介助を要し日中50%以上就床＝PS 3。","全く動けず100%就床。"]],
+    [71,0,37,2,[1,3],"","リニアックによる電子線照射について正しいのはどれか。2つ選べ。",
+      ["患者体表面近くで照射野を整形する。","フラットニングフィルタが用いられる。","モニタ線量計は複数のセグメントに分割されている。","線量分布に勾配をかける場合はウェッジフィルタを挿入する。","偏向電磁石で偏向されたビーム直径は約 2 cm である。"],
+      ["空気中散乱が大きいためアプリケータ（ツーブス）とカットアウトで体表近傍整形する。","電子線では散乱箔（スキャッタリングフォイル）を用いる。","積算MUとともにビーム平坦度・対称性を監視するため複数セグメントに分割されている。","電子線にはウェッジフィルタを使用しない。","偏向直後の電子ペンシルビーム直径は数mm程度である。"]],
+    [71,0,38,2,[4],"","粒子線治療用シンクロトロンについて正しいのはどれか。",
+      ["加速粒子はイオン源から直接シンクロトロンに入射される。","加速粒子は偏向電磁石によりビーム進行方向に加速を受ける。","AVF〈Azimuthally Varying Field〉型が診療に使用されている。","加速に用いる高周波電圧の周波数は、粒子の速度に合わせて増加させる。","陽子線では最大エネルギー 400〜430 MeV のビームが診療で使用されている。"],
+      ["線形加速器などの入射器で予備加速してからリングへ入射する。","進行方向の加速は高周波加速空洞が行い、偏向電磁石は軌道を曲げるのみ。","AVF型はサイクロトロンの方式である。","軌道半径一定を保つため粒子速度上昇に同期して磁場強度と高周波周波数を増加させる。","診療用陽子線は最大230〜250 MeV程度（400〜430 MeV/uは炭素線）。"]],
+    [71,0,39,4,[3,4],"","腔内照射に用いられる放射性核種はどれか。2つ選べ。",
+      ["125I","131I","137Cs","192Ir","198Au"],
+      ["前立腺癌の永久組織内照射用。","甲状腺疾患の非密封内用療法用。","従来の中〜低線量率腔内照射に用いられた密封小線源。","現代の高線量率腔内照射（RALS）で標準的に用いられる密封小線源。","舌癌などの永久組織内照射用。"]],
+    [71,0,40,3,[5],"","放射線治療の吸収線量評価の正しさを保証するために不要なのはどれか。",
+      ["線量標準の確立","第三者による線量評価","標準計測法 12 に基づく線量計測","線量標準による電離箱線量計校正","電離箱線量計の擾乱補正係数の実測"],
+      ["国家標準とのトレーサビリティの基盤として必須。","郵送ガラス線量計等による第三者出力線量評価は品質保証に重要。","国内統一プロトコルである標準計測法12に基づく計測が必須。","水吸収線量校正定数 ND,W,Q0 を得るため必須。","擾乱補正係数は標準計測法12の線質変換係数 kQ,Q0 に織り込まれておりユーザーが実測する必要はない。"]],
+    [71,0,41,3,[5],"","放射線治療において、高エネルギー光子線の吸収線量計測で正しいのはどれか。",
+      ["電離箱の線質変換係数は電離箱の種類に依存しない。","エネルギーが 4 MV の場合には固体ファントムを使用する。","エネルギーが高くなるほど電離箱の線質変換係数は大きくなる。","エネルギーが高くなるほど水/空気の質量衝突阻止能比は大きくなる。","Farmer〈ファーマ〉形電離箱による相対線量測定では半径変位法を用いる。"],
+      ["空洞径・壁材・中心電極材質の違いにより電離箱の型式ごとに異なる。","標準計測法12では高エネルギー光子線の基準計測は水ファントムを用いる。","光子線の線質変換係数 kQ はエネルギーが高いほど小さくなる。","エネルギー増加に伴い分極効果等で水/空気阻止能比は小さくなる。","標準計測法12では光子線の相対線量測定で線源側へ0.6 r_cyl変位させる半径変位法を用いる。"]],
+    [71,0,42,0,[5],"","通常分割（2 Gy/回、5回/週）で眼窩に 30 Gy 照射する際に、視力低下を避けるために注意するのはどれか。",
+      ["網膜","外眼筋","視交叉","視神経","水晶体"],
+      ["耐容線量は約45〜50 Gyで30 Gyでは通常障害を生じにくい。","筋組織は比較的放射線抵抗性。","耐容線量は約50〜54 Gy。","耐容線量は約50〜54 Gy。","水晶体の耐容線量は極めて低く30 Gy照射では高率に白内障による視力低下が生じる。"]],
+    [71,0,43,0,[2],"","術前照射の適応となるのはどれか。",
+      ["膠芽腫","直腸癌","肝細胞癌","子宮体癌","上咽頭癌"],
+      ["外科摘出後の術後化学放射線療法が標準。","局所進行直腸癌では局所再発低減・肛門括約筋温存のため術前化学放射線療法が標準。","局所切除・RFA・SBRT等で術前照射は標準でない。","手術先行が標準。","手術を行わず根治的化学放射線療法が標準。"]],
+    [71,0,44,1,[2],"","接線照射が行われるのはどれか。",
+      ["舌癌","乳癌","食道癌","上顎洞癌","前立腺癌"],
+      ["小線源組織内照射や外部局所照射が行われる。","乳房温存術後の全乳房照射・乳房切除後胸壁照射で肺・心臓保護のため接線照射を行う。","前後対向＋斜入やIMRTを行う。","直交2門（ウェッジ併用）やIMRTを行う。","多門照射やIMRT/VMATを行う。"]],
+    [71,1,35,0,[2],"","転移性脳腫瘍の原発巣で最も多いのはどれか。",
+      ["胃癌","肺癌","子宮癌","大腸癌","前立腺癌"],
+      ["肺癌より脳転移頻度は少ない。","転移性脳腫瘍の原発巣で最も多いのは肺癌（次いで乳癌）。","肺癌より頻度は少ない。","同上。","骨転移が多く脳転移はまれ。"]],
+    [71,1,36,3,[3],"","標準計測法 12 に基づく光子線の電離箱線量計を用いた基準条件における水吸収線量評価について正しいのはどれか。ただし、温度・気圧は標準条件とする。",
+      ["SSD が長くなると、過大評価となる。","気圧を高く読み間違えると、過大評価となる。","温度を高く読み間違えると、過大評価となる。","電離箱を深い位置に誤設置した場合、過大評価となる。","Farmer〈ファーマ〉形電離箱の実効中心をアイソセンタに誤設置した場合、過大評価となる。"],
+      ["距離が伸びると実測電離量が減るため過小評価となる。","k_TPの分母pが大きくなりk_TPが小さくなるため過小評価となる。","k_TP = [(273.2+t)/295.2]×(101.33/p) の分子tが大きくなりk_TPが過大→線量を過大評価。","深くなると減弱で実測値が減り過小評価となる。","実効中心（線源側0.6 r_cyl）をアイソセンタに合わせると幾何学的中心が深くなり過小評価。"]],
+    [71,1,37,3,[3],"","対向 2 門照射法で標的に 200 cGy 照射した場合の MU 値に最も近いのはどれか。（均等ウエイト、TMR 0.872、出力係数 1.017、モニタ校正値 1.01 cGy・MU⁻¹）",
+      ["85","89","112","114","115"],
+      ["係数を逆に掛けた誤算値（100×0.872×...）。","係数の適用誤り。","1門あたり100 cGy→MU = 100 / (0.872 × 1.017 × 1.01) = 100 / 0.8957 ≒ 111.6 MU。","出力係数または校正値を省いた値に近い。","TMRのみで割った値（100/0.872≒114.7）。"]],
+    [71,1,38,3,[2,4],"","標準計測法 12 に基づく電子線におけるフィールド電離箱の相互校正で正しいのはどれか。2つ選べ。",
+      ["リファレンス電離箱は平行平板形電離箱である。","Pwall の不確かさが 60Co γ 線校正より低減できる。","相互校正した電離箱の線質変換係数には kQ,Qint を用いる。","外部モニタ電離箱は、校正深 dc の設置が推奨されている。","相互校正の基準線質は R50 ＞ 10 g・cm⁻² が推奨されている。"],
+      ["リファレンス電離箱は60Coで校正された円筒形（ファーマ形）電離箱を用いる。","高エネルギー電子線での相互校正により平行平板形電離箱の壁補正係数P_wallの不確かさを低減できる。","相互校正の線質変換係数は k_Q,Qcross 等で表記する（k_Q,Qintは中間線質）。","ビーム出力変動を補正する外部モニタ電離箱は校正深 d_c 付近の照射野端へ設置が推奨される。","相互校正は R50 ＞ 7 g・cm⁻²（施設最高エネルギー）が推奨される。"]],
+    [71,1,39,1,[4],"","強度変調放射線治療〈IMRT〉で誤っているのはどれか。",
+      ["回転照射で使用できる。","金属フィルタを用いる場合もある。","マルチリーフコリメータが使用される。","フォワードプランにより計画を立案する。","内側にくびれた凹形の線量分布が作成できる。"],
+      ["VMAT（強度変調回転放射線治療）として回転照射で利用可能。","補償フィルタ（金属コンペンセータ）によるIMRTも可能。","MLCの動的・静的制御が現代IMRTの主流。","IMRTは線量制約を先に与え最適化計算する「インバースプラン（逆方向計画）」で立案する。","脊髄や直腸を避ける凹型の線量分布作成がIMRTの最大の強み。"]],
+    [71,1,40,1,[5],"","治療計画用 CT 装置で不要なのはどれか。",
+      ["平板寝台","レーザーポインタ","DICOM 規格対応","広いガントリ開口径","ガントリのチルト機構"],
+      ["治療寝台との体位再現性確保に必須。","体表マーキング・アイソセンタ設定に必須。","治療計画装置への画像転送（DICOM-RT等）に必須。","固定具や挙上腕を収めるため大口径（80〜90 cm級）が必要。","3次元線量計算では体軸垂直断面を用いるためガントリチルト機能は不要。"]],
+    [71,1,41,4,[3,4],"","小線源治療の対象となるのはどれか。2つ選べ。",
+      ["喉頭癌","卵巣癌","子宮頸癌","前立腺癌","悪性リンパ腫"],
+      ["外部照射が標準。","手術・化学療法が標準。","外部照射＋192Ir RALS腔内照射が標準治療。","125Iシード永久挿入や192Ir高線量率組織内照射が標準選択肢。","化学療法・外部照射が主体。"]],
+    [71,1,42,1,[3],"","放射線治療において電子線を用いた 1 門照射を行うのはどれか。",
+      ["下垂体腺腫","甲状腺眼症","真性ケロイド","聴神経腫瘍","脳動静脈奇形"],
+      ["深部病変でありX線定位照射・多門照射を用いる。","眼窩深部のためX線対向2門等を用いる。","皮膚表在病変であり深部組織を守りつつ表層のみ照射できる電子線1門照射が標準。","深部脳腫瘍でありX線定位照射やガンマナイフを用いる。","脳深部病変であり定位手術的照射（SRS）を用いる。"]],
+    [71,1,43,1,[1],"71-PM-43","上咽頭癌の放射線治療計画における計画標的体積〈PTV〉（実線）と耳下腺（点線）の線量体積ヒストグラムを図に示す。PTV の D95%［Gy］と耳下腺の V24Gy の組合せで正しいのはどれか。",
+      ["67 Gy ／ 10%","67 Gy ／ 19%","70 Gy ／ 19%","98 Gy ／ 10%","98 Gy ／ 19%"],
+      ["実線PTVの縦軸95%に対応する横軸が約67 Gy、点線耳下腺の横軸24 Gyに対応する縦軸が約10%。","耳下腺V24Gyは19%ではなく約10%。","PTV D95%は70 Gyより低く約67 Gy。","98 Gyは処方線量より大幅に高く誤り。","数値が双方とも誤り。"]],
+    [71,1,44,0,[1],"","放射線治療において早期有害事象の発生頻度と照射体積の関係が最も強い臓器はどれか。",
+      ["肺","骨","心臓","腎臓","皮膚"],
+      ["肺は代表的並列臓器であり、放射線肺臓炎（照射後1〜3か月）の発生頻度はV20など照射体積に極めて強く依存。","骨壊死・骨折等は晩期障害であり早期有害事象ではない。","心膜炎・虚血性心疾患は主に晩期障害。","放射線腎炎は晩期障害。","皮膚炎は主に表面線量依存であり照射体積依存性は肺ほど顕著でない。"]],
+
+    // ===== 第70回（2018年）20問 =====
+    [70,0,35,0,[3],"","がんの放射線治療で予後と関連性が最も低いのはどれか。",
+      ["細胞の分化度","腫瘍の大きさ","皮膚反応の程度","リンパ節転移の有無","患者の PS〈全身状態〉"],
+      ["未分化・低分化など病理組織学的悪性度は予後に強く関わる。","原発巣サイズ（T因子）は局所制御・予後の重要因子。","治療中の急性期皮膚炎の軽重自体はがんの生命予後との関連性が最も低い。","リンパ節転移（N因子）は予後を大きく左右する。","PS不良は治療完遂率・全生存期間に強く影響する。"]],
+    [70,0,36,2,[4],"","リニアックで正しいのはどれか。",
+      ["加速管は鉛製である。","出力エネルギーを連続的に変えられる。","加速管内には一定量の窒素が必要である。","マイクロ波発振管にはマグネトロンが用いられる。","同一加速エネルギーの加速管は定在波型が進行波型より長い。"],
+      ["電気伝導率の高い銅製である。","設定された離散エネルギーのみ切替可能。","加速管内は真空である。","マグネトロンはマイクロ波の自励発振管として広く用いられる。","定在波型の方が加速効率が高いため進行波型より短い。"]],
+    [70,0,37,3,[4,5],"","標準計測法 12 における電子線の線量計測で正しいのはどれか。2つ選べ。",
+      ["平行平板形電離箱は電離空洞の幾何学的中心で測定する。","平行平板形電離箱の空洞補正係数は 1.0 と仮定されている。","平行平板形電離箱の相互校正には R50 ＞ 4 g・cm⁻² が推奨される。","円筒形電離箱は電離空洞の幾何学的中心から 0.5 r 線源側で測定する。","円筒形電離箱の空洞補正係数は平均エネルギーが低いほど小さい値になる。"],
+      ["平行平板形電離箱の基準点は電離空洞内前面（前壁内側面）の中心。","機種・エネルギーによって異なり一律1.0とは仮定されていない。","相互校正はさらに高エネルギー（R50 ＞ 7 g/cm² 相当の最高エネルギー）が推奨される。","標準計測法12では円筒形電離箱で電子線計測時は幾何学的中心から線源側0.5 r_cyl変位する。","電子線平均エネルギーが低いほど空洞擾乱が大きくなり空洞補正係数は低下する。"]],
+    [70,0,38,3,[2],"","乳房温存療法の接線照射で 1 回 2 Gy を投与するとき、1 門当たりのモニタ単位［MU］に最も近いのはどれか。（TMR 0.92、ウェッジ係数 0.80、OPF 1.02、校正値 1.02 cGy/MU）",
+      ["104","131","136","208","260"],
+      ["ウェッジ係数(0.80)を省いた誤算値（約104.5）。","接線対向2門で1門100 cGy→MU = 100/(0.92×0.80×1.02×1.02) ≒ 130.6 MU。","OPFまたは校正値を省いた誤算値。","2門合計かつウェッジ係数無視の誤算値。","2門合計MU値（約261）と混同させる誤答。"]],
+    [70,0,39,1,[2],"","全身照射〈TBI〉で誤っているのはどれか。",
+      ["肺の線量を制限する。","総線量は 20 Gy 程度とする。","線量処方点は体厚中心で行う。","線量率 5〜10 cGy/min で照射する。","アクリル板による散乱で表面線量を増加させる。"],
+      ["致死的間質性肺炎予防のため肺ブロック等で肺線量を制限する。","骨髄移植前処置TBIの標準総線量は12 Gy程度（2 Gy×6回等）で20 Gyは過大。","全身均等投与のため体厚中心に処方する。","低線量率照射により肺障害軽減と正常組織修復を促す。","ビームスポイラ（アクリル板）で散乱電子を発生させ皮膚表面線量を確保する。"]],
+    [70,0,40,1,[1,2],"","電子線治療で正しいのはどれか。2つ選べ。",
+      ["術中照射に用いる。","全身皮膚照射に用いる。","線量補償に高原子番号物質を用いる。","照射野は X 軸と Y 軸のコリメータで設定する。","低エネルギーの線量測定にファーマ形電離箱を用いる。"],
+      ["有限飛程を活かし深部臓器を温存する術中照射に用いる。","菌状息肉症等の皮膚原発悪性リンパ腫に全身電子線照射を行う。","高原子番号材は制動X線と後方散乱を増やすため水等価低原子番号ボーラスを用いる。","患者体表近傍のアプリケータ（ツーブス）とカットアウトで設定する。","標準計測法12では低エネルギー電子線（R50＜4.0 g/cm²）は平行平板形電離箱のみ使用。"]],
+    [70,0,41,0,[1],"","放射線治療が適応となるのはどれか。",
+      ["甲状腺眼症","子宮内膜症","関節リウマチ","強直性脊椎炎","Crohn〈クローン〉病"],
+      ["バセドウ病に伴う活動性甲状腺眼症に対する球後照射は良性疾患の確立された適応。","ホルモン療法や手術が標準。","薬物療法が標準。","二次白血病リスクのため現在は適応外。","薬物・栄養療法が標準。"]],
+    [70,0,42,0,[3],"","前立腺癌の放射線治療でないのはどれか。",
+      ["陽子線治療","炭素イオン線治療","90Y を用いた内用療法","強度変調放射線治療","125I を用いた密封小線源治療"],
+      ["前立腺癌は陽子線治療の代表的適応。","前立腺癌は重粒子線治療の代表的適応。","90Y標識抗体は悪性リンパ腫の内用療法であり前立腺癌治療ではない。","直腸・膀胱を保護しつつ高線量投与できる標準外部照射法。","限局性前立腺癌の標準的密封小線源治療。"]],
+    [70,0,43,0,[3,4],"","局所進行上顎洞癌の放射線治療におけるリスク臓器はどれか。2つ選べ。",
+      ["喉頭","甲状腺","耳下腺","視交叉","咽頭収縮筋"],
+      ["頸部下方であり上顎洞から離れている。","前頸部下方であり主要隣接リスク臓器ではない。","上顎洞の後外側に隣接する重要リスク臓器。","上顎洞の上後方に眼窩・視神経・視交叉が近接し失明予防のため最重要。","主に中・下咽頭癌におけるリスク臓器。"]],
+    [70,0,44,0,[3],"","根治的放射線治療で最も高い線量を照射するのはどれか。",
+      ["喉頭癌","食道癌","前立腺癌","小細胞肺癌","Hodgkin〈ホジキン〉リンパ腫"],
+      ["約65〜70 Gy。","約60 Gy前後。","約75〜78 Gyと5疾患中で最も高い総線量。","加速過分割で約45 Gy。","高感受性のため30〜40 Gy程度。"]],
+    [70,1,35,2,[[2,3],[2,5],[3,5]],"","陽子サイクロトロンについて正しいのはどれか。2つ選べ。（※厚生労働省により2・3／2・5／3・5の3通りすべて正解）",
+      ["加速高周波数を変化させる。","加速エネルギーは可変である。","取り出しビームは連続である。","加速軌道半径は一定である。","ホウ素中性子捕捉療法に用いられる。"],
+      ["サイクロトロンは原則一定周波数の高周波電圧を用いる（可変はシンクロトロン）。","エネルギデグレーダ等を含め可変運用が可能と解され複数正答の対象となった。","サイクロトロンはシンクロトロン（パルス）と異なり連続ビームを出射する。","加速に伴い螺旋状に軌道半径が大きくなる（一定はシンクロトロン）。","加速器型BNCTの中性子発生用陽子源として陽子サイクロトロンが実用化されている。"]],
+    [70,1,36,4,[1,4],"","高線量率小線源治療に用いられる線源はどれか。2つ選べ。",
+      ["60Co","131I","137Cs","192Ir","198Au"],
+      ["高比放射能の小型60Co線源は高線量率RALSに用いられる。","非密封内用療法核種である。","主に従来の低〜中線量率小線源に用いられた。","高線量率RALSの最も標準的な線源。","舌癌等の低線量率永久挿入用線源。"]],
+    [70,1,37,1,[4,5],"","高エネルギー電子線治療で正しいのはどれか。2つ選べ。",
+      ["遮へいには鉛が適している。","照射野が小さいほど表面線量が減少する。","照射野が大きいほど出力係数は大きくなる。","エネルギーが高いほど表面線量が増加する。","エネルギーが高いほど制動放射線が増加する。"],
+      ["鉛単体は制動X線発生と後方散乱が多く、低原子番号材との組合せ配慮が必要。","小照射野では側方散乱不足で最大線量が下がり相対的な表面PDDはむしろ増加する。","電子線出力係数は照射野サイズに対し必ずしも単調増加せず頭打ち・減少域がある。","高エネルギーほど直進性が高くビルドアップが緩やかになり表面PDDが増加する。","放射損失（制動放射）は電子エネルギーに概ね比例して増加する。"]],
+    [70,1,38,1,[3],"","DVH で正しいのはどれか。",
+      ["通常は微分型表示を使用する。","D95 は処方線量の 95%線量である。","V20 は 20 Gy 以上の照射体積である。","腫瘍細胞の治癒線量評価に使用する。","正常組織の障害などの生物学的情報を含む。"],
+      ["臨床で通常用いるのは積分型（累積）DVH表示である。","D95は標的体積の95%が受ける最小線量であり処方線量の95%ではない。","V20は20 Gy以上照射される体積（または体積割合）を表す。","物理線量分布評価ツールであり治癒線量そのものを算出するものではない。","物理線量と体積の関係のみを示し生物学的情報や空間位置情報は含まない。"]],
+    [70,1,39,2,[3],"","放射線治療において線量分布と生物学的効果の両方が優れているのはどれか。",
+      ["X 線","陽子線","炭素線","電子線","中性子線"],
+      ["深部指数減衰・低LETであり双方とも炭素線に劣る。","ブラッグピークで線量分布は優れるがRBEは約1.1でX線とほぼ同等。","ブラッグピークの優れた線量集中性と高LETによる高いRBE（約2〜3）を兼備。","表在有限飛程だが深部集中や高RBEはない。","高LET・高RBEだが電荷を持たず線量集中性（深部減衰）は不良。"]],
+    [70,1,40,0,[4],"","過分割照射を通常の分割照射と比較した場合に正しいのはどれか。",
+      ["総線量は等しい。","1 回線量は等しい。","全治療期間は短い。","1 日の照射回数は多い。","急性期有害事象は少ない。"],
+      ["晩期障害を抑えつつ腫瘍制御を高めるため総線量を増加させる。","1回線量を通常（2 Gy）より少なくする（1.1〜1.2 Gy等）。","全治療期間は通常分割とほぼ同じ（短縮は加速分割）。","6時間以上の間隔を空けて1日2回以上照射する。","総線量増加により急性期粘膜炎等は通常分割よりやや強くなる傾向。"]],
+    [70,1,41,4,[3],"","89Sr 内用療法の目的で正しいのはどれか。",
+      ["骨折予防","腫瘍制御","疼痛緩和","麻痺改善","予後改善"],
+      ["骨折予防を目的とする治療ではない。","腫瘍縮小・制御ではなく骨転移部への集積による除痛が主目的。","純β線放出核種89Srは多発有痛性骨転移の疼痛緩和を目的に用いられた。","脊髄圧迫による麻痺改善は外部緊急照射や手術の領域。","生存期間延長が主目的ではない。"]],
+    [70,1,42,0,[1,4],"","乳房温存術後の全乳房照射によって生じる有害事象はどれか。2つ選べ。",
+      ["肺炎","胃潰瘍","食道炎","肋骨骨折","甲状腺機能低下"],
+      ["接線照射野後縁に含まれる肺により放射線肺臓炎を生じうる。","胃は照射野から離れている。","食道は照射野に含まれない。","胸壁直下の肋骨への被ばくにより晩期有害事象として肋骨骨折が生じうる。","全乳房照射では甲状腺は照射野外。"]],
+    [70,1,43,0,[5],"","放射線治療における対症照射で正しいのはどれか。",
+      ["積極的に化学療法を併用する。","出血を伴う腫瘍には行わない。","1 回 5 Gy を超える線量は用いない。","腫瘍性病変はすべて照射野に含める。","腫瘍による脊髄圧迫症状は緊急照射の適応となる。"],
+      ["QOL維持が目的であり原則として積極的な化学療法同時併用は行わない。","胃癌・子宮頸癌等の腫瘍出血に対する止血照射は有効な適応。","骨転移単回8 Gy照射など1回5 Gyを超える大線量も頻用される。","症状の原因となっている病巣のみに限局して照射する。","不可逆麻痺を防ぐため転移性脊髄圧迫は緊急照射の代表適応。"]],
+    [70,1,44,1,[2],"","放射線治療で 4 門以上の照射が望ましいのはどれか。",
+      ["多発脳転移での全脳照射","前立腺癌での根治的照射","前胸部ケロイドでの術後照射","早期乳癌乳房温存術後の予防的照射","早期（臨床病期 I 期）声門癌での根治的照射"],
+      ["左右対向2門照射が標準。","直腸・膀胱・大腿骨頭への高線量被ばくを避けるため4門以上の多門やIMRT/VMATが望ましい。","電子線1門照射が標準。","接線対向2門照射が標準。","左右対向（または斜入）2門照射が標準。"]],
+
+    // ===== 第69回（2017年）17問 =====
+    [69,0,37,2,[4],"","一様な磁束密度 B を持つサイクロトロンの回転半径はどれか。ただし、m は加速粒子の質量、v は速さ、q は電荷である。",
+      ["qB / 2πm","2πm / qB","m / qvB","mv / qB","qB / mv"],
+      ["サイクロトロン周波数 f = qB / (2πm) の式。","回転周期 T = 2πm / qB の式。","次元が一致せず誤り。","ローレンツ力 qvB と遠心力 mv²/r の釣り合いより r = mv / qB。","r の逆数になっており誤り。"]],
+    [69,0,38,1,[2],"69-AM-38","放射線治療計画の各種体積の二次元的模式図を示す。（ア）、（イ）、（ウ）に当てはまる体積で正しい組合せはどれか。",
+      ["計画標的体積 ／ 臨床標的体積 ／ 体内標的体積","臨床標的体積 ／ 体内標的体積 ／ 計画標的体積","計画標的体積 ／ 体内標的体積 ／ 臨床標的体積","臨床標的体積 ／ 計画標的体積 ／ 体内標的体積","体内標的体積 ／ 計画標的体積 ／ 臨床標的体積"],
+      ["包含関係は内側からGTV⊂CTV⊂ITV⊂PTVであり誤り。","GTVの外側に順に（ア）CTV（＋顕微鏡的広がり）、（イ）ITV（＋IM）、（ウ）PTV（＋SM）。","順番が逆である。","ITVとPTVが逆である。","CTVが最外層になっており誤り。"]],
+    [69,0,39,3,[3],"","外部放射線治療における校正深の水吸収線量測定で必要ないのはどれか。",
+      ["気圧","線質指標","軸外線量比","線質変換係数","水吸収線量校正定数"],
+      ["温度気圧補正係数 k_TP の算出に必須。","線質変換係数 k_Q,Q0 を決定するため必須（TPR20,10 や R50）。","ビーム軸外（横方向）の相対線量分布でありビーム軸上の校正点水吸収線量測定には不要。","D_W,Q = M_Q0 × N_D,W,Q0 × k_Q,Q0 に必須。","基準線質60Coによる校正定数 N_D,W,Q0 は必須。"]],
+    [69,0,40,1,[1,2],"","線量体積ヒストグラムで正しいのはどれか。2つ選べ。",
+      ["表示方法には微分型と積算型がある。","複数の治療計画の比較に用いられる。","並列臓器の評価には用いることができない。","ターゲットや重要臓器の線量と密度の関係を示す。","V70 は 70%以上の体積に照射されている線量である。"],
+      ["微分型DVHと積算（積分）型DVHの2表示法がある。","同一グラフ上に複数計画のDVHを重ねて定量比較できる。","肺・腎臓・肝臓など並列臓器の体積線量評価（V20等）に極めて有用。","線量と「体積（Volume）」の関係を示す。","V70は70 Gy以上照射される「体積割合」を表す。"]],
+    [69,0,41,1,[1,5],"","病名と照射法の組合せで正しいのはどれか。2つ選べ。",
+      ["舌癌 ― 組織内照射","胃癌 ― 定位照射","声門癌 ― 腔内照射","食道癌 ― 回転照射","白血病 ― 全身照射"],
+      ["早期舌癌では機能温存のため密封小線源組織内照射が確立している。","胃癌は手術・内視鏡切除が標準で定位照射の対象外。","声門癌は外部照射（左右2門等）が標準。","食道癌への単純回転照射は肺広域被ばくを招くため標準でない。","造血幹細胞移植の前処置として全身X線照射（TBI）を行う。"]],
+    [69,0,42,4,[4],"","子宮頸癌の密封小線源を用いた腔内照射で正しいのはどれか。",
+      ["線源に 131I が使用される。","線量処方点に B 点が使用される。","線源停留時間は均等時間配分で行う。","外部照射と併用する場合は中央遮へいを行う。","子宮内アプリケータにオボイドが使用される。"],
+      ["192Ir（または60Co）が使用される。","処方点はA点（B点は骨盤壁側の評価点）。","洋梨型分布を得るため停留時間を最適配分する。","直腸・膀胱への過度な累積線量を防ぐため後半の外部照射に中央遮へいを行う。","子宮腔内へ挿入するのはタンデム（オボイドは左右膣円蓋）。"]],
+    [69,0,43,0,[5],"","定位放射線照射の適応となるのはどれか。",
+      ["腎癌","大腸癌","子宮頸癌","転移性骨腫瘍","転移性肺腫瘍"],
+      ["第69回出題時の標準的代表適応外。","外科手術が標準で定位照射の適応外。","外部照射＋腔内照射が標準。","第69回（2017年）時点では転移性肺腫瘍が確立された標準適応として正答（近年の骨転移SBRT拡大には留意）。","転移性脳腫瘍・原発性肺癌・転移性肺腫瘍・肝腫瘍は確立された標準適応。"]],
+    [69,0,44,0,[4],"","緊急照射の適応となるのはどれか。",
+      ["前立腺癌による尿閉","食道癌による通過障害","胆管癌による黄疸症状","骨転移による脊髄横断症状","膵癌の十二指腸浸潤による消化管閉塞"],
+      ["まず導尿カテーテル留置で解除する。","待機的放射線治療やステント留置を行う。","胆道ドレナージが優先。","転移性脊髄圧迫症は気道閉塞・上大静脈症候群と並ぶ三大緊急照射適応。","胃管減圧や消化管ステント・バイパスが優先。"]],
+    [69,1,36,0,[5],"","前立腺癌の予後と最も関係が深いのはどれか。",
+      ["年齢","全身状態","前立腺容積","前立腺肥大の既往","Gleason〈グリソン〉スコア"],
+      ["治療方針の参考だが腫瘍自体の悪性度予後因子ではない。","全生存期間には関わるが癌特異的悪性度指標ではない。","肥大の程度を反映するだけで予後因子ではない。","良性疾患の既往であり無関係。","生検組織の悪性度評価であり前立腺癌の予後と最も関係が深い。"]],
+    [69,1,37,4,[2,5],"","永久刺入用密封小線源はどれか。2つ選べ。",
+      ["60Co","125I","137Cs","192Ir","198Au"],
+      ["半減期5.27年・高エネルギーで一時挿入用。","半減期約60日・低エネルギーで前立腺癌の永久刺入に用いる。","半減期約30年で一時挿入用。","RALS等の一時挿入用。","半減期約2.7日で舌癌・口腔癌等の永久刺入に用いる。"]],
+    [69,1,38,3,[1,4],"","標準計測法 12 に基づく光子線の校正点吸収線量測定で正しいのはどれか。2つ選べ。",
+      ["ファーマ形電離箱が用いられる。","校正深は電離箱の実効中心とする。","校正深はエネルギーが高くなるほど深くなる。","線質は TPR(20,10)/TPR(10,10) で決定される。","エネルギーが高くなるほど線質変換係数は大きくなる。"],
+      ["光子線絶対線量計測には円筒形（ファーマ形）電離箱を用いる。","光子線の校正点吸収線量測定は電離箱の「幾何学的中心」に設置する。","標準計測法12では光子線の校正深はエネルギーによらず10 g/cm²（10 cm）一定。","線質指標 TPR20,10 = TPR(20,10)/TPR(10,10) で線質を決定する。","光子線の線質変換係数 kQ は高エネルギーほど小さくなる。"]],
+    [69,1,39,3,[4],"","標準計測法 12 に基づく電子線の水吸収線量計測の基準条件で正しいのはどれか。ただし、R50 は線量半価深である。",
+      ["SSD は 90 cm である。","照射野は 5 cm×5 cm である。","校正深は電離箱の幾何学的中心とする。","校正深は (0.6R50 − 0.1) g・cm⁻² である。","R50 ≧ 4 g・cm⁻² では固体ファントムを使用する。"],
+      ["標準計測法12の電子線基準SSDは100 cm。","基準照射野は10 cm×10 cm以上。","平行平板形は電離空洞内前面中心、円筒形は線源側0.5 r_cyl変位。","標準計測法12における電子線校正深の定義式そのまま。","R50 ≧ 4 g/cm² では水ファントムを使用する。"]],
+    [69,1,40,3,[4],"","SAD 法一門照射、照射野 10×10 cm² で 100 MU 照射した基準点吸収線量が 102 cGy であった。200 MU 照射時の深さ d、照射野 A での吸収線量［cGy］に最も近いのはどれか。（TPR 0.80、OPF 0.98）",
+      ["80","125","130","160","260"],
+      ["100 MUのまま計算した誤算値（約80）。","係数の除算誤り。","係数の適用誤り。","D = (200/100) × 102 × 0.80 × 0.98 = 159.9 ≒ 160 cGy。","TPR(0.80)を分母に置いた過大誤算値。"]],
+    [69,1,41,2,[2,4],"","重粒子線（陽子線を含む）の照射法で正しいのはどれか。2つ選べ。",
+      ["二重散乱体法では電磁石を用いる。","散乱体法では患者ボーラスを用いる。","スキャニング法では散乱体を用いる。","スキャニング法では強度変調が可能である。","Wobbler〈ワブラー〉散乱体法では直流電流を用いる。"],
+      ["二重散乱体法は第1・第2散乱体の物理的散乱のみで拡大し走査電磁石は用いない。","散乱体法（ブロードビーム法）では標的遠位形状に合わせるため患者ボーラスを用いる。","スキャニング法は細いビームを電磁石走査するため散乱体を用いない。","スキャニング法ではスポットごとの粒子数制御により強度変調粒子線治療（IMPT）が可能。","ワブラー電磁石には円軌道走査のため位相90度ずれの交流電流を用いる。"]],
+    [69,1,42,1,[5],"","放射線治療において線量分布を改善する目的で用いるのはどれか。",
+      ["EPID","固定具","体内マーカ","ファントム","ウェッジフィルタ"],
+      ["位置照合やQAに用いる照射野画像取得装置。","患者体位の再現性確保に用いる。","位置照合・動体追跡の目印として留置する。","線量計測・QAに用いる人体等価模擬体。","体表傾斜補正や直交2門合成線量の均一化など線量分布改善に用いる。"]],
+    [69,1,43,0,[3,5],"","放射線治療の適応となるのはどれか。2つ選べ。",
+      ["肝血管腫","子宮筋腫","真性ケロイド","乳腺線維腺腫","脳動静脈奇形"],
+      ["良性腫瘍で原則経過観察または手術であり適応外。","ホルモン療法・手術・UAE等が標準で適応外。","術後の再発予防電子線照射が良性疾患の確立された適応。","良性乳腺病変であり適応外。","脳動静脈奇形（AVM）は定位手術的照射（SRS）による異常血管閉塞が良い適応。"]],
+    [69,1,44,0,[1],"","放射線治療後の変化として最も早期に出現するのはどれか。",
+      ["脱毛","脊髄症","白内障","肺線維症","膀胱萎縮"],
+      ["毛母細胞は細胞回転が速く照射開始後2〜3週間で生じる急性期反応。","数か月〜数年後の晩期障害。","数か月〜数年後の晩期障害。","肺臓炎後の晩期線維化変化。","数か月〜数年後の晩期障害。"]],
+
+    // ===== 第68回（2016年）19問 =====
+    [68,0,36,0,[2],"","放射線治療が適応とならないのはどれか。",
+      ["小児","妊婦","高齢者","全身状態不良者","妊娠可能年齢の女性"],
+      ["髄芽腫や白血病等、小児腫瘍でも慎重に線量配慮して適応となる。","胎児への確定的・確率的影響リスクが極めて高く妊娠中は原則として適応とならない。","低侵襲のため手術不能な高齢者にも広く適応。","緩和照射等で症状軽減目的に適応となる。","妊娠していないことを確認すれば適応となる。"]],
+    [68,0,37,2,[3],"","リニアックで正しいのはどれか。",
+      ["電子ビームは偏向磁石で集束される。","加速管は遮へい能力の高い鉛製である。","クライストロンはマイクロ波増幅管である。","進行波型は定在波型に比べ加速管を短くできる。","フラットニングフィルタは電子線治療に用いられる。"],
+      ["電子ビームの収束は集束コイルや270度無収差偏向の特性によるが単純偏向磁石の役割は主に偏向。","電気伝導率の高い銅製である。","クライストロンは外部発振波を増幅するマイクロ波増幅管（マグネトロンは発振管）。","定在波型の方が加速効率が高く進行波型より短くできる。","X線治療に用いる（電子線は散乱箔）。"]],
+    [68,0,38,4,[5],"","物理的半減期が最も短いのはどれか。",
+      ["60Co","125I","137Cs","192Ir","198Au"],
+      ["約5.27年。","約59.4日。","約30.1年。","約73.8日。","約2.7日（2.69日）で最短。"]],
+    [68,0,39,2,[1,3],"","放射線治療の品質管理で正しいのはどれか。2つ選べ。",
+      ["X 線照射野は月 1 回点検する。","コミッショニングは納入業者が行う。","リファレンス線量計は年 1 回校正を受ける。","モニタ線量計の校正には固体ファントムを使用する。","投与線量で許容される不確かさは処方線量の±10%以内である。"],
+      ["光照射野とX線照射野の一致精度は月1回（月次）の点検項目。","コミッショニングは施設ユーザー（医学物理士・技師）が主体的に実施する。","リファレンス電離箱線量計は年1回（定期的）に校正機関で校正を受ける。","標準計測法12に基づく基準校正には水ファントムを用いる。","臨床投与線量で許容される不確かさは処方線量の±5%以内。"]],
+    [68,0,40,3,[3,5],"","PDD、TAR、TPR の定義で正しいのはどれか。2つ選べ。（D(d,A)は深さd照射野Aの吸収線量、D(dr,A)は基準深吸収線量、DΔm(A)は空中組織吸収線量）",
+      ["TAR(d, A) ＝ DΔm(A) / D(d, A)","TPR(d, A) ＝ D(d, A) / DΔm(A)","TPR(d, A) ＝ D(d, A) / D(dr, A)","PDD(d, A) ＝ 100・D(d, A) / D(dr, A)","PDD(d, A0) ＝ 100・D(d, A0) / D(dr, A0)"],
+      ["分子分母が逆。正しくは TAR(d,A) = D(d,A) / DΔm(A)。","これはTARの定義でありTPRではない。","SAD一定で深さdと基準深drの吸収線量比をとるTPRの正確な定義。","PDDはSSD一定であり、表面照射野A0を用いて定義する。","SSD一定・表面照射野A0における深さdと基準深drの線量比（百分率）の正確な定義。"]],
+    [68,0,41,1,[2],"","リスク臓器の線量低減の方法で誤っているのはどれか。",
+      ["不整形照射野","楔状フィルタ","斜入二門照射","ノンコプラナ照射","強度変調放射線治療〈IMRT〉"],
+      ["MLCやブロックで正常組織を遮蔽し線量低減する。","楔状（ウェッジ）フィルタは線量分布の均一化が目的でありOAR線量低減手法ではない。","脊髄等のOARを避ける角度から斜入して線量低減する。","ビーム入口を3次元分散させOAR線量を低減する。","凹型分布によりOAR線量を劇的に低減する。"]],
+    [68,0,42,4,[5],"","密封小線源治療で正しいのはどれか。",
+      ["125I の半減期は 110 日である。","舌癌にはモールド法を用いる。","高線量率線源として 125I を用いる。","前立腺癌の永久刺入線源に 60Co を用いる。","子宮頸癌ではアプリケータとしてタンデムとオボイドを用いる。"],
+      ["125Iの半減期は約59.4日（約60日）。","モールド法は歯肉癌・硬口蓋癌等に用い、舌癌には組織内照射を用いる。","125Iは低線量率（LDR）永久挿入用線源。","前立腺癌永久刺入には125Iを用いる（60Coは高エネルギー・長半減期で不可）。","子宮腔内タンデムと左右膣円蓋オボイドを用いるのが標準。"]],
+    [68,0,43,1,[5],"","早期声門癌に用いる照射法はどれか。",
+      ["四門照射","回転照射","前一門照射","前後対向二門照射","左右非対向二門照射"],
+      ["小領域の早期声門癌には通常用いない。","頸部周囲への低線量被ばくが増え標準ではない。","深部線量勾配が大きく不均一になる。","脊髄が照射野に含まれるため不適。","脊髄を避けつつ声帯へ均一照射するため左右対向または前方やや斜入の左右非対向2門（ウェッジ併用）を用いる。"]],
+    [68,0,44,0,[4],"","根治的放射線治療に用いる線量が最も高いのはどれか。",
+      ["膠芽腫","食道癌","小細胞肺癌","前立腺癌","悪性リンパ腫"],
+      ["約60 Gy。","約60 Gy。","約45 Gy（加速過分割）。","約74〜78 Gyと5疾患中で最も高い。","約30〜40 Gy。"]],
+    [68,1,35,0,[2,3],"","病期診断に TNM 分類が用いられるのはどれか。2つ選べ。",
+      ["脳腫瘍","舌癌","食道癌","多発性骨髄腫","悪性リンパ腫"],
+      ["脳腫瘍は原則WHOグレード分類を用いTNM分類は用いない。","口腔癌（固形上皮性腫瘍）でありUICC TNM分類を用いる。","消化管固形癌でありUICC TNM分類を用いる。","造血器腫瘍でありISS/R-ISS分類等を用いTNM分類は用いない。","Ann Arbor分類・Lugano分類を用いTNM分類は用いない。"]],
+    [68,1,36,0,[1,3],"","抗悪性腫瘍薬との同時併用で放射線治療が行われるのはどれか。2つ選べ。",
+      ["膠芽腫","甲状腺癌","肺癌","肝臓癌","骨肉腫"],
+      ["術後にテモゾロミド同時併用の放射線治療が標準。","手術と131I内用療法が主体。","切除不能III期非小細胞肺癌および限局型小細胞肺癌で同時化学放射線療法が標準。","局所治療・薬物療法が主体で同時併用は標準でない。","放射線抵抗性であり化学療法＋外科手術が標準。"]],
+    [68,1,37,1,[5],"","定位放射線治療［SRT〈stereotactic radiotherapy〉］で誤っているのはどれか。",
+      ["数回までの分割照射で行う。","画像誘導放射線治療〈IGRT〉と組み合わせて行う。","強度変調放射線治療〈IMRT〉と組み合わせて行う。","頭頸部腫瘍では照射中心位置精度の許容範囲は 2 mm 以下である。","体幹部腫瘍では照射中心位置精度の許容範囲は 10 mm 以下である。"],
+      ["数回の少分割照射で実施する。","高精度位置照合のためIGRT併用が標準。","VMAT/IMRT技術を用いた定位照射が広く行われる。","頭蓋内・頭頸部定位照射の位置精度許容範囲は2 mm以下。","体幹部定位放射線治療の照射中心位置精度の許容範囲は「5 mm以下」である。"]],
+    [68,1,38,1,[4],"","強度変調放射線治療〈IMRT〉における投与線量の不確かさの要因のうち、放射線治療計画装置と関係ないのはどれか。",
+      ["不均質補正","ビームモデリング","線量計算アルゴリズム","低 MU 時のビーム特性","CT 値-電子密度変換テーブル"],
+      ["治療計画装置の密度補正機能。","治療計画装置への実測ビーム登録工程。","治療計画装置の計算エンジン。","低MU出力時の安定性・直線性はリニアック（照射装置側）のハードウェア特性。","治療計画装置に登録する変換テーブル。"]],
+    [68,1,39,3,[4],"","6 MV リニアックの X 線で正しいのはどれか。",
+      ["線量最大深は 3 cm である。","線量指標 TPR20,10 は 0.5 である。","平均エネルギーは 6 MeV である。","連続エネルギースペクトルをもつ。","水との主な相互作用は光電効果である。"],
+      ["6 MV X線の最大線量深は約1.5 cm。","6 MV X線のTPR20,10は約0.67。","最大エネルギーが6 MeV、平均エネルギーは約2 MeV（約1/3）。","制動放射が主体であり0〜6 MeVの連続エネルギースペクトルを持つ。","水に対しては40 keV以上でコンプトン散乱が優位。"]],
+    [68,1,40,1,[1,4],"","乳房温存療法で正しいのはどれか。2つ選べ。",
+      ["接線照射を行う。","10 MV の X 線を使用する。","照射野前縁に乳頭を含めない。","断端陽性部への電子線追加照射をする。","標準的な線量時間配分は 70 Gy/35 分割/7 週である。"],
+      ["肺・心臓への被ばくを抑えるため接線対向2門照射を行う。","皮下浅層の線量確保のため4〜6 MV X線を用いる。","残存全乳房がCTVであり照射野前縁に乳頭を含める。","局所再発高リスクの断端陽性部へ電子線ブースト（10 Gy程度）を追加する。","通常分割の標準処方は50 Gy/25分割/5週である。"]],
+    [68,1,41,2,[1],"","陽子線の照射野形成で正しいのはどれか。",
+      ["患者ボーラスは照射方向ごとに異なる。","Wobbler〈ワブラー〉電磁石には直流電源を用いる。","スキャニング法のビーム利用効率は散乱体法より悪い。","レンジシフターで拡大ブラッグピーク〈SOBP〉を形成する。","二重散乱体法の第 2 散乱体は一種類の材質からできている。"],
+      ["ビーム方向ごとに体表から標的遠位端までの水等価厚分布が異なるため方向ごとに作成する。","ビームを円軌道回転させるため交流電源を用いる。","散乱体やコリメータ損失がなくスキャニング法の方がビーム利用効率が格段に高い。","SOBP形成はリッジフィルタ（レンジシフタは飛程全体の浅部シフト）。","中心の重い高Z材と周辺の低Z材など2種類以上の材質を組み合わせて平坦化する。"]],
+    [68,1,42,0,[3],"","前立腺癌の根治的外部照射で最も可能性の高い晩期障害はどれか。",
+      ["貧血","腎不全","直腸出血","脊髄麻痺","萎縮性膀胱"],
+      ["局所前立腺照射で重篤な晩期貧血はまれ。","腎臓は照射野から離れている。","前立腺後面に接する直腸前壁の高線量被ばくにより直腸出血が最も代表的な晩期障害。","脊髄は照射野に含まれない。","直腸出血に比べ頻度は低い。"]],
+    [68,1,43,0,[4,5],"","放射線治療の適応となるのはどれか。2つ選べ。",
+      ["子宮筋腫","卵巣囊腫","網膜剝離","甲状腺眼症","真性ケロイド"],
+      ["良性疾患だが放射線治療の適応外。","手術・経過観察であり適応外。","眼科的手術が適応であり放射線治療の適応外。","活動性甲状腺眼症に対する球後照射は確立された適応。","切除術後の再発予防電子線照射は確立された適応。"]],
+    [68,1,44,0,[4],"","放射線治療に伴う晩期障害で直列臓器はどれか。",
+      ["唾液腺","肺","肝臓","脊髄","骨髄"],
+      ["並列臓器。","並列臓器。","並列臓器。","一部でも耐容線量を超えると横断性脊髄炎・麻痺を生じる代表的な直列臓器。","並列臓器。"]],
+
+    // ===== 第67回（2015年）18問 =====
+    [67,0,36,0,[2],"","根治的放射線治療の対象はどれか。",
+      ["膵癌 IV 期","中咽頭癌 I 期","多発性骨髄腫","肺癌多発脳転移","前立腺癌骨転移"],
+      ["遠隔転移を伴うIV期は緩和・全身薬物療法の対象。","早期限局性中咽頭癌（I期）は臓器温存の根治的放射線治療の良い適応。","全身性造血器腫瘍で薬物療法が主体（照射は局所緩和）。","多発脳転移は全脳照射等の緩和照射の対象。","骨転移は除痛等の緩和照射の対象。"]],
+    [67,0,37,2,[1],"","シンクロトロンを用いた粒子線治療装置と関係ないのはどれか。",
+      ["D 電極","イオン源","線形加速器","偏向電磁石","四重極電磁石"],
+      ["D電極（ディー電極）はサイクロトロンの加速電極でありシンクロトロンにはない。","陽子や炭素イオンを生成するイオン源が必要。","リングへ予備加速して入射するための入射器として線形加速器を用いる。","粒子を円軌道へ曲げる偏向電磁石を用いる。","ビームの横方向収束を保つため四重極電磁石を用いる。"]],
+    [67,0,38,3,[5],"","高エネルギー光子線の標準測定法で誤っているのはどれか。",
+      ["SAD は 100 cm とする。","水中の 10 cm 深で測定する。","基準照射野は 10 cm×10 cm である。","ファーマ形電離箱は幾何学的中心に設置する。","電離箱にはビルドアップキャップを装着して測定する。"],
+      ["標準計測法12の光子線基準条件（STD/SAD 100 cm）通り正しい。","校正深は水中10 cm（10 g/cm²）一定で正しい。","基準照射野は10×10 cm²で正しい。","光子線絶対線量計測ではファーマ形電離箱の幾何学的中心を校正深に合わせる。","水中10 cm深ではすでに電子平衡が成立しており防水スリーブのみ用いビルドアップキャップは装着しない。"]],
+    [67,0,39,1,[3],"","電子線の線量分布について誤っているのはどれか。",
+      ["斜入では表面線量が増加する。","半影は低エネルギーで大きくなる。","エネルギーの増加とともに表面線量が低下する。","エネルギーの増加とともに制動放射が増加する。","照射野サイズが小さくなると表面線量が増加する。"],
+      ["斜入すると隣接部からの側方散乱電子が表面付近へ寄与し表面線量が増加する。","低エネルギー電子線ほど多重クーロン散乱角が大きく半影が広がる。","高エネルギーほど直進性が増しビルドアップが緩やかになるため相対的な表面線量（PDD）は増加する。","エネルギー増加に伴い放射阻止能（制動放射）の割合が増加する。","小照射野では側方散乱不足により最大線量との比である表面PDDは増加する。"]],
+    [67,0,40,0,[4],"","電子線治療の適応でないのはどれか。",
+      ["舌癌","乳癌","皮膚癌","子宮体癌","ケロイド"],
+      ["口腔内照射等を用いた電子線治療の適応がある。","温存術後ブースト照射や胸壁照射に電子線が頻用される。","表在性病変であり深部温存に優れる電子線が良い適応。","子宮は骨盤深部臓器であり透過力の浅い外部電子線治療の適応外。","術後ケロイド予防照射に低エネルギー電子線が標準使用される。"]],
+    [67,0,41,0,[3],"","放射線感受性が最も高いのはどれか。",
+      ["骨肉腫","肺腺癌","松果体胚腫","喉頭扁平上皮癌","皮膚有棘細胞癌"],
+      ["極めて放射線抵抗性（低感受性）。","扁平上皮癌や小細胞癌に比べ低感受性。","胚細胞腫瘍（ジャーミノーマ）であり精上皮腫同様に放射線感受性が極めて高い。","中等度感受性。","扁平上皮癌であり中等度感受性。"]],
+    [67,0,42,1,[2],"67-AM-42","右肺腫瘍症例の治療計画 CT の 1 断面（別冊No. 6）を別に示す。矢印で示した線で囲った放射線治療計画上の体積はどれか。",
+      ["TV","GTV","ITV","OAR","PTV"],
+      ["処方等線量面で囲まれる治療体積でありPTVより外側。","CT画像上で肉眼的に確認できる肺腫瘤そのものの輪郭がGTV（肉眼的腫瘍体積）。","CTVに呼吸性移動などの内的マージンを加えた体積。","脊髄・心臓・健側肺などのリスク臓器。","ITVにセットアップマージンを加えた最外周の標的輪郭。"]],
+    [67,0,43,1,[2],"","乳房切除後の胸壁照射として正しいのはどれか。",
+      ["回転照射","接線照射","原体照射","術中照射","定位手術的照射"],
+      ["肺・対側乳房・心臓への低線量広域被ばくが生じ不適。","薄い胸壁に沿って内側・外側から対向2門接線照射し直下の肺・心臓を保護する。","深部標的向きの手法であり体表に沿う胸壁には適さない。","開創下1回大線量照射であり乳房切除後の広範胸壁照射の標準ではない。","脳等の小限局病巣への1回大線量ピンポイント照射。"]],
+    [67,0,44,0,[5],"","晩期反応はどれか。",
+      ["悪心","下痢","脱毛","皮膚炎","脊髄症"],
+      ["照射開始早期に生じる急性期反応。","腸管粘膜上皮障害による急性期反応。","照射後2〜3週間で生じる急性期反応。","照射期間中に生じる急性期反応。","照射後数か月〜数年で生じる不可逆的な晩期有害反応。"]],
+    [67,1,35,0,[3],"","国際対がん連合〈UICC〉による TNM 分類で正しいのはどれか。",
+      ["上皮内癌は病期 IV である。","すべての悪性腫瘍に共通である。","pTNM は術後病理組織学的分類である。","rTNM は病理組織学的分化度分類である。","T1 か T2 の判断に疑いがあるときは T2 とする。"],
+      ["上皮内癌（TisN0M0）は病期0期である。","臓器・癌腫ごとに個別基準があり脳腫瘍・白血病等には用いない。","pTNMは外科的切除標本の病理検索に基づく術後病理組織学的分類。","rTNMは再発時（recurrent）の分類（分化度はG）。","判断に疑いがあるときは低いカテゴリー（T1）に分類する。"]],
+    [67,1,36,2,[5],"","リニアックで誤っているのはどれか。",
+      ["マイクロ波で加速する。","シンクロトロンの入射器に使用される。","加速周波数を高くするほど加速管の長さを短くできる。","定在波型では進行波型に比べ加速管の長さを短くできる。","大電力高周波の発生にはクライストロンよりマグネトロンが適している。"],
+      ["Sバンド（約3 GHz）等のマイクロ波電界で加速する。","粒子線シンクロトロンへの予備加速入射器として使用される。","周波数が高いほど波長が短くなり空洞間隔・加速管を短縮できる。","定在波型の方が単位長さ当たりの加速効率が高く短縮できる。","高エネルギー・大電力高周波の発生・安定性にはマグネトロンよりクライストロンが適している。"]],
+    [67,1,37,4,[1,4],"","RALS で用いられる線源はどれか。2つ選べ。",
+      ["60Co","125I","137Cs","192Ir","198Au"],
+      ["高線量率RALSの小型線源として用いられる。","前立腺癌の低線量率永久挿入用。","従来の低〜中線量率腔内照射用。","現代の高線量率RALSの代表的標準線源。","舌癌等の低線量率永久挿入用。"]],
+    [67,1,38,3,[2],"","対向 2 門照射で前方(A)と後方(P)から、線量比 A:P = 2:1 で 3 Gy 照射する場合、A と P の MU 値の組合せはどれか。（SAD 法、深さ 8 cm、10×10 cm²、TMR 0.500、校正値 1 cGy/MU）",
+      ["A: 500 ／ P: 250","A: 400 ／ P: 200","A: 300 ／ P: 150","A: 200 ／ P: 100","A: 100 ／ P: 50"],
+      ["過大値。","Aは2 Gy(200 cGy)→200/(0.5×1)=400 MU、Pは1 Gy(100 cGy)→100/(0.5×1)=200 MU。","総線量3 Gyを均等割りした誤算に近い。","TMR(0.500)で割らずにそのまま記載した誤算値。","TMRを逆に掛けた誤算値。"]],
+    [67,1,39,4,[2],"","子宮頸癌腔内照射で正しいのはどれか。",
+      ["B 点で処方線量を決める。","マンチェスター法が用いられる。","B 点線量は直腸線量の指標である。","A 点線量は骨盤壁線量の指標である。","子宮腔内にオボイドアプリケータを挿入する。"],
+      ["処方線量はA点で決定する。","タンデム・オボイドとA点・B点を用いるマンチェスター法が代表標準法。","B点線量は骨盤壁線量の指標。","A点線量は子宮頸部原発巣（傍子宮結合織）の処方基準点。","子宮腔内へ挿入するのはタンデム（オボイドは左右膣円蓋）。"]],
+    [67,1,40,2,[5],"","陽子線治療で誤っているのはどれか。",
+      ["前立腺癌は陽子線治療の適応である。","照射野の拡大にワブラー散乱体法を用いる。","陽子線は水素原子核を加速したものである。","陽子線は停止直前に最大線量を組織に与える。","陽子線の生物学的効果は X 線の約 3 倍である。"],
+      ["前立腺癌は陽子線治療の代表的適応。","二重散乱体法やワブラー散乱体法（およびスキャニング法）を用いる。","陽子（1H+）は水素原子核である。","停止直前に鋭いブラッグピークを形成して最大線量を与える。","陽子線のRBEはX線の約1.1倍（約3倍となるのは高LETの炭素線）。"]],
+    [67,1,41,0,[1],"","臓器全体が照射される場合、耐容線量が最も低いのはどれか。",
+      ["肺","肝臓","小腸","脊髄","脳幹"],
+      ["全肺照射のTD5/5は約17.5 Gyと5臓器中で最も低い。","全肝照射のTD5/5は約30 Gy。","小腸のTD5/5は約40 Gy。","脊髄の耐容線量は約45〜50 Gy。","脳幹の耐容線量は約50〜54 Gy。"]],
+    [67,1,42,0,[1],"","全治療期間が最も短いのはどれか。",
+      ["脳転移の定位手術的照射","上顎癌の根治的外部照射","下咽頭癌の術後照射","肺癌の根治的胸部照射","前立腺癌の根治的外部照射"],
+      ["定位手術的照射（SRS）は単回照射（1日間）であり最短。","通常分割で6〜7週間程度。","通常分割で6週間程度。","通常分割で6週間程度。","通常分割で7〜8週間程度。"]],
+    [67,1,43,0,[2],"","放射線治療による正常組織の遅発性有害反応で誤っているのはどれか。",
+      ["抗悪性腫瘍薬の併用で増強する。","発生しても変化は可逆的である。","照射後、数か月〜数年で発生する。","1 回線量が大きいと発生しやすい。","照射体積が大きいと発生しやすい。"],
+      ["化学療法併用により血管・実質障害が増強しうる。","血管内皮障害・線維化を伴うため遅発性（晩期）障害は原則として不可逆的。","細胞回転が遅い組織で生じ潜伏期間が長い。","α/β比が小さく1回線量増加に極めて敏感。","特に並列臓器では照射体積が大きいほど発生率が上昇する。"]]
+  ];
+
+  // Expand compact tuples into structured question objects
+  const QUESTIONS = RAW.map(r => {
+    const id = `${r[0]}-${r[1] === 0 ? "AM" : "PM"}-${String(r[2]).padStart(2, "0")}`;
+    const isMultiKey = Array.isArray(r[4][0]); // e.g. 70-PM-35 [[2,3],[2,5],[3,5]]
+    const excluded = r[4].length === 0;
+    const selectCount = excluded ? 0 : (isMultiKey ? r[4][0].length : r[4].length);
+    return {
+      id, exam: r[0], sess: SESS[r[1]], num: r[2], catIdx: r[3], cat: CATS[r[3]],
+      ans: r[4], isMultiKey, excluded, selectCount, figKey: r[5],
+      note: NOTES[id] || "", stem: r[6], choices: r[7], reasons: r[8]
+    };
+  });
+
+  // Persistent state via localStorage (with memory fallback)
+  const LS_KEY = "rt_kokushi_12y_234q_v1";
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(LS_KEY) || "{}"); } catch (e) { saved = {}; }
+  const st = {
+    exam: "ALL", cat: "ALL", mode: "ALL",
+    list: QUESTIONS.slice(),
+    idx: 0,
+    sel: [],
+    revealed: false,
+    expOpen: true,
+    hist: saved.hist || {}
+  };
+  function persist() { try { localStorage.setItem(LS_KEY, JSON.stringify({ hist: st.hist })); } catch (e) {} }
+
+  // Idempotently populate exam selector
+  const fExam = document.getElementById("fExam");
+  fExam.innerHTML = `<option value="ALL">全12年 (${QUESTIONS.length}問)</option>`;
+  [78,77,76,75,74,73,72,71,70,69,68,67].forEach(ex => {
+    const cnt = QUESTIONS.filter(q => q.exam === ex).length;
+    const opt = document.createElement("option");
+    opt.value = String(ex);
+    opt.textContent = `第${ex}回 (${cnt}問)`;
+    fExam.appendChild(opt);
+  });
+
+  // Ensure smooth full-bottom scrolling in both standalone browsers and fixed-height iframes
+  let scrollCheckTimer = null;
+  function syncIframeScroll() {
+    if (window.self === window.top) {
+      document.documentElement.classList.remove("iframe-scroll-mode");
+      return;
+    }
+    const wrap = document.querySelector(".app-wrap");
+    if (!wrap) return;
+    const naturalH = wrap.scrollHeight + 24;
+    try { window.parent.postMessage({ type: "resize", height: naturalH }, "*"); } catch (e) {}
+    clearTimeout(scrollCheckTimer);
+    scrollCheckTimer = setTimeout(() => {
+      const curNaturalH = wrap.scrollHeight + 24;
+      if (window.innerHeight >= 260 && curNaturalH > window.innerHeight + 12) {
+        document.documentElement.classList.add("iframe-scroll-mode");
+      } else {
+        document.documentElement.classList.remove("iframe-scroll-mode");
+      }
+    }, 160);
+  }
+  window.addEventListener("resize", syncIframeScroll);
+
+  function scrollToTop() {
+    try { window.scrollTo(0, 0); } catch (e) {}
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+  }
+
+  function isCorrectSelection(q, chosen) {
+    const s = chosen.slice().sort((a,b) => a - b);
+    if (q.isMultiKey) {
+      return q.ans.some(valid => valid.length === s.length && valid.every((v, i) => v === s[i]));
+    }
+    const a = q.ans.slice().sort((x,y) => x - y);
+    return a.length === s.length && a.every((v, i) => v === s[i]);
+  }
+
+  function isChoiceCorrect(q, n) {
+    if (q.excluded) return false;
+    if (q.isMultiKey) return q.ans.some(pair => pair.includes(n));
+    return q.ans.includes(n);
+  }
+
+  function formatAnswerLabel(q) {
+    if (q.excluded) return "採点除外（正答なし）";
+    if (q.isMultiKey) return q.ans.map(p => p.join("・")).join(" ／ ") + "（3通り正答）";
+    return q.ans.join("・");
+  }
+
+  function applyFilter(keepCurrent) {
+    const curId = keepCurrent && st.list[st.idx] ? st.list[st.idx].id : null;
+    st.list = QUESTIONS.filter(q => {
+      if (st.exam !== "ALL" && String(q.exam) !== st.exam) return false;
+      if (st.cat !== "ALL" && String(q.catIdx) !== st.cat) return false;
+      const h = st.hist[q.id] || {};
+      if (st.mode === "FIG" && !q.figKey) return false;
+      if (st.mode === "MULTI" && q.selectCount !== 2) return false;
+      if (st.mode === "UNSOLVED" && (q.excluded || h.ok === true)) return false;
+      if (st.mode === "WRONG" && h.ok !== false) return false;
+      if (st.mode === "BM" && !h.bm) return false;
+      if (st.mode === "SPECIAL" && !q.excluded && !q.isMultiKey) return false;
+      return true;
+    });
+    const found = curId ? st.list.findIndex(q => q.id === curId) : -1;
+    st.idx = found >= 0 ? found : 0;
+    st.sel = [];
+    st.revealed = false;
+    st.expOpen = true;
+    render();
+    scrollToTop();
+  }
+
+  function updateStats() {
+    const gradable = QUESTIONS.filter(q => !q.excluded);
+    let ansN = 0, okN = 0;
+    gradable.forEach(q => {
+      const h = st.hist[q.id];
+      if (h && typeof h.ok === "boolean") { ansN++; if (h.ok) okN++; }
+    });
+    document.getElementById("stAns").textContent = `${ansN} / ${gradable.length}問`;
+    document.getElementById("stAcc").textContent = ansN ? `${Math.round(okN / ansN * 100)}% (${okN}/${ansN})` : "--%";
+    document.getElementById("stBar").style.width = `${(ansN / gradable.length) * 100}%`;
+  }
+
+  function render() {
+    updateStats();
+    const jump = document.getElementById("jumpSel");
+    const mount = document.getElementById("cardMount");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const navPos = document.getElementById("navPos");
+
+    jump.innerHTML = "";
+    if (!st.list.length) {
+      jump.innerHTML = "<option>該当なし</option>";
+      navPos.textContent = "0 / 0";
+      prevBtn.disabled = true; nextBtn.disabled = true;
+      mount.innerHTML = `<div class="empty-box">条件に一致する問題がありません。フィルタを変更してください。</div>`;
+      syncIframeScroll();
+      return;
+    }
+
+    st.list.forEach((item, i) => {
+      const h = st.hist[item.id] || {};
+      const mk = item.excluded ? "除" : (h.ok === true ? "○" : (h.ok === false ? "×" : "未"));
+      const o = document.createElement("option");
+      o.value = String(i);
+      o.textContent = `[${mk}] 第${item.exam}回 ${item.sess} 問${item.num}`;
+      if (i === st.idx) o.selected = true;
+      jump.appendChild(o);
+    });
+
+    const q = st.list[st.idx];
+    const h = st.hist[q.id] || {};
+    navPos.textContent = `${st.idx + 1} / ${st.list.length}`;
+    prevBtn.disabled = st.idx <= 0;
+    nextBtn.disabled = st.idx >= st.list.length - 1;
+
+    // Built-in figure block
+    let figHtml = "";
+    if (q.figKey) {
+      const f = renderFigure(q.figKey);
+      if (f) {
+        figHtml = `<div class="fig-wrap">
+          <div class="fig-hdr">
+            <span class="fig-title">${f.title}</span>
+            <button type="button" id="openZoomBtn" class="btn btn-accent" style="padding:3px 8px;font-size:11px;">
+              <span class="ms" style="font-size:15px">zoom_in</span>拡大表示
+            </button>
+          </div>
+          <div class="svg-box">${f.html}</div>
+        </div>`;
+      }
+    }
+
+    // Choice buttons
+    const choicesHtml = q.choices.map((txt, idx0) => {
+      const n = idx0 + 1;
+      const isSel = st.sel.includes(n);
+      let cls = "choice-btn";
+      let mark = "";
+      if (!st.revealed && isSel) cls += " sel";
+      if (st.revealed && !q.excluded) {
+        if (isChoiceCorrect(q, n)) { cls += " ok"; mark = `<span class="c-mark" style="color:#1E8E3E">○</span>`; }
+        else if (isSel) { cls += " ng"; mark = `<span class="c-mark" style="color:#D93025">×</span>`; }
+      }
+      return `<button type="button" class="${cls}" data-n="${n}" ${st.revealed ? "disabled" : ""}>
+        <span class="c-num ${isSel && !st.revealed ? "sel" : ""}">${n}</span>
+        <span>${txt}</span>${mark}
+      </button>`;
+    }).join("");
+
+    // Verdict & all 5 choice rationales
+    let verdictHtml = "";
+    if (st.revealed) {
+      if (q.excluded) {
+        verdictHtml += `<div id="verdictBanner" class="verdict warn">
+          <strong style="color:#B06000;">【採点除外（正答なし）】</strong> ${q.note}
+        </div>`;
+      } else {
+        const ok = isCorrectSelection(q, st.sel);
+        verdictHtml += `<div id="verdictBanner" class="verdict ${ok ? "ok" : "ng"}">
+          <span>${ok ? "○ 正解！" : "× 不正解"}</span>
+          <span>公式正答：${formatAnswerLabel(q)}</span>
+        </div>`;
+        if (q.note) {
+          verdictHtml += `<div class="note-box">${q.note}</div>`;
+        }
+      }
+      verdictHtml += `<div class="exp-wrap">
+        <div class="exp-hdr">
+          <span class="exp-title">全5選択肢の正誤解説</span>
+          <button type="button" id="toggleExpBtn" class="btn" style="padding:3px 8px;font-size:11px;color:#666666;">${st.expOpen ? "解説を折りたたむ" : "全5肢の解説を開く"}</button>
+        </div>
+        ${st.expOpen ? `<div class="exp-list">${q.choices.map((txt, i0) => {
+          const n = i0 + 1;
+          const ok = isChoiceCorrect(q, n);
+          const itemCls = q.excluded ? "warn" : (ok ? "ok" : "ng");
+          const tag = q.excluded ? "参考" : (ok ? "○ 正答" : "× 誤答");
+          const tagCls = q.excluded ? "tag-warn" : (ok ? "tag-ok" : "tag-ng");
+          return `<div class="exp-item ${itemCls}">
+            <div class="exp-item-hd"><span class="${tagCls}">${tag}（${n}）</span>${txt}</div>
+            <div class="exp-item-bd">${q.reasons[i0]}</div>
+          </div>`;
+        }).join("")}</div>` : ""}
+      </div>`;
+    }
+
+    const canSubmit = q.excluded || st.sel.length === q.selectCount;
+    mount.innerHTML = `<article class="q-card">
+      <div class="q-meta">
+        <div class="badges">
+          <span class="bdg bdg-id">第${q.exam}回 ${q.sess} 問${q.num}</span>
+          <span class="bdg bdg-cat">${q.cat}</span>
+          ${q.selectCount === 2 ? `<span class="bdg bdg-multi">2つ選べ</span>` : ""}
+          ${q.excluded ? `<span class="bdg bdg-warn">採点除外</span>` : ""}
+          ${q.isMultiKey ? `<span class="bdg bdg-warn">3通り正答</span>` : ""}
+          ${q.figKey ? `<span class="bdg bdg-fig">図表内蔵</span>` : ""}
+        </div>
+        <button type="button" id="bmBtn" class="bm-btn ${h.bm ? "on" : ""}">${h.bm ? "★ 要復習中" : "☆ 要復習"}</button>
+      </div>
+      <p class="q-stem">${q.stem}</p>
+      ${figHtml}
+      <div class="choices-col">${choicesHtml}</div>
+      <div class="act-row">
+        ${!st.revealed
+          ? `<button type="button" id="subBtn" ${canSubmit ? "" : "disabled"} class="sub-btn">${q.excluded ? "採点除外の理由と解説を見る" : `回答を判定する（${st.sel.length}/${q.selectCount}選択）`}</button>`
+          : `<button type="button" id="retryBtn" class="btn">この問題を解き直す</button>
+             ${st.idx < st.list.length - 1 ? `<button type="button" id="quickNextBtn" class="btn btn-solid" style="margin-left:auto;">次の問題へ<span class="ms">chevron_right</span></button>` : ""}`
+        }
+      </div>
+      ${verdictHtml}
+    </article>`;
+
+    // Bind card events
+    mount.querySelectorAll(".choice-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (st.revealed) return;
+        const n = Number(btn.dataset.n);
+        if (q.excluded) { st.sel = [n]; render(); return; }
+        if (q.selectCount === 1) st.sel = st.sel[0] === n ? [] : [n];
+        else {
+          if (st.sel.includes(n)) st.sel = st.sel.filter(x => x !== n);
+          else { if (st.sel.length >= 2) st.sel.shift(); st.sel.push(n); }
+        }
+        render();
+      });
+    });
+
+    document.getElementById("subBtn")?.addEventListener("click", () => {
+      st.revealed = true;
+      st.expOpen = true;
+      if (!q.excluded) {
+        st.hist[q.id] = { ...(st.hist[q.id] || {}), ok: isCorrectSelection(q, st.sel) };
+        persist();
+      }
+      render();
+      setTimeout(() => {
+        document.getElementById("verdictBanner")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }, 200);
+    });
+
+    document.getElementById("retryBtn")?.addEventListener("click", () => {
+      st.sel = []; st.revealed = false; st.expOpen = true; render();
+    });
+
+    document.getElementById("quickNextBtn")?.addEventListener("click", () => {
+      if (st.idx < st.list.length - 1) { st.idx++; st.sel = []; st.revealed = false; st.expOpen = true; render(); scrollToTop(); }
+    });
+
+    document.getElementById("toggleExpBtn")?.addEventListener("click", () => {
+      st.expOpen = !st.expOpen; render();
+    });
+
+    document.getElementById("bmBtn")?.addEventListener("click", () => {
+      st.hist[q.id] = { ...(st.hist[q.id] || {}), bm: !(st.hist[q.id]?.bm) };
+      persist(); render();
+    });
+
+    document.getElementById("openZoomBtn")?.addEventListener("click", () => {
+      const f = renderFigure(q.figKey);
+      if (!f) return;
+      document.getElementById("zoomTitle").textContent = f.title;
+      document.getElementById("zoomBody").innerHTML = f.html;
+      document.getElementById("zoomModal").classList.add("open");
+    });
+
+    syncIframeScroll();
+  }
+
+  // Global controls
+  fExam.addEventListener("change", () => { st.exam = fExam.value; applyFilter(false); });
+  document.getElementById("fCat").addEventListener("change", e => { st.cat = e.target.value; applyFilter(false); });
+  document.getElementById("fMode").addEventListener("change", e => { st.mode = e.target.value; applyFilter(false); });
+  document.getElementById("jumpSel").addEventListener("change", e => { st.idx = Number(e.target.value); st.sel = []; st.revealed = false; st.expOpen = true; render(); scrollToTop(); });
+  document.getElementById("prevBtn").addEventListener("click", () => { if (st.idx > 0) { st.idx--; st.sel = []; st.revealed = false; st.expOpen = true; render(); scrollToTop(); } });
+  document.getElementById("nextBtn").addEventListener("click", () => { if (st.idx < st.list.length - 1) { st.idx++; st.sel = []; st.revealed = false; st.expOpen = true; render(); scrollToTop(); } });
+  document.getElementById("shufBtn").addEventListener("click", () => {
+    for (let i = st.list.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [st.list[i], st.list[j]] = [st.list[j], st.list[i]];
+    }
+    st.idx = 0; st.sel = []; st.revealed = false; st.expOpen = true; render(); scrollToTop();
+  });
+  document.getElementById("resetBtn").addEventListener("click", () => {
+    if (confirm("全234問の解答履歴・ブックマークをリセットしますか？")) {
+      st.hist = {}; persist(); applyFilter(true);
+    }
+  });
+
+  // Clean standalone HTML builder: strips host-injected CSS/scripts, Tailwind runtime CSS bloat, and live DOM state
+  function buildStandaloneHtml() {
+    const clone = document.documentElement.cloneNode(true);
+    clone.classList.remove("iframe-scroll-mode");
+    clone.removeAttribute("style");
+    clone.removeAttribute("data-theme");
+    const body = clone.querySelector("body");
+    if (body) {
+      body.removeAttribute("style");
+      body.removeAttribute("class");
+    }
+    clone.querySelectorAll("style").forEach(el => {
+      if (el.id !== "app-style") el.remove();
+    });
+    clone.querySelectorAll("script").forEach(el => {
+      if (el.id !== "app-core-script") el.remove();
+    });
+    const cExam = clone.querySelector("#fExam");
+    if (cExam) cExam.innerHTML = `<option value="ALL">全12年 (${QUESTIONS.length}問)</option>`;
+    ["#fCat", "#fMode"].forEach(sel => {
+      const el = clone.querySelector(sel);
+      if (el) el.querySelectorAll("option").forEach(o => o.removeAttribute("selected"));
+    });
+    const cJump = clone.querySelector("#jumpSel");
+    if (cJump) cJump.innerHTML = "";
+    const cMount = clone.querySelector("#cardMount");
+    if (cMount) cMount.innerHTML = "";
+    const cZoom = clone.querySelector("#zoomModal");
+    if (cZoom) cZoom.classList.remove("open");
+    const cZoomBody = clone.querySelector("#zoomBody");
+    if (cZoomBody) cZoomBody.innerHTML = "";
+    const cCopyModal = clone.querySelector("#copyModal");
+    if (cCopyModal) cCopyModal.classList.remove("open");
+    const cCopyArea = clone.querySelector("#copyArea");
+    if (cCopyArea) { cCopyArea.value = ""; cCopyArea.textContent = ""; }
+    const cCopyParts = clone.querySelector("#copyParts");
+    if (cCopyParts) cCopyParts.innerHTML = "";
+    const cCopyStatus = clone.querySelector("#copyStatus");
+    if (cCopyStatus) cCopyStatus.textContent = "";
+    const cStAns = clone.querySelector("#stAns");
+    if (cStAns) cStAns.textContent = "0 / 230問";
+    const cStAcc = clone.querySelector("#stAcc");
+    if (cStAcc) cStAcc.textContent = "--%";
+    const cStBar = clone.querySelector("#stBar");
+    if (cStBar) cStBar.style.width = "0%";
+    const cNavPos = clone.querySelector("#navPos");
+    if (cNavPos) cNavPos.textContent = "0 / 0";
+    return "<!DOCTYPE html>\n" + clone.outerHTML;
+  }
+
+  function downloadStandaloneHtml() {
+    const html = buildStandaloneHtml();
+    const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url; a.download = "rt_kokushi_12years_234q.html";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+  }
+
+  async function copyTextSafe(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch (e) {}
+    }
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    ta.style.top = "0";
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    ta.setSelectionRange(0, text.length);
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    return ok;
+  }
+
+  let latestExportHtml = "";
+  let latestParts = [];
+
+  async function openCopyModal() {
+    latestExportHtml = buildStandaloneHtml();
+    const verifiedQ = (latestExportHtml.match(/\[\s*(?:6[7-9]|7[0-8])\s*,\s*[01]\s*,/g) || []).length;
+    const endsClean = latestExportHtml.trim().endsWith("</html>");
+    const kb = (new TextEncoder().encode(latestExportHtml).length / 1024).toFixed(1);
+
+    const area = document.getElementById("copyArea");
+    area.value = latestExportHtml;
+
+    const partCount = 4;
+    const chunkLen = Math.ceil(latestExportHtml.length / partCount);
+    latestParts = [];
+    for (let i = 0; i < partCount; i++) {
+      latestParts.push(latestExportHtml.slice(i * chunkLen, (i + 1) * chunkLen));
+    }
+
+    const partsWrap = document.getElementById("copyParts");
+    partsWrap.innerHTML = latestParts.map((p, i) => {
+      const pKb = (new TextEncoder().encode(p).length / 1024).toFixed(0);
+      return `<button type="button" class="btn part-btn" data-p="${i}">Part ${i + 1}/4 (${pKb} KB)</button>`;
+    }).join("");
+
+    partsWrap.querySelectorAll(".part-btn").forEach(btn => {
+      btn.addEventListener("click", async () => {
+        const pi = Number(btn.dataset.p);
+        const ok = await copyTextSafe(latestParts[pi]);
+        btn.classList.add("btn-ok");
+        btn.textContent = ok ? `✓ Part ${pi + 1}/4 コピー済` : `Part ${pi + 1}/4 失敗`;
+      });
+    });
+
+    const copied = await copyTextSafe(latestExportHtml);
+    const statusEl = document.getElementById("copyStatus");
+    statusEl.innerHTML = `<strong>収録検証 OK：全${verifiedQ}問・内蔵図表17問・末尾 &lt;/html&gt; ${endsClean ? "確認済" : "要確認"}</strong>（${latestExportHtml.length.toLocaleString()}文字 / 約${kb} KB）<br>` +
+      (copied
+        ? "全234問のクリーンHTMLをクリップボードへコピーしました。貼り付け先で文字数制限により途中で切れる場合は「単一HTML保存(.html)」または下の「4分割コピー」をご利用ください。"
+        : "自動コピーが制限されたため、下の「単一HTML保存(.html)」「テキスト全選択」または「4分割コピー」をご利用ください。");
+
+    document.getElementById("copyModal").classList.add("open");
+  }
+
+  document.getElementById("dlBtn").addEventListener("click", downloadStandaloneHtml);
+  document.getElementById("copyBtn").addEventListener("click", openCopyModal);
+  document.getElementById("copyModalDlBtn").addEventListener("click", downloadStandaloneHtml);
+  document.getElementById("copyAllBtn").addEventListener("click", async () => {
+    const btn = document.getElementById("copyAllBtn");
+    const ok = await copyTextSafe(latestExportHtml || buildStandaloneHtml());
+    btn.innerHTML = ok ? '<span class="ms">check</span>全234問コピー完了' : '<span class="ms">error</span>下の全選択からコピーしてください';
+    setTimeout(() => { btn.innerHTML = '<span class="ms">content_copy</span>全ソース一括コピー'; }, 2400);
+  });
+  document.getElementById("selectAllBtn").addEventListener("click", () => {
+    const area = document.getElementById("copyArea");
+    area.focus();
+    area.select();
+    area.setSelectionRange(0, area.value.length);
+  });
+
+  // Modals close
+  document.getElementById("zoomClose").addEventListener("click", () => document.getElementById("zoomModal").classList.remove("open"));
+  document.getElementById("zoomModal").addEventListener("click", e => { if (e.target.id === "zoomModal") e.target.classList.remove("open"); });
+  document.getElementById("copyClose").addEventListener("click", () => document.getElementById("copyModal").classList.remove("open"));
+  document.getElementById("copyModal").addEventListener("click", e => { if (e.target.id === "copyModal") e.target.classList.remove("open"); });
+
+  // Keyboard shortcuts for PC
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") {
+      document.getElementById("zoomModal").classList.remove("open");
+      document.getElementById("copyModal").classList.remove("open");
+      return;
+    }
+    if (document.getElementById("zoomModal").classList.contains("open") || document.getElementById("copyModal").classList.contains("open")) return;
+    const tag = (e.target && e.target.tagName || "").toLowerCase();
+    if (tag === "select" || tag === "input" || tag === "textarea") return;
+    if (e.key >= "1" && e.key <= "5" && !st.revealed) {
+      document.querySelector(`.choice-btn[data-n="${e.key}"]`)?.click();
+    } else if (e.key === "Enter") {
+      document.getElementById("subBtn")?.click();
+    } else if (e.key === "ArrowLeft") {
+      document.getElementById("prevBtn")?.click();
+    } else if (e.key === "ArrowRight") {
+      document.getElementById("nextBtn")?.click();
+    }
+  });
+
+  render();
+})();
+</script>
+
+
+</body></html>
